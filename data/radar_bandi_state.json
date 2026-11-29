@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogUpdatedAt": "2026-11-29T08:36:53+01:00",
+  "catalogUpdatedAt": "2026-11-29T21:40:36+01:00",
   "regionsEnabled": [
     "abruzzo",
     "basilicata",
@@ -1242,9 +1242,9 @@
       "source": "Regione Piemonte · Bandi",
       "sourceUrl": "https://bandi.regione.piemonte.it/pre-informazione-fondi-ue/interventi-la-prevenzione-della-produzione-dei-rifiuti-rivolta-soggetti",
       "contentHash": "31cd6f496940d81bef204a1e0222928000e1f914af00d864de74dc2f58c6be28",
-      "version": 102,
+      "version": 104,
       "firstSeenAt": "2026-08-29T14:19:47+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -1354,7 +1354,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -1363,9 +1363,9 @@
       "source": "Regione Piemonte · Bandi",
       "sourceUrl": "https://bandi.regione.piemonte.it/contributi-finanziamenti/lr-232004-e-smi-interventi-lo-sviluppo-e-la-promozione-della-cooperazione",
       "contentHash": "87ab2dfef03467b1ec38291de6d6a5220853453ec3959511403f0b138d320a87",
-      "version": 102,
+      "version": 104,
       "firstSeenAt": "2026-08-29T14:19:47+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -1473,7 +1473,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -6521,7 +6521,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -6530,9 +6530,9 @@
       "source": "Regione Trentino-Alto Adige · Bandi",
       "sourceUrl": "https://www.regione.taa.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti#main-content",
       "contentHash": "10d44ab959135d14dc5218c6b63af6ca841d064248199d45ed790d56d4ba69d5",
-      "version": 431,
+      "version": 433,
       "firstSeenAt": "2026-09-26T13:36:28+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -6626,7 +6626,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -6635,9 +6635,9 @@
       "source": "Regione Trentino-Alto Adige · Bandi",
       "sourceUrl": "https://www.regione.taa.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti#footer",
       "contentHash": "6dd4c74fd88d19d9fb52db1a98052285acd511b8fc04ec12ad3abecef19513c2",
-      "version": 431,
+      "version": 433,
       "firstSeenAt": "2026-09-26T13:36:28+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -6731,7 +6731,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -14013,10 +14013,10 @@
       "id": "REG-AUTO-5E8EB6C3611F",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13179&fromPage=Elenco&high=",
-      "contentHash": "741616723c0c7611ca87a227e4fe32fae5744a7d03202fefb0addf47d76524f0",
-      "version": 226,
+      "contentHash": "c90674bb6ac551f17def2066e1b8d088503cccdd7fd07fd8f84fe53145ae871d",
+      "version": 227,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -14088,28 +14088,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13179&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 07/07/2026 Scadenza: 04/03/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2121-2027 Interventi di recupero, promozione e valorizzazione delle aree interne attraverso interventi ad alto impatto culturale. Oggetto PR Veneto FESR 2021-2027, Priorità 5 Un'Europa più vicina ai cittadini attraverso la promozione dello sviluppo sostenibile e integrato di tutti i tipi di territorio e delle iniziative locali. Obiettivo Specifico 5.2 “Promuovere lo sviluppo sociale, economico e ambientale integrato e inclusivo a livello locale, la cultura, il patrimonio naturale, il turismo sostenibile e la sicurezza nelle aree diverse da quelle urbane. Azione 5.2.2 Interventi di recupero, promozione e valorizzazione delle aree interne attraverso interventi ad alto impatto culturale. Approvazione del bando “Interventi di recupero, promozione e valorizzazione delle aree interne attraverso interventi ad alto impatto culturale”. La modulistica del bando è stata approvata con Decreto n. 15468 del 03/07/2026 Decreto n. 18078 del 3 settembre 2026 - Rettifica dell'Allegato A alla DGR 653 del 30.06.2026 Decreto n. 20862 del 2 novembre 2026 - Proroga dei termini di presentazione della domanda e aggiornamento dell'art. 4 \"soggetti ammissibili\" La domanda di sostegno deve essere compilata e presentata esclusivamente per via telematica , attraverso il Sistema Informativo per la Programmazione dei fondi (Fondi.RVE) della Regione: https://www.regione.veneto.it/web/programmi-comunitari/sistemainformativofondirve Dati BUR Numero atto: 653 Data atto: 30/06/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 5850000,00 Struttura Direzione Cultura TEL 041 2792784-2719 FAX MAIL @ progettiue.cultura@regione.veneto.it PEC @ cultura@pec.regione.veneto.it Destinatari Ente Materie Cultura Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Bando [file .pdf - 827 KB] 07/07/2026 08:26:47 Numero allegato: 37284 Nome allegato: Bando [file .pdf - 827 KB] Ultima modifica: 07/07/2026 08:26:47 All. A1 Schema di strategia settoriale [file .PDF - 291 KB] 08/07/2026 10:10:20 Numero allegato: 37297 Nome allegato: All. A1 Schema di strategia settoriale [file .PDF - 291 KB] Ultima modifica: 08/07/2026 10:10:20 All. A1 Schema di strategia editabile [file .docx - 138 KB] 07/07/2026 08:29:24 Numero allegato: 37287 Nome allegato: All. A1 Schema di strategia editabile [file .docx - 138 KB] Ultima modifica: 07/07/2026 08:29:24 All. A2 Relazione tecnico illustrativa [file .PDF - 341 KB] 08/07/2026 10:10:58 Numero allegato: 37298 Nome allegato: All. A2 Relazione tecnico illustrativa [file .PDF - 341 KB] Ultima modifica: 08/07/2026 10:10:58 All. A2 Relazione illustrativa editabile [file .docx - 13 KB] 07/07/2026 08:30:35 Numero allegato: 37289 Nome allegato: All. A2 Relazione illustrativa editabile [file .docx - 13 KB] Ultima modifica: 07/07/2026 08:30:35 All. A3 Verifica climatica [file .PDF - 324 KB] 08/07/2026 10:11:34 Numero allegato: 37299 Nome allegato: All. A3 Verifica climatica [file .PDF - 324 KB] Ultima modifica: 08/07/2026 10:11:34 All. A3 Verifica climatica editabile [file .docx - 2425 KB] 08/07/2026 10:15:24 Numero allegato: 37301 Nome allegato: All. A3 Verifica climatica editabile [file .docx - 2425 KB] Ultima modifica: 08/07/2026 10:15:24 All. A4 Elenco comuni aree interne [file .PDF - 303 KB] 08/07/2026 10:12:12 Numero allegato: 37300 Nome allegato: All. A4 Elenco comuni aree interne [file .PDF - 303 KB] Ultima modifica: 08/07/2026 10:12:12",
-        "detailFetchOk": false,
+        "detailFetchOk": true,
         "sourceStale": true
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -14637,7 +14643,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -14737,7 +14743,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -14839,7 +14845,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -14939,7 +14945,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -15040,7 +15046,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -15145,7 +15151,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -15250,7 +15256,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -15258,10 +15264,10 @@
       "id": "REG-AUTO-4D19CF6A3B12",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13338&fromPage=Elenco&high=",
-      "contentHash": "dc34120c34fc6e9030cc5b6885eabd05735afa336283dbb4f1eb8c0e5f49e828",
-      "version": 227,
+      "contentHash": "2aa3f3121169467242d25c081618596add1507960f77aab73f5d56621555e4b8",
+      "version": 228,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15334,28 +15340,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13338&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 22/09/2026 Scadenza: 19/01/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027 Azione 1.3.11 sub A - Interventi a sostegno delle imprese culturali, creative e dell'audiovisivo - Sub A \"Consolidamento di imprese esistenti\" - II edizione Oggetto PR Veneto FESR 2021-2027, Priorità 1 “Un'Europa più competitiva e intelligente attraverso la promozione di una trasformazione economica innovativa e intelligente e della connettività regionale alle tecnologie dell'informazione e della comunicazione (TIC)”. Obiettivo Specifico 1.3 “Rafforzare la crescita sostenibile e la competitività delle PMI e la creazione di posti di lavoro nelle PMI, anche grazie agli investimenti produttivi. Azione 1.3.11 “Interventi a sostegno delle imprese culturali, creative e dell’audiovisivo. Sub A - Consolidamento di imprese esistenti”. Approvazione “Bando Azione 1.3.11 Interventi a sostegno delle imprese culturali, creative e dell’audiovisivo - Sub A “Consolidamento di imprese esistenti” – II edizione. Nuovo Allegato A1 \"Codici ATECO\" approvato con DDR n. 19985 del 15.10.2026 La domanda va presentata: dalle ore 10:00 del giorno 15.10.2026 alle ore 17:00 del giorno 19.01.2027 esclusivamente per via telematica al seguente link: https://www.regione.veneto.it/web/programmi-comunitari/sistemainformativofondirve Per informazioni: AVEPA – Area Gestione FESR Tel. 0497708711 Mail: gestione.fesr@avepa.it Modulistica e allegati tecnici approvati con DDR n. 18909 del 24.09.2026 Dati BUR Numero atto: 993 Data atto: 15/09/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 4294000,00 Struttura Direzione Cultura TEL 041 2792784 FAX MAIL @ progettiue.cultura@regione.veneto.it PEC @ cultura@pec.regione.veneto.it Destinatari Impresa Materie Cultura Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Bando [file .pdf - 671 KB] 23/09/2026 13:02:43 Numero allegato: 37812 Nome allegato: Bando [file .pdf - 671 KB] Ultima modifica: 23/09/2026 13:02:43 All.A1 Codici ATECO [file .pdf - 190 KB] 20/10/2026 12:41:32 Numero allegato: 38016 Nome allegato: All.A1 Codici ATECO [file .pdf - 190 KB] Ultima modifica: 20/10/2026 12:41:32 All.A2 Proposta progettuale editabile [file .docx - 205 KB] 28/09/2026 08:36:04 Numero allegato: 37847 Nome allegato: All.A2 Proposta progettuale editabile [file .docx - 205 KB] Ultima modifica: 28/09/2026 08:36:04 All.A2 Proposta progettuale [file .pdf - 190 KB] 28/09/2026 08:36:26 Numero allegato: 37848 Nome allegato: All.A2 Proposta progettuale [file .pdf - 190 KB] Ultima modifica: 28/09/2026 08:36:26 All.A3 Polizza catastrofale editabile [file .docx - 13 KB] 28/09/2026 09:59:41 Numero allegato: 37852 Nome allegato: All.A3 Polizza catastrofale editabile [file .docx - 13 KB] Ultima modifica: 28/09/2026 09:59:41 All.A3 Polizza catastrofale [file .pdf - 67 KB] 28/09/2026 08:36:59 Numero allegato: 37849 Nome allegato: All.A3 Polizza catastrofale [file .pdf - 67 KB] Ultima modifica: 28/09/2026 08:36:59 All.A4 Relazione editabile [file .docx - 13 KB] 28/09/2026 08:37:33 Numero allegato: 37850 Nome allegato: All.A4 Relazione editabile [file .docx - 13 KB] Ultima modifica: 28/09/2026 08:37:33 All.A4 Relazione [file .pdf - 125 KB] 28/09/2026 08:38:02 Numero allegato: 37851 Nome allegato: All.A4 Relazione [file .pdf - 125 KB] Ultima modifica: 28/09/2026 08:38:02 FAQ [file .pdf - 70 KB] 25/11/2026 08:41:38 Numero allegato: 38275 Nome allegato: FAQ [file .pdf - 70 KB] Ultima modifica: 25/11/2026 08:41:38",
-        "detailFetchOk": false,
+        "detailFetchOk": true,
         "sourceStale": true
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -15450,7 +15462,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -15458,14 +15470,14 @@
       "id": "REG-AUTO-77C619EEDA39",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13057&fromPage=Elenco&high=",
-      "contentHash": "be31c4fc9d865c302ce5a40f4cc14cf55ccc4001dfef7b797cb928e0174ae191",
-      "version": 229,
+      "contentHash": "fdbcc8440ba8651ad28382cf47dad050afb10f3bb9a74d632a1cb1bc4885fb01",
+      "version": 230,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-11-29T08:33:31+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "sourceStale"
+        "detailFetchOk"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15532,34 +15544,28 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13057&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 30/04/2026 Scadenza: 02/02/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027 Azione 1.3.11 Sub C - \"Interventi a favore della produzione cinematografica e audiovisiva\" Oggetto PR Veneto FESR 2021-2027. Priorità 1 OS 1.3 Azione 1.3.11 “Interventi a sostegno delle imprese culturali, creative e dell’audiovisivo - Sub C - Produzione audiovisiva\". Approvazione bando anno 2026 “Erogazione di contributi a favore della produzione cinematografica e audiovisiva”. La domanda va presentata esclusivamente per via telematica utilizzando il seguente link: https://www.regione.veneto.it/web/programmi-comunitari/sistemainformativofondirve dalle ore 10:00 del 12 maggio 2026 alle ore 17:00 del 30 giugno 2026 - Primo sportello importo - € 1.840.000,00 dalle ore 10:00 del 1 dicembre 2026 alle ore 17:00 del 2 febbraio 2027 - Secondo sportello importo - € 1.840.000,00 Per informazioni: AVEPA – Area Gestione FESR Tel. 0497708711 Mail: gestione.fesr@avepa.it Dati BUR Numero atto: 285 Data atto: 28/04/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 3680000,00 Struttura Direzione Beni Attivita' Culturali E Sport TEL 041 279 2604 - 2414 FAX 0412792783 MAIL @ spettacolocultura@regione.veneto.it PEC @ cultura@pec.regione.veneto.it Destinatari Impresa Materie Cultura Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Allegato A - bando [file .pdf - 894 KB] 08/05/2026 18:30:43 Numero allegato: 36797 Nome allegato: Allegato A - bando [file .pdf - 894 KB] Ultima modifica: 08/05/2026 18:30:43 All.A1 Scheda progetto [file .pdf - 251 KB] 08/05/2026 18:31:12 Numero allegato: 36798 Nome allegato: All.A1 Scheda progetto [file .pdf - 251 KB] Ultima modifica: 08/05/2026 18:31:12 All.A1 Scheda progetto editabile [file .docx - 3130 KB] 08/05/2026 18:31:30 Numero allegato: 36799 Nome allegato: All.A1 Scheda progetto editabile [file .docx - 3130 KB] Ultima modifica: 08/05/2026 18:31:30 All.A2 Costi e orari dipendenti [file .pdf - 181 KB] 08/05/2026 18:31:50 Numero allegato: 36800 Nome allegato: All.A2 Costi e orari dipendenti [file .pdf - 181 KB] Ultima modifica: 08/05/2026 18:31:50 All.A3 Dichiarazione dipendenti [file .pdf - 225 KB] 08/05/2026 18:32:13 Numero allegato: 36801 Nome allegato: All.A3 Dichiarazione dipendenti [file .pdf - 225 KB] Ultima modifica: 08/05/2026 18:32:13 All.A3 Dichiarazione dipendenti edit. [file .docx - 198 KB] 08/05/2026 18:34:56 Numero allegato: 36805 Nome allegato: All.A3 Dichiarazione dipendenti edit. [file .docx - 198 KB] Ultima modifica: 08/05/2026 18:34:56 All.A4 Elenco spese ammissibili [file .pdf - 213 KB] 08/05/2026 18:33:34 Numero allegato: 36803 Nome allegato: All.A4 Elenco spese ammissibili [file .pdf - 213 KB] Ultima modifica: 08/05/2026 18:33:34 All.A5 Certificazione ambientale [file .pdf - 182 KB] 08/05/2026 18:34:24 Numero allegato: 36804 Nome allegato: All.A5 Certificazione ambientale [file .pdf - 182 KB] Ultima modifica: 08/05/2026 18:34:24 All.A5 Certificazione ambientale edit. [file .docx - 198 KB] 08/05/2026 18:36:23 Numero allegato: 36806 Nome allegato: All.A5 Certificazione ambientale edit. [file .docx - 198 KB] Ultima modifica: 08/05/2026 18:36:23 All.A6 Referenze bancarie [file .pdf - 201 KB] 08/05/2026 18:38:17 Numero allegato: 36809 Nome allegato: All.A6 Referenze bancarie [file .pdf - 201 KB] Ultima modifica: 08/05/2026 18:38:17 All.A6 Referenze bancarie editabile [file .docx - 12 KB] 08/05/2026 18:37:37 Numero allegato: 36808 Nome allegato: All.A6 Referenze bancarie editabile [file .docx - 12 KB] Ultima modifica: 08/05/2026 18:37:37 All.A7 Dichiarazione spese ricettive [file .pdf - 224 KB] 08/05/2026 18:39:42 Numero allegato: 36810 Nome allegato: All.A7 Dichiarazione spese ricettive [file .pdf - 224 KB] Ultima modifica: 08/05/2026 18:39:42 All.A7 Dich. spese ricettive editabile [file .docx - 198 KB] 08/05/2026 18:41:10 Numero allegato: 36811 Nome allegato: All.A7 Dich. spese ricettive editabile [file .docx - 198 KB] Ultima modifica: 08/05/2026 18:41:10 All.A8 Schema di relazione finale [file .pdf - 205 KB] 08/05/2026 18:41:57 Numero allegato: 36812 Nome allegato: All.A8 Schema di relazione finale [file .pdf - 205 KB] Ultima modifica: 08/05/2026 18:41:57 All.A8 Schema di relazione finale edit. [file .docx - 18 KB] 08/05/2026 18:42:23 Numero allegato: 36813 Nome allegato: All.A8 Schema di relazione finale edit. [file .docx - 18 KB] Ultima modifica: 08/05/2026 18:42:23 All.A9 Dich. polizza catastrofale [file .pdf - 223 KB] 08/05/2026 18:43:17 Numero allegato: 36814 Nome allegato: All.A9 Dich. polizza catastrofale [file .pdf - 223 KB] Ultima modifica: 08/05/2026 18:43:17 All.A9 Dich. polizza catastrofale edit. [file .docx - 14 KB] 08/05/2026 18:43:39 Numero allegato: 36815 Nome allegato: All.A9 Dich. polizza catastrofale edit. [file .docx - 14 KB] Ultima modifica: 08/05/2026 18:43:39",
-        "detailFetchOk": true,
+        "detailFetchOk": false,
         "sourceStale": true
       },
       "triage": {
-        "status": "ai-required",
+        "status": "source-unavailable",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "destinatari_da_interpretare"
+          "fonte_non_accessibile"
         ],
         "evidence": [
-          "titolo_specifico",
-          "fonte_ufficiale_collegata",
-          "territorio_noto",
-          "natura_bando_riconoscibile",
-          "testo_sufficiente",
-          "stato_o_scadenza_noti"
+          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
         ],
         "audience": {
-          "known": false,
           "scope": "unknown",
-          "evidence": [],
           "specificLegalFormConfirmed": false,
+          "known": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -15661,7 +15667,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -15766,7 +15772,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -15871,7 +15877,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -15879,14 +15885,14 @@
       "id": "REG-AUTO-8F97D7B298AC",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11598&fromPage=Elenco&high=",
-      "contentHash": "5cbfd64098856824955a8e43ece94ba3209031797b22a6f4391b2afc3ac9e96c",
-      "version": 226,
+      "contentHash": "296823a205bfad47aa209def3a534b743b2e5f618cde22ec75ed5f8585cf2379",
+      "version": 227,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-11-29T08:33:31+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "sourceStale"
+        "detailFetchOk"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15953,34 +15959,28 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11598&fromPage=Elenco&high=",
         "sourceStatus": "aperto",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 03/12/2024 Scadenza: 31/12/2029 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027 - Fondo Veneto Energia - Sezione Efficientamento energetico delle imprese Oggetto Con DGR n. 1418 del 28 novembre 2024, sono state approvate le Disposizioni Operative per l’attuazione della “Sezione Efficientamento energetico delle imprese” del “Fondo Veneto Energia”, a sua volta incluso nel “Fondo di Partecipazione PR Veneto FESR 2021-2027” affidato alla gestione di Veneto Innovazione S.p.A. La Sezione, che si configura come strumento finanziario, è destinata a promuovere azioni mirate a migliorare l'efficienza energetica del tessuto produttivo veneto, in termini di riduzione dei consumi energetici e di minori emissioni di gas a effetto serra, nonché a potenziare l'utilizzo di energia da fonti rinnovabili. La “Sezione Efficientamento energetico delle imprese” da attuazione al PR Veneto FESR, Priorità 2, OS 2.1 - Azione 2.1.2 “Efficientamento energetico imprese”. --- Tutte le specifiche concernenti le modalità di funzionamento della Sezione e la relativa modulistica sono reperibili alla seguente pagina https://www.venetosviluppo.it/index.php/finanza-agevolata/fondo-di-partecipazione-pr-veneto-fesr-2021-2027?view=article&id=319:efficientamento-energetico-imprese-azione-2-1-2&catid=24:veneto-innovazione-finanza-agevolata Per informazioni è possibile rivolgersi a: Veneto Innovazione S.p.A. – Area Agevolazioni Tel Centralino: (+39) 041 3967211 Tel Area Agevolazioni: (+39) 041 3967251 (il numero è attivo dal lunedì al venerdì dalle ore 9.00 alle ore 13.00) email: agevolazioni@venetoinnovazione.it pec: agevolazioni@pec.venetoinnovazione.it Dati BUR Numero atto: 1418 Data atto: 28/11/2024 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 31000000,00 Struttura Direzione Ricerca Innovazione E Competitivita' Energetica TEL 041 2794273 FAX MAIL @ ricercainnovazionenergia@regione.veneto.it PEC @ ricercainnovazionenergia@pec.regione.veneto.it Destinatari Impresa Materie Energia Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR 1418_2024 [file .pdf - 258 KB] 04/03/2025 15:00:16 Numero allegato: 32430 Nome allegato: DGR 1418_2024 [file .pdf - 258 KB] Ultima modifica: 04/03/2025 15:00:16 DGR 1418_2024_Allegato_A [file .pdf - 759 KB] 04/03/2025 15:00:16 Numero allegato: 32431 Nome allegato: DGR 1418_2024_Allegato_A [file .pdf - 759 KB] Ultima modifica: 04/03/2025 15:00:16",
-        "detailFetchOk": true,
+        "detailFetchOk": false,
         "sourceStale": true
       },
       "triage": {
-        "status": "ai-required",
+        "status": "source-unavailable",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "destinatari_da_interpretare"
+          "fonte_non_accessibile"
         ],
         "evidence": [
-          "titolo_specifico",
-          "fonte_ufficiale_collegata",
-          "territorio_noto",
-          "natura_bando_riconoscibile",
-          "testo_sufficiente",
-          "stato_o_scadenza_noti"
+          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
         ],
         "audience": {
-          "known": false,
           "scope": "unknown",
-          "evidence": [],
           "specificLegalFormConfirmed": false,
+          "known": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -16083,7 +16083,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -16186,7 +16186,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -16286,7 +16286,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -16948,9 +16948,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/dgr-n-637-2023-patrocinio-oneroso-per-iniziative-di-interesse-pubblico-iii-quadrimestre-2026/",
       "contentHash": "cd01fa5471b2528065b8757b0b569931316b6c143cf7027031cda6408859c188",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -17048,7 +17048,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -17150,7 +17150,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -17159,9 +17159,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fc-imprese/",
       "contentHash": "ac9e0974fc6d07fa20395530041f0da4259704d73a9f42335cf77d48a7ed6a88",
-      "version": 239,
+      "version": 241,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -17258,7 +17258,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -17267,9 +17267,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fc-voucher-professionisti/",
       "contentHash": "7eb654b4203ba595429e41b6ac6df5a99c216b1940432c8c2c9021503714f142",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -17364,7 +17364,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -17461,7 +17461,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -17561,7 +17561,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -17658,7 +17658,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -17756,7 +17756,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -17858,7 +17858,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -17957,7 +17957,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18056,7 +18056,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18156,7 +18156,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18258,7 +18258,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18360,7 +18360,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18459,7 +18459,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18559,7 +18559,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18658,7 +18658,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18754,7 +18754,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18850,7 +18850,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -18950,7 +18950,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -19046,7 +19046,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -19146,7 +19146,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -19155,9 +19155,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/lavori-di-riparazione-di-dispositivi-mobili-in-dotazione-al-corpo-della-polizialocale-di-matera/",
       "contentHash": "c77b675d341c3a9170539530b4e0a3013974a45fa76c27732b1da0d3f15cf576",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19256,7 +19256,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -19354,7 +19354,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -19363,9 +19363,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-per-il-finanziamento-di-interventi-di-efficientamento-energetico-e-miglioramento-degli-impianti-di-illuminazione-pubblica/",
       "contentHash": "86911cdfa0b994bd094cffd1a3c219e8c1635e4e02aba841f47ea986023e9071",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19466,7 +19466,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -19475,9 +19475,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-contratti-di-sviluppo-a-valenza-regionale/",
       "contentHash": "9b2b690696416766d99f9ec2a75ecf8e9681f8a8db0784e6d84f9ea9dd856e55",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19573,7 +19573,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -19582,9 +19582,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-basilavoro-2-0-incentivi-alle-imprese-per-lassunzione-stabile-di-lavoratori-disoccupati-e-provenienti-da-crisi-industriali/",
       "contentHash": "5b8f23fc837f13d4262764ed8e614ead5f707ee7b0db8643caa5fec1402c16a6",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19685,7 +19685,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -19694,9 +19694,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-basilstep-tirocini-e-lavoro/",
       "contentHash": "f5602e36c39e7fc67d7da0f39ef01e25009979ea7e8a7724ea9acc67f1ba01f8",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19792,7 +19792,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -19801,9 +19801,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-pronti-per-lexport-misure-di-internazionalizzazione-per-le-imprese-lucane/",
       "contentHash": "8a50c2acc03219f78000711c392c0d5977e6b46ed292aa5c3779a6136978bc9e",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19902,7 +19902,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -20004,7 +20004,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20105,7 +20105,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20205,7 +20205,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20303,7 +20303,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20404,7 +20404,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20501,7 +20501,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20599,7 +20599,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20696,7 +20696,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20798,7 +20798,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -20899,7 +20899,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21001,7 +21001,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21103,7 +21103,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21200,7 +21200,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21300,7 +21300,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21402,7 +21402,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21498,7 +21498,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21600,7 +21600,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21699,7 +21699,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21801,7 +21801,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -21903,7 +21903,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22005,7 +22005,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22107,7 +22107,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22205,7 +22205,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22303,7 +22303,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22404,7 +22404,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22504,7 +22504,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22604,7 +22604,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22706,7 +22706,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22805,7 +22805,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -22907,7 +22907,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23009,7 +23009,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23111,7 +23111,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23213,7 +23213,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23315,7 +23315,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23417,7 +23417,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23516,7 +23516,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23618,7 +23618,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23718,7 +23718,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23820,7 +23820,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -23917,7 +23917,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24019,7 +24019,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24121,7 +24121,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24218,7 +24218,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24320,7 +24320,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24417,7 +24417,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24519,7 +24519,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24621,7 +24621,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24719,7 +24719,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24820,7 +24820,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -24922,7 +24922,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25023,7 +25023,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25123,7 +25123,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25223,7 +25223,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25319,7 +25319,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25421,7 +25421,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25518,7 +25518,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25620,7 +25620,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25719,7 +25719,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25818,7 +25818,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25915,7 +25915,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -25924,9 +25924,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-per-la-presentazione-delle-domande-di-accesso-al-fondo-microfinanza-fse-2021-2027/",
       "contentHash": "b897e6d67f0172eca0b3577dbcfb92d3e7aaf3b75c50bd130ef4e175f73de8cd",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26024,7 +26024,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -26122,7 +26122,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -26221,7 +26221,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -26230,9 +26230,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/struttura-residenziale-per-anziani-nel-comune-di-grottole/",
       "contentHash": "af0f1e244912579f44fe669101f0b5cb9487a418ee937b2417b96e773a4f4abb",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26326,7 +26326,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -26335,9 +26335,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/patto-territoriale-basilicata-nord-occidentale-adeguamento-e-messa-in-sicurezza-dellinfrastruttura-viaria-savoia-basentana-connessa-allarea-pip-sita-in-loc-seta/",
       "contentHash": "8e223b39f68f2375388b6a61b8bdf8fff2c9b836468a2de6db86bad91ea1aa09",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26438,7 +26438,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -26447,9 +26447,9 @@
       "source": "Regione Liguria · Bandi",
       "sourceUrl": "https://www.regione.liguria.it/component/publiccompetitions/publiccompetition/2213:istruzione-tecnica-superiore-pogr-risorse-fse-2014-2020.html",
       "contentHash": "899f964d6910679c2a1f48a3e8755951da66d36f884d061056673f6e66e46243",
-      "version": 241,
+      "version": 243,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26547,7 +26547,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -26965,7 +26965,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -27741,9 +27741,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/concessione-demaniale-marittima-nel-comune-di-maratea-localita-porto-per-complessivi-mq-4200-al-fine-di-posizionare-tavoli-e-sedie/",
       "contentHash": "39572cf9a8e52ac18785128d7a76c2fad9b69ccdd21fc0f0b34f6147d8bef1f3",
-      "version": 148,
+      "version": 150,
       "firstSeenAt": "2026-11-02T17:09:31+01:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -27844,7 +27844,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -27853,9 +27853,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-concessione-contributi-fornitura-gratuita-o-semigratuita-dei-libri-di-testo-anno-scolastico-2026-2027/",
       "contentHash": "fad2ef6a5af7a0f9ad1b1de70a04b0105f7510f9cc099de2f06efe55a807048b",
-      "version": 142,
+      "version": 144,
       "firstSeenAt": "2026-11-03T15:30:24+01:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -27956,7 +27956,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -28289,7 +28289,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -28394,7 +28394,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -28608,7 +28608,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": true
     },
@@ -30290,7 +30290,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -30299,9 +30299,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/istruzione-formazione-lavoro/formazione-professionale/percorsi-personalizzati-allievi-disabilit-ppd-iefp-ii-iii-anno-f-2026-2027-fse-2021-2027-RLW12025050928",
       "contentHash": "036bb1b55850cf1c4e733d5b2e746538cd5cbf96dfb371132f47c48455bbf8a9",
-      "version": 54,
+      "version": 56,
       "firstSeenAt": "2026-11-18T21:37:56+01:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -30400,7 +30400,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -30517,9 +30517,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/cultura-turismo-sport/spettacolo/bando-sostegno-bande-musicali-fanfare-cori-gruppi-folk-lombardia-sensi-art-5-l-r-n-5-2025-anno-2026-RLL12026057483",
       "contentHash": "12ae4ee3aa8f425b5f29e092ee7eb378033ecc52326f1a6b7b2282b5387ccf03",
-      "version": 44,
+      "version": 46,
       "firstSeenAt": "2026-11-20T21:27:30+01:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -30615,7 +30615,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -30738,9 +30738,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/ambiente-territorio/autonomie-locali/anno-2027-contributi-iniziative-manifestazioni-rilievo-regionale-sensi-legge-regionale-n-50-1986-RLA12026057845",
       "contentHash": "0e59c571bf4126f108bde224634149585cd48479336662c7b590f303a61769a5",
-      "version": 28,
+      "version": 30,
       "firstSeenAt": "2026-11-24T00:58:41+01:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -30837,7 +30837,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -30846,9 +30846,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/cultura-turismo-sport/patrimonio-culturale/bando-sostegno-progetti-valorizzazione-promozione-presepi-tradizione-presepistica-lombarda-edizione-2026-2027-RLL12026057364",
       "contentHash": "5949d4334e8ad8709ba4d6940825ce22ff768d1aa2b694d4989828207a85a655",
-      "version": 20,
+      "version": 22,
       "firstSeenAt": "2026-11-25T22:46:49+01:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -30953,7 +30953,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -30962,9 +30962,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/sanita/monitoraggio-servizi-sanitari/daas-accreditamento-RLG12026057926",
       "contentHash": "44736c18ea7c476f1561b48bb397e0706f6c018a04971ca04bf073bfb8222c0c",
-      "version": 14,
+      "version": 16,
       "firstSeenAt": "2026-11-26T22:39:06+01:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31061,7 +31061,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -31070,9 +31070,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/sanita/monitoraggio-servizi-sanitari/daas-progetto-RLG12026057927",
       "contentHash": "2deac76fc542a5e3f242b2afa6a8ab710496f6d4112e5c1d005abc40d8dfde5b",
-      "version": 14,
+      "version": 16,
       "firstSeenAt": "2026-11-26T22:39:06+01:00",
-      "lastChangedAt": "2026-11-29T08:36:53+01:00",
+      "lastChangedAt": "2026-11-29T21:40:36+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31171,7 +31171,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     },
@@ -31276,12 +31276,12 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-11-29T08:36:53+01:00"
+        "evaluatedAt": "2026-11-29T21:40:36+01:00"
       },
       "excludedForEts": false
     }
   },
-  "triageUpdatedAt": "2026-11-29T08:36:53+01:00",
+  "triageUpdatedAt": "2026-11-29T21:40:36+01:00",
   "triageSummary": {
     "rulesResolved": 5,
     "rulesExcludedForEts": 91,
