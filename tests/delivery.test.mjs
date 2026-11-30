@@ -300,6 +300,7 @@ test('new Veneto fragility grant reaches RB-0003 without certifying undocumented
  const b=data.bandi.find(b=>b.id==='VENETO-FRAGILITA-ETS-2026');
  assert.ok(b);assert.equal(b.submissionStatus,'open');assert.equal(b.deadlineAt,'2026-12-03T23:59:00+01:00');
  assert.equal(b.maxGrant,60000);assert.deepEqual(b.territories,['veneto']);
+ assert.equal(b.sourceUrl,'https://www.regione.veneto.it/article-detail?articleGroupId=2591459&articleId=14444090');
  assert.equal(b.eligibilityStatus,'da_verificare');assert.ok(b.applicantChecks.every(c=>c.status==='unknown'));
  assert.ok(b.eligibility.some(x=>x.includes('sede legale di RB-0003 a Padova')));
  assert.ok(b.hardRequirements.some(r=>r.type==='foundation_year'&&r.max===2023));
