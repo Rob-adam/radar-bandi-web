@@ -2824,7 +2824,7 @@
         "officialSourceVerified": true,
         "deadlineVerified": true,
         "eligibilityVerified": true,
-        "verifiedAt": "2026-11-19",
+        "verifiedAt": "2026-11-30",
         "verificationNote": "Il 16/11/2026 riletti bando e allegato 1 (11 pagine complessive), pagina di iscrizione e FAQ ufficiali. Modulo operativo osservato in browser al passo 1 di 8, campi vuoti e pulsante Prosegui; nessun dato inserito né candidatura inviata. Aperto fino al 16/02/2027, nessun orario finale individuato. Nuove iniziative in Italia, un progetto per ente, massimo 20.000 € e 80%, investimenti entro 20%, liquidazione finale. Allegato 1 esclude date di avvio anteriori a ottobre 2027. Nessun minimo generale di costituzione o soglia di entrate individuato. Requisiti della cliente non documentati. Regolamento generale collegato dal bando non scaricabile in questo controllo (403), non considerato nuovamente verificato. Il 17/11/2026 le tre pagine web dinamiche sono state ricontrollate direttamente; il runner ha restituito testo insufficiente, quindi restano prove datate non monitorate automaticamente. Il monitoraggio automatico continua sul PDF ufficiale stabile. Ricontrollo 19/11/2026: pagina corrente ancora aperta dal 16/11/2026, dati sostanziali invariati.",
         "verificationEvidence": [
           {
@@ -2858,7 +2858,7 @@
       "id": "VENETO-FRAGILITA-ETS-2026",
       "title": "Veneto — contributo straordinario ETS per iniziative di supporto alle fragilità",
       "source": "Regione del Veneto",
-      "sourceUrl": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=596893",
+      "sourceUrl": "https://www.regione.veneto.it/article-detail?articleGroupId=2591459&articleId=14444090",
       "evidenceUrls": [
         "https://burv-be.regione.veneto.it/api/PublicAtti/596893/DownloadAttachmentAtto/Dgr_1333_26_AllegatoA.pdf"
       ],
@@ -2991,9 +2991,9 @@
         "verificationNote": "DGR Veneto 1333/2026 e Allegato A di 13 pagine letti integralmente il 19/11/2026. BUR 162 pubblicato il 18/11/2026; domanda via PEC entro 15 giorni dal giorno successivo, quindi 03/12/2026 ore 23:59. Verificati destinatari RUNTS con sede legale in Veneto, ambiti, costituzione minima triennale, esperienza quinquennale, costo ammissibile e dotazione di 60.000 €, cofinanziamento aggiuntivo minimo 1%, divieto di doppio finanziamento, punteggio minimo 50/100 e attuazione/rendicontazione 2026 salvo proroga. RB-0003 ha sede a Padova ed è APS RUNTS; la costituzione nel 2014 è verificata nella licenza effettiva; esperienza quinquennale, progetto, rete e capacità operativa restano da documentare.",
         "verificationEvidence": [
           {
-            "url": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=596893",
-            "checkedAt": "2026-11-19",
-            "note": "Pagina ufficiale BUR della DGR 1333/2026 letta: pubblicazione 18/11/2026, oggetto, dotazione, destinatari, macroaree, termine relativo e annualità 2026."
+            "url": "https://www.regione.veneto.it/article-detail?articleGroupId=2591459&articleId=14444090",
+            "checkedAt": "2026-11-30",
+            "note": "Pagina istituzionale Regione del Veneto ricontrollata il 30/11/2026: avviso aperto, destinatari RUNTS, macroaree e scadenza invariati. Collegamento usato come fonte primaria stabile; l’Allegato A ufficiale BUR resta la prova documentale dei requisiti."
           },
           {
             "url": "https://burv-be.regione.veneto.it/api/PublicAtti/596893/DownloadAttachmentAtto/Dgr_1333_26_AllegatoA.pdf",
