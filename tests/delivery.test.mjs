@@ -399,3 +399,28 @@ test('EU4Health conference call stays marginal until RB-0003 proves European eve
  const result=context.api.calc(b);assert.ok(result.thematicWarnings.includes('conferenze sanitarie europee da almeno 500 partecipanti in presenza'));
  assert.equal(context.api.isHighMatch(result,b),false);
 });
+
+
+test('CoPower second round is open with low affinity and documentary requirements for RB-0003',async(t)=>{
+ t.mock.timers.enable({apis:['Date'],now:new Date('2026-12-02T09:00:00+01:00')});
+ const request=()=>app.fetch(new Request('https://test.local/radar_bandi_catalogo_extra.json?region=Veneto&scope=national'),env);
+ const b=(await(await request()).json()).bandi.find(b=>b.id==='OXFAM-COPOWER-2026-R2');
+ assert.ok(b);assert.equal(b.sourceStatus,'aperto');assert.equal(b.submissionStatus,'open');
+ assert.equal(b.opening,'2026-12-01');assert.equal(b.deadlineAt,'2027-03-01T15:00:00+01:00');
+ assert.equal(b.fund,100000);assert.equal(b.maxGrant,50000);
+ assert.equal(b.foundationYear,null);assert.equal(b.annualRevenue,null);assert.deepEqual(b.territories,['italia']);
+ assert.equal(b.eligibilityStatus,'da_verificare');assert.ok(b.applicantChecks.every(c=>c.status==='unknown'));
+ assert.ok(b.hardRequirements.some(r=>r.label.includes('almeno 2 anni di esperienza specifica')));
+ assert.ok(b.hardRequirements.some(r=>r.label.includes('40%')&&r.label.includes('due bilanci')));
+ assert.ok(b.hardRequirements.some(r=>r.label.includes('1° marzo 2027 ore 15:00')));
+ assert.equal(b.tracking.publicationReviewId,'review-20261202-OXFAM-COPOWER-2026-R2');
+ const planned=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_programmati.json',import.meta.url),'utf8'));
+ assert.ok(!planned.bandi.some(x=>x.id===b.id));
+ const source=fs.readFileSync(new URL('../public/index.html',import.meta.url),'utf8').match(/<script>([\s\S]*?)<\/script>/)[1];
+ const prefix=source.slice(0,source.indexOf('const favoriteKey='));const nodes=new Map();
+ const licensedProfile={...profile,areas:'Salute e sanità, Sociale e welfare, Disabilità e autonomia, Ricerca e innovazione',activities:'Supporto e orientamento utenti, Assistenza ai pazienti, Riabilitazione, Supporto psicologico, Prevenzione e screening, Informazione e sensibilizzazione, Eventi e manifestazioni, Volontariato, Acquisto attrezzature',subSector:'Pneumologia e malattie respiratorie, Fibrosi polmonare e interstiziopatie, Malattie rare, Salute mentale, Disabilità, Famiglie',beneficiaries:'Pazienti, Caregiver, Famiglie, Persone con disabilità, Anziani, Donne',statutoryPurposes:'Tutela della salute, Miglioramento qualità di vita, Supporto a pazienti e caregiver, Prevenzione e informazione sanitaria, Promozione della ricerca, Educazione e formazione, Promozione del volontariato, Sostegno alle famiglie, Sviluppo e rafforzamento del Terzo settore',capabilities:'Collaborazione con ospedali e strutture sanitarie, Gestione progetti finanziati, Organizzazione eventi, Screening e prevenzione, Servizi di supporto ai beneficiari, Formazione, Comunicazione e sensibilizzazione, Acquisto e gestione attrezzature'};
+ const context={document:{getElementById:id=>{if(!nodes.has(id))nodes.set(id,{});return nodes.get(id)}},location:{search:'?p='+Buffer.from(JSON.stringify(licensedProfile)).toString('base64url')},localStorage:{getItem:()=>null},URLSearchParams,TextDecoder,Uint8Array,atob,Intl,Date,console};
+ vm.createContext(context);vm.runInContext(prefix+'globalThis.api={calc};})();',context);
+ const result=context.api.calc(b);assert.ok(result.score<35,`expected marginal affinity, got ${result.score}`);
+ assert.equal(result.eligibilityState,'verify');
+});

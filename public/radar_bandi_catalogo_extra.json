@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30/11/2026 08:16",
+  "updatedAt": "02/12/2026 07:49",
   "schemaVersion": 5,
   "bandi": [
     {
@@ -3606,7 +3606,153 @@
         ],
         "publicationReviewId": "review-20261127-EU4HEALTH-OA-G-26-27"
       }
+    },
+    {
+      "id": "OXFAM-COPOWER-2026-R2",
+      "title": "CoPower — seconda finestra nazionale 2026/2027",
+      "source": "Oxfam Italia ETS",
+      "sourceUrl": "https://www.oxfamitalia.org/copower/",
+      "applicationUrl": "https://www.oxfamitalia.org/copower/",
+      "evidenceUrls": [
+        "https://www.oxfamitalia.org/wp-content/uploads/2026/11/Bando_CoPower_v2.pdf"
+      ],
+      "opening": "2026-12-01",
+      "openingDate": "2026-12-01",
+      "opensAt": "2026-12-01T00:00:00+01:00",
+      "deadline": "2027-03-01",
+      "deadlineAt": "2027-03-01T15:00:00+01:00",
+      "status": "aperto",
+      "sourceStatus": "aperto",
+      "submissionStatus": "open",
+      "openingVerifiedAt": "2026-12-02T07:49:00+01:00",
+      "openingEvidenceUrl": "https://www.oxfamitalia.org/copower/",
+      "newOpeningUntil": "2026-12-09T00:00:00+01:00",
+      "fund": 100000,
+      "maxGrant": 50000,
+      "foundationYear": null,
+      "annualRevenue": null,
+      "grantLabel": "Contributo massimo per progetto",
+      "aid": "Seconda finestra con dotazione di 100.000 €. Contributi a importo fisso da 5.000 € a 50.000 €, senza cofinanziamento obbligatorio. Il contributo richiesto non può superare il 40% della media delle entrate degli ultimi due bilanci approvati, non antecedenti al 2023. Progetti da 6 a 16 mesi.",
+      "territories": [
+        "italia"
+      ],
+      "legalForms": [
+        "aps",
+        "odv",
+        "ets",
+        "associazione",
+        "fondazione",
+        "comitato",
+        "ente non profit"
+      ],
+      "sectors": [
+        "violenza di genere",
+        "diritti delle donne",
+        "pratiche dannose"
+      ],
+      "beneficiaries": [
+        "donne vittime di violenza",
+        "ragazze vittime di violenza",
+        "minori esposti alla violenza di genere"
+      ],
+      "activities": [
+        "servizi antiviolenza",
+        "protezione delle sopravvissute",
+        "contrasto alle mutilazioni genitali femminili",
+        "contrasto ai matrimoni forzati",
+        "supporto centrato sulle sopravvissute"
+      ],
+      "purposes": [
+        "prevenzione della violenza di genere",
+        "protezione delle sopravvissute",
+        "riduzione delle pratiche dannose"
+      ],
+      "keywords": [
+        "CoPower",
+        "violenza di genere",
+        "donne",
+        "ragazze",
+        "mutilazioni genitali femminili",
+        "matrimoni forzati",
+        "Oxfam"
+      ],
+      "tags": [
+        "Nazionale",
+        "ETS",
+        "Violenza di genere",
+        "Donne e ragazze",
+        "Esperienza specialistica",
+        "Capacità economica"
+      ],
+      "eligibility": [
+        "Sono ammessi enti del Terzo settore senza scopo di lucro, fondazioni, associazioni, comitati e altri enti disciplinati dagli articoli 14–42 del Codice civile. La forma APS di RB-0003 è coerente in linea generale; l'iscrizione al RUNTS non è indicata come requisito autonomo.",
+        "Il proponente o capofila deve essere costituito da almeno 2 anni e documentare almeno 2 anni di esperienza specifica su violenza di genere, diritti delle donne o pratiche dannose. Ogni partner deve essere costituito da almeno 2 anni e avere almeno 1 anno di esperienza pertinente.",
+        "È ammessa la candidatura singola oppure un partenariato con un capofila e al massimo 2 partner. Ogni ente può partecipare a una sola proposta per ciascuna scadenza.",
+        "Il progetto deve rientrare in una delle due linee dell'avviso e applicare un approccio centrato sulle sopravvissute, informato sul trauma e intersezionale; se coinvolge minori sono richieste misure di tutela.",
+        "Il profilo RB-0003 documenta sede a Padova, operatività nazionale, forma APS e attività di sostegno, ma non documenta esperienza specialistica pluriennale sulla violenza di genere, capacità economica, bilanci, partenariato o documenti di candidatura. L'affinità tematica resta quindi bassa e non equivale ad ammissibilità.",
+        "Domanda online entro il 1° marzo 2027 alle ore 15:00, con formulario, budget, checklist e dichiarazioni richieste; dopo l'invio la pagina prevede conferma automatica e questionario di valutazione."
+      ],
+      "hardRequirements": [
+        {
+          "type": "document",
+          "label": "Proponente o capofila costituito da almeno 2 anni e con almeno 2 anni di esperienza specifica in violenza di genere, diritti delle donne o pratiche dannose; per ogni partner: costituzione da almeno 2 anni ed esperienza pertinente di almeno 1 anno."
+        },
+        {
+          "type": "document",
+          "label": "Contributo richiesto tra 5.000 € e 50.000 € e non superiore al 40% della media delle entrate degli ultimi due bilanci approvati, non antecedenti al 2023; bilanci e calcolo devono essere documentati."
+        },
+        {
+          "type": "document",
+          "label": "Una sola proposta per ente e per scadenza; in partenariato sono ammessi un capofila e al massimo 2 partner, tutti in possesso dei requisiti."
+        },
+        {
+          "type": "document",
+          "label": "Progetto coerente con una delle due linee dell'avviso, della durata da 6 a 16 mesi, con approccio centrato sulle sopravvissute, informato sul trauma e intersezionale; misure di safeguarding se sono coinvolti minori."
+        },
+        {
+          "type": "document",
+          "label": "Domanda completa inviata tramite il modulo online entro il 1° marzo 2027 ore 15:00, con formulario, budget, checklist e dichiarazioni richieste dall'avviso."
+        }
+      ],
+      "hardKeyword": "esperienza specialistica nella violenza di genere",
+      "applicantChecks": [
+        {
+          "label": "Anno di costituzione ed esperienza documentata di RB-0003 nella violenza di genere, nei diritti delle donne o nelle pratiche dannose.",
+          "status": "unknown"
+        },
+        {
+          "label": "Media delle entrate degli ultimi due bilanci approvati e rispetto del limite del 40% per il contributo richiesto.",
+          "status": "unknown"
+        },
+        {
+          "label": "Linea progettuale, eventuali partner, safeguarding, formulario, budget, checklist e dichiarazioni di candidatura.",
+          "status": "unknown"
+        }
+      ],
+      "eligibilityStatus": "da_verificare",
+      "tracking": {
+        "needsAnalysis": false,
+        "specificLegalFormConfirmed": true,
+        "officialSourceVerified": true,
+        "deadlineVerified": true,
+        "eligibilityVerified": true,
+        "verifiedAt": "2026-12-02",
+        "verificationNote": "Pagina ufficiale e bando corrente verificati il 02/12/2026. Il modulo di candidatura è ora effettivamente attivo e la seconda finestra è aperta fino al 01/03/2027 ore 15:00. Per RB-0003 restano non documentati esperienza specialistica pluriennale sulla violenza di genere, bilanci e limite del 40%, progetto, eventuali partner e allegati; il match resta basso e non certifica ammissibilità.",
+        "verificationEvidence": [
+          {
+            "url": "https://www.oxfamitalia.org/copower/",
+            "checkedAt": "2026-12-02",
+            "note": "Pagina ufficiale verificata il 02/12/2026: seconda finestra dal 01/12/2026 al 01/03/2027 ore 15:00; il modulo espone i campi obbligatori, il caricamento dei documenti, le dichiarazioni e il pulsante Invia."
+          },
+          {
+            "url": "https://www.oxfamitalia.org/wp-content/uploads/2026/11/Bando_CoPower_v2.pdf",
+            "checkedAt": "2026-12-02",
+            "note": "Bando ufficiale versione corrente: dotazione 100.000 €, contributi 5.000–50.000 €, durata 6–16 mesi, requisiti di costituzione ed esperienza, limite del 40% sulla media delle entrate e procedura di invio online."
+          }
+        ],
+        "publicationReviewId": "review-20261202-OXFAM-COPOWER-2026-R2"
+      }
     }
   ],
-  "publishedAt": "2026-11-30T08:16:45+01:00"
+  "publishedAt": "2026-12-02T07:49:00+01:00"
 }

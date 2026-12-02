@@ -7,18 +7,20 @@ const future={id:'future-example',title:'Iniziativa futura',status:'programmato'
 test('verified Cattolica opening is published once and excluded from future counts',()=>{
  const live=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_catalogo_extra.json',import.meta.url))).bandi.filter(b=>b.id==='CATTOLICA-UNA-MANO-2026');
  assert.equal(live.length,1);assert.equal(live[0].submissionStatus,'open');
- assert.ok(!records.some(b=>['EU4HEALTH-OA-g-26-91','CATTOLICA-UNA-MANO-2026'].includes(b.id)));
- assert.equal(records.length,1);
+ assert.ok(!records.some(b=>['EU4HEALTH-OA-g-26-91','CATTOLICA-UNA-MANO-2026','OXFAM-COPOWER-2026-R2'].includes(b.id)));
+ assert.equal(records.length,0);
 });
-test('CoPower second round stays scheduled and is shown only to a coherent profile',()=>{
- const b=records.find(item=>item.id==='OXFAM-COPOWER-2026-R2');
- assert.ok(b);
- assert.equal(b.status,'programmato');
- assert.equal(b.submissionStatus,'forthcoming');
+test('CoPower second round is promoted only after the official application form opens',()=>{
+ const live=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_catalogo_extra.json',import.meta.url))).bandi.filter(item=>item.id==='OXFAM-COPOWER-2026-R2');
+ assert.equal(live.length,1);
+ const b=live[0];
+ assert.equal(b.status,'aperto');
+ assert.equal(b.submissionStatus,'open');
  assert.equal(b.opening,'2026-12-01');
- assert.equal(b.deadline,'2027-03-01');
- assert.match(renderPlannedOpportunities(records,{areas:'salute',beneficiaries:'Donne'}),/CoPower — seconda finestra/);
- assert.doesNotMatch(renderPlannedOpportunities(records,{areas:'salute',beneficiaries:'Pazienti'}),/CoPower — seconda finestra/);
+ assert.equal(b.deadlineAt,'2027-03-01T15:00:00+01:00');
+ assert.equal(b.tracking.publicationReviewId,'review-20261202-OXFAM-COPOWER-2026-R2');
+ assert.ok(b.applicantChecks.every(check=>check.status==='unknown'));
+ assert.equal(records.find(item=>item.id===b.id),undefined);
 });
 test('a future notice stays separate until candidacy is verified',()=>{
  const b=future;
