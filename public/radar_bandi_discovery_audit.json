@@ -3,8 +3,8 @@
   "total": 135,
   "counts": {
     "not_a_call": 3,
-    "documentary_review": 30,
-    "source_unavailable": 14,
+    "documentary_review": 28,
+    "source_unavailable": 16,
     "not_a_new_grant": 6,
     "not_a_grant": 82
   },
@@ -17,8 +17,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-B502E34F2C01",
@@ -27,8 +27,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "RLL12026057364",
@@ -37,8 +37,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "RLL12026057483",
@@ -47,8 +47,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-817347F304D1",
@@ -57,7 +57,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -67,17 +67,17 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
       "id": "REG-AUTO-2E186EB8F13A",
       "title": "Secondo bando pubblico per l'avvio di iniziative per il recupero e la ricollocazione dei Leoni Marciani. Spese in conto capitale. Anno 2026. Legge regionale 8 settembre 2025, n. 22",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13483&fromPage=Elenco&high=",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "status": "source_unavailable",
+      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
+      "detailFetchOk": false,
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-12-02T03:41:42+01:00"
     },
     {
@@ -87,17 +87,17 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-9D250F6586FF",
       "title": "Indizione di procedura comparativa per curricula finalizzata alla formazione di una short list di esperti esterni, profilo giuridico, per l'eventuale conferimento di incarichi di consulenza, per attività di supporto alla Segreteria Tecnica del NUVV in materia di valutazione degli aspetti legali di progetti e programmi d'investimento.",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13458&fromPage=Elenco&high=",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "status": "source_unavailable",
+      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
+      "detailFetchOk": false,
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-12-02T03:41:42+01:00"
     },
     {
@@ -107,8 +107,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-6E5F9DB21957",
@@ -117,8 +117,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-9D36A454F526",
@@ -157,8 +157,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-0ED70F7D483F",
@@ -167,8 +167,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-866D64FA7F3D",
@@ -187,7 +187,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -377,8 +377,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-E22005E8DE9F",
@@ -407,7 +407,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -417,18 +417,18 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
       "id": "REG-AUTO-4D19CF6A3B12",
       "title": "PR Veneto FESR 2021-2027 Azione 1.3.11 sub A - Interventi a sostegno delle imprese culturali, creative e dell'audiovisivo - Sub A \"Consolidamento di imprese esistenti\" - II edizione",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13338&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-11-30T09:30:32+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-E3AD91C8BE0B",
@@ -437,7 +437,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -447,7 +447,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -467,8 +467,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-77C619EEDA39",
@@ -477,7 +477,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -487,8 +487,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-55FDB62358D8",
@@ -507,8 +507,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-5E8EB6C3611F",
@@ -517,7 +517,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -527,7 +527,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -537,8 +537,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "RLW12025050944",
@@ -547,8 +547,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-802DE2802F3C",
@@ -557,8 +557,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-C0E39D4A4358",
@@ -567,8 +567,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-5D9EB4C71740",
@@ -577,7 +577,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -587,8 +587,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-5F4C03DFBDDD",
@@ -597,8 +597,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-D37749662A16",
@@ -607,8 +607,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-DD3AA18AD8A1",
@@ -1217,8 +1217,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-8F97D7B298AC",
@@ -1227,17 +1227,17 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
       "id": "REG-AUTO-7ACD582ED719",
       "title": "PR Veneto FESR 2021-2027. Fondo Veneto Competitività - Sezione Start up",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11267&fromPage=Elenco&high=",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "status": "source_unavailable",
+      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
+      "detailFetchOk": false,
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-12-02T03:41:42+01:00"
     },
     {
@@ -1247,7 +1247,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
       "detailFetchedAt": "2026-11-30T09:30:32+01:00"
     },
     {
@@ -1257,8 +1257,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-BC435CA980FD",
@@ -1287,8 +1287,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-5CB7CC82AFC2",
@@ -1297,8 +1297,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-323C49FE70D2",
@@ -1317,8 +1317,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "RLG12026057927",
@@ -1327,8 +1327,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "FC-AUTO-FF192E349832",
@@ -1337,8 +1337,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "PIE-AUTO-E06D74EBFB0F",
@@ -1347,8 +1347,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     },
     {
       "id": "REG-AUTO-2DA7C42694E9",
@@ -1357,8 +1357,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-02T03:41:42+01:00",
-      "detailFetchedAt": "2026-12-02T03:41:42+01:00"
+      "detailFetchAttemptedAt": "2026-12-02T07:54:00+01:00",
+      "detailFetchedAt": "2026-12-02T07:54:00+01:00"
     }
   ]
 }

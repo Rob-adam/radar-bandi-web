@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T03:45:22+01:00",
+  "generatedAt": "2026-12-02T07:58:03+01:00",
   "meaning": "Conteggio record per territorio dichiarato, NON bandi aperti o ammissibili",
   "sources": {
     "radar_bandi_catalogo.json": 8,
-    "radar_bandi_catalogo_extra.json": 33,
+    "radar_bandi_catalogo_extra.json": 34,
     "radar_bandi_auto.json": 135
   },
   "regions": {
@@ -89,7 +89,7 @@
     }
   },
   "national": {
-    "manual": 12,
+    "manual": 13,
     "automatic": 0
   },
   "international": {
