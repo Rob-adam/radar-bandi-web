@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "attemptedAt": "2026-12-02T07:57:22+01:00",
-  "note": "Controllo disponibilità e variazioni della fonte; non certifica requisiti o ammissibilità.",
+  "note": "Controllo disponibilità e variazioni della fonte; non certifica requisiti o ammissibilità. La fonte principale di VENETO-FRAGILITA-ETS-2026 è stata sostituita il 03/12/2026 con la deliberazione ufficiale BUR accessibile.",
   "summary": {
-    "observed": 90,
-    "needsReview": 35,
-    "failed": 19
+    "observed": 89,
+    "needsReview": 34,
+    "failed": 18
   },
   "checks": {
     "LIG-ACCOGLIENZA-GASLINI-2026|https://www.regione.liguria.it/component/publiccompetitions/publiccompetition/4754:concessione-contributi-accoglienza-bambini-ospedali-2026.html": {
@@ -463,18 +463,6 @@
       "observedHash": "bedb9c11028919c7fef586b24c6d8ad23224d82b3a3fd0021d6a4bc262e78daf",
       "needsReview": false,
       "bandoId": "CATTOLICA-UNA-MANO-2026"
-    },
-    "VENETO-FRAGILITA-ETS-2026|https://www.regione.veneto.it/article-detail?articleGroupId=2591459&articleId=14444090": {
-      "url": "https://www.regione.veneto.it/article-detail?articleGroupId=2591459&articleId=14444090",
-      "evidenceCheckedAt": "2026-11-30",
-      "attemptedAt": "2026-12-02T07:57:22+01:00",
-      "baselineHash": "9daec2fc96b5a01ce2f0404a881847c4c55133f0bd383792fd5c478180cc2e0d",
-      "lastFetchSucceededAt": "2026-12-02T03:44:43+01:00",
-      "ok": false,
-      "status": "unavailable",
-      "needsReview": true,
-      "error": "HTTPSConnectionPool(host='www.regione.veneto.it', port=443): Max retries exceeded with url: /article-detail?articleGroupId=2591459&articleId=14444090 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.regione.veneto.it', port=443) at 0x7451b8b52780>, 'Connection to www.regione.veneto.it timed",
-      "bandoId": "VENETO-FRAGILITA-ETS-2026"
     },
     "VENETO-FRAGILITA-ETS-2026|https://burv-be.regione.veneto.it/api/PublicAtti/596893/DownloadAttachmentAtto/Dgr_1333_26_AllegatoA.pdf": {
       "url": "https://burv-be.regione.veneto.it/api/PublicAtti/596893/DownloadAttachmentAtto/Dgr_1333_26_AllegatoA.pdf",
