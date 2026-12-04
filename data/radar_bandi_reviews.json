@@ -1551,7 +1551,7 @@
     {
       "id": "review-20261119-VENETO-FRAGILITA-ETS-2026",
       "decision": "approved",
-      "reviewedAt": "2026-11-30",
+      "reviewedAt": "2026-12-04",
       "reviewedFields": [
         "deadline",
         "legalForms",
@@ -1561,31 +1561,32 @@
         "foundationYear",
         "annualRevenue"
       ],
-      "note": "DGR Veneto 1333/2026 e Allegato A di 13 pagine letti integralmente il 19/11/2026 e fonti ufficiali ricontrollate il 30/11/2026. BUR 162 pubblicato il 18/11/2026; domanda via PEC entro 15 giorni dal giorno successivo, quindi 03/12/2026 ore 23:59. Verificati destinatari RUNTS con sede legale in Veneto, ambiti, costituzione minima triennale, esperienza quinquennale, costo ammissibile e dotazione di 60.000 €, cofinanziamento aggiuntivo minimo 1%, divieto di doppio finanziamento, punteggio minimo 50/100 e attuazione/rendicontazione 2026 salvo proroga. RB-0003 ha sede a Padova ed è APS RUNTS; la costituzione nel 2014 è verificata nella licenza effettiva; esperienza quinquennale, progetto, rete e capacità operativa restano da documentare.",
+      "note": "DGR Veneto 1333/2026 e Allegato A ufficiale ricontrollati il 04/12/2026. L’avviso, rivolto agli ETS iscritti al RUNTS con sede legale in Veneto, è scaduto il 03/12/2026 alle ore 23:59 e non risulta prorogato. Confermati costituzione minima triennale, esperienza specifica quinquennale, costo e dotazione di 60.000 €, cofinanziamento aggiuntivo minimo 1%, divieto di doppio finanziamento, soglia 50/100 e attuazione/rendicontazione 2026 salvo proroga autorizzata. RB-0003 aveva coerenza preliminare per sede a Padova, APS/RUNTS e costituzione nel 2014; gli ulteriori requisiti non erano documentati. Opportunità chiusa e non più candidabile.",
       "evidence": [
         {
-          "url": "https://www.regione.veneto.it/article-detail?articleGroupId=2591459&articleId=14444090",
-          "checkedAt": "2026-11-30",
-          "note": "Pagina istituzionale Regione del Veneto ricontrollata il 30/11/2026: avviso aperto, destinatari RUNTS, macroaree e scadenza invariati. Collegamento usato come fonte primaria stabile; l’Allegato A ufficiale BUR resta la prova documentale dei requisiti."
+          "url": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=596893",
+          "checkedAt": "2026-12-04",
+          "note": "Deliberazione ufficiale BUR n. 162 del 18/11/2026 ricontrollata il 04/12/2026: DGR 1333/2026, destinatari ETS RUNTS, dotazione 60.000 € e termine di 15 giorni dalla pubblicazione. Nessuna proroga risulta pubblicata."
         },
         {
           "url": "https://burv-be.regione.veneto.it/api/PublicAtti/596893/DownloadAttachmentAtto/Dgr_1333_26_AllegatoA.pdf",
-          "checkedAt": "2026-11-30",
-          "note": "Allegato A ufficiale di 13 pagine letto: requisiti, scadenza 03/12/2026 ore 23:59, PEC, spese, criteri, soglia 50/100, contributo, esecuzione e rendicontazione."
+          "checkedAt": "2026-12-04",
+          "note": "Allegato A ufficiale ricontrollato il 04/12/2026: domanda entro il 03/12/2026 ore 23:59, requisiti, spese, criteri, soglia 50/100, contributo, esecuzione e rendicontazione."
         }
       ],
       "record": {
         "id": "VENETO-FRAGILITA-ETS-2026",
         "title": "Veneto — contributo straordinario ETS per iniziative di supporto alle fragilità",
         "source": "Regione del Veneto",
-        "sourceUrl": "https://www.regione.veneto.it/article-detail?articleGroupId=2591459&articleId=14444090",
+        "sourceUrl": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=596893",
         "evidenceUrls": [
-          "https://burv-be.regione.veneto.it/api/PublicAtti/596893/DownloadAttachmentAtto/Dgr_1333_26_AllegatoA.pdf"
+          "https://burv-be.regione.veneto.it/api/PublicAtti/596893/DownloadAttachmentAtto/Dgr_1333_26_AllegatoA.pdf",
+          "https://www.regione.veneto.it/article-detail?articleGroupId=2591459&articleId=14444090"
         ],
         "deadline": "2026-12-03",
         "deadlineAt": "2026-12-03T23:59:00+01:00",
         "openingDate": "2026-11-18",
-        "openingVerifiedAt": "2026-11-19T08:16:27+01:00",
+        "openingVerifiedAt": "2026-12-04T07:55:00+01:00",
         "newOpeningUntil": "2026-11-25T00:00:00+01:00",
         "fund": 60000,
         "maxGrant": 60000,
@@ -1692,15 +1693,19 @@
         ],
         "foundationYear": null,
         "annualRevenue": null,
-        "status": "aperto",
-        "submissionStatus": "open",
+        "status": "chiuso",
+        "submissionStatus": "closed",
         "applicantChecks": [
           {
             "label": "La licenza effettiva conferma sede legale a Padova, APS/RUNTS e anno di costituzione 2014. Restano da documentare almeno cinque anni di esperienza specifica, progetto e rete territoriale veneta, budget da 60.000 €, cofinanziamento minimo 1%, assenza di doppio finanziamento e capacità di realizzare/rendicontare entro il 2026.",
             "status": "unknown"
           }
         ],
-        "eligibilityStatus": "da_verificare"
+        "eligibilityStatus": "da_verificare",
+        "tracking": {
+          "verifiedAt": "2026-12-04",
+          "verificationNote": "DGR Veneto 1333/2026 e Allegato A ufficiale ricontrollati il 04/12/2026. L’avviso, rivolto agli ETS iscritti al RUNTS con sede legale in Veneto, è scaduto il 03/12/2026 alle ore 23:59 e non risulta prorogato. Confermati costituzione minima triennale, esperienza specifica quinquennale, costo e dotazione di 60.000 €, cofinanziamento aggiuntivo minimo 1%, divieto di doppio finanziamento, soglia 50/100 e attuazione/rendicontazione 2026 salvo proroga autorizzata. RB-0003 aveva coerenza preliminare per sede a Padova, APS/RUNTS e costituzione nel 2014; gli ulteriori requisiti non erano documentati. Opportunità chiusa e non più candidabile."
+        }
       }
     },
     {
