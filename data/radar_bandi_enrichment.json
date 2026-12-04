@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:00:14+01:00",
-  "attempted": 54,
-  "enriched": 54,
+  "generatedAt": "2026-12-04T21:56:06+01:00",
+  "attempted": 55,
+  "enriched": 55,
   "unchanged": 0,
   "failed": 0,
   "items": [
@@ -423,6 +423,16 @@
         "discoveryText"
       ],
       "url": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/sanita/monitoraggio-servizi-sanitari/daas-progetto-RLG12026057927"
+    },
+    {
+      "key": "url:https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio",
+      "ok": true,
+      "changed": [
+        "discoveryText",
+        "deadline",
+        "sourceStatus"
+      ],
+      "url": "https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/"
     },
     {
       "key": "url:https://www.fondazionecariplo.it/bando/erdera-joint-transnational-call-2027",
