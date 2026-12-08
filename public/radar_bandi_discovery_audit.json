@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "total": 143,
+  "total": 144,
   "counts": {
     "not_a_call": 3,
-    "documentary_review": 51,
+    "documentary_review": 52,
     "not_a_new_grant": 7,
     "not_a_grant": 82
   },
@@ -16,8 +16,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-B502E34F2C01",
@@ -26,8 +26,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-BA504C6CA1EA",
@@ -36,8 +36,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-9D250F6586FF",
@@ -46,8 +46,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-3FEF335DF202",
@@ -56,8 +56,18 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
+    },
+    {
+      "id": "REG-AUTO-AE34C97D1123",
+      "title": "Sostegno della didattica per gli studenti con disabilità certificata iscritti ai percorsi IeFP ordinari",
+      "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13497&fromPage=Elenco&high=",
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-FA055AC7D839",
@@ -66,8 +76,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-6E5F9DB21957",
@@ -76,8 +86,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "PIE-AUTO-B8DE8BD6582E",
@@ -86,8 +96,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-9D36A454F526",
@@ -126,8 +136,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-0ED70F7D483F",
@@ -136,8 +146,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-866D64FA7F3D",
@@ -156,8 +166,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-EFE04F32E96F",
@@ -346,8 +356,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-E22005E8DE9F",
@@ -376,8 +386,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-0B29A6670558",
@@ -386,8 +396,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-4D19CF6A3B12",
@@ -396,8 +406,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-BCFC0543D4A1",
@@ -406,8 +416,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-E3AD91C8BE0B",
@@ -416,8 +426,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-9AC76430822E",
@@ -426,8 +436,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-C98C29EDAA38",
@@ -446,8 +456,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-0E6C472F9B3A",
@@ -466,8 +476,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-77C619EEDA39",
@@ -476,8 +486,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-1389959563EE",
@@ -486,8 +496,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-55FDB62358D8",
@@ -506,8 +516,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-B9DFE2A9DE94",
@@ -516,8 +526,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-5E8EB6C3611F",
@@ -526,8 +536,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-A15AD7611A44",
@@ -536,8 +546,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-23A3E68CE3E0",
@@ -546,8 +556,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "RLW12025050944",
@@ -556,8 +566,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "RLW12025050928",
@@ -566,8 +576,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "RLW12025050923",
@@ -576,8 +586,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-B05CE77D2FF8",
@@ -586,8 +596,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-802DE2802F3C",
@@ -596,8 +606,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-C0E39D4A4358",
@@ -606,8 +616,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-48DE2F6731B6",
@@ -616,8 +626,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-5D9EB4C71740",
@@ -626,8 +636,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "RLA12026057845",
@@ -636,8 +646,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-52142866BD52",
@@ -646,8 +656,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-5F4C03DFBDDD",
@@ -656,8 +666,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-D37749662A16",
@@ -666,8 +676,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-DD3AA18AD8A1",
@@ -916,8 +926,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-812AFFD77B13",
@@ -1286,8 +1296,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-8F97D7B298AC",
@@ -1296,8 +1306,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-7ACD582ED719",
@@ -1306,8 +1316,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-CCEC3CB25F4A",
@@ -1316,8 +1326,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-2DD9680DDFE9",
@@ -1326,8 +1336,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-BC435CA980FD",
@@ -1356,8 +1366,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-5CB7CC82AFC2",
@@ -1366,8 +1376,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-323C49FE70D2",
@@ -1386,8 +1396,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "RLG12026057927",
@@ -1396,8 +1406,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "FC-AUTO-7C161955409D",
@@ -1406,8 +1416,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "FC-AUTO-FF192E349832",
@@ -1416,8 +1426,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "PIE-AUTO-E06D74EBFB0F",
@@ -1426,8 +1436,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     },
     {
       "id": "REG-AUTO-2DA7C42694E9",
@@ -1436,8 +1446,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-07T09:22:20+01:00",
-      "detailFetchedAt": "2026-12-07T09:22:20+01:00"
+      "detailFetchAttemptedAt": "2026-12-08T03:06:33+01:00",
+      "detailFetchedAt": "2026-12-08T03:06:33+01:00"
     }
   ]
 }
