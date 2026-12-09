@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T19:36:52+01:00",
+  "generatedAt": "2026-12-09T12:35:26+01:00",
   "meaning": "Conteggio record per territorio dichiarato, NON bandi aperti o ammissibili",
   "sources": {
     "radar_bandi_catalogo.json": 8,
     "radar_bandi_catalogo_extra.json": 34,
-    "radar_bandi_auto.json": 144
+    "radar_bandi_auto.json": 143
   },
   "regions": {
     "abruzzo": {
@@ -53,7 +53,7 @@
     },
     "piemonte": {
       "manual": 2,
-      "automatic": 2
+      "automatic": 1
     },
     "puglia": {
       "manual": 0,
