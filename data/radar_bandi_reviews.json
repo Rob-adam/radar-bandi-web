@@ -2483,6 +2483,307 @@
         ],
         "eligibilityStatus": "da_verificare"
       }
+    },
+    {
+      "id": "review-20261215-FC-AUTO-BB9602444696",
+      "decision": "approved",
+      "reviewedAt": "2026-12-15",
+      "reviewedFields": [
+        "opening",
+        "deadline",
+        "legalForms",
+        "territories",
+        "hardRequirements",
+        "aid",
+        "foundationYear",
+        "annualRevenue"
+      ],
+      "note": "Pagina e bando ufficiali verificati il 15/12/2026. Pubblicata come opportunità marginale per RB-0003: la sede a Padova e l'operatività nazionale non provano il radicamento progettuale in provincia di Brescia, la rete locale, il carattere innovativo, il budget o la copertura finanziaria.",
+      "evidence": [
+        {
+          "url": "https://www.fondazionecariplo.it/bando/ancora-in-ballo-edizione-brescia/",
+          "checkedAt": "2026-12-15",
+          "note": "Pagina ufficiale attiva: bando Ancora in ballo — edizione Brescia, dotazione 311.000 €, scadenza 05/03/2027."
+        },
+        {
+          "url": "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Bando-Ancora-in-Ballo-Edizione-Brescia.pdf",
+          "checkedAt": "2026-12-15",
+          "note": "Bando ufficiale di 7 pagine letto integralmente: provincia di Brescia, enti non profit, rete obbligatoria, durata 12–24 mesi, contributo 20.000–60.000 € fino all’80%, esclusioni e documentazione."
+        }
+      ],
+      "record": {
+        "id": "FC-AUTO-BB9602444696",
+        "title": "Ancora in ballo — edizione Brescia",
+        "source": "Fondazione Cariplo",
+        "sourceUrl": "https://www.fondazionecariplo.it/bando/ancora-in-ballo-edizione-brescia/",
+        "evidenceUrls": [
+          "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Bando-Ancora-in-Ballo-Edizione-Brescia.pdf"
+        ],
+        "deadline": "2027-03-05",
+        "deadlineAt": "2027-03-05T17:00:00+01:00",
+        "openingDate": "2026-12-14",
+        "openingVerifiedAt": "2026-12-15T08:32:03+01:00",
+        "newOpeningUntil": "2026-12-22T00:00:00+01:00",
+        "fund": 311000,
+        "maxGrant": 60000,
+        "grantLabel": "Contributo massimo / progetto",
+        "aid": "Dotazione 311.000 €; richiesta tra 20.000 € e 60.000 €, non oltre l’80% dei costi totali. Gli interventi edilizi sono ammessi solo per l’accessibilità e non possono superare il 20% dei costi.",
+        "legalForms": [
+          "ente non profit",
+          "ets",
+          "aps",
+          "odv",
+          "associazione",
+          "fondazione",
+          "cooperativa sociale"
+        ],
+        "territories": [
+          "brescia",
+          "lombardia"
+        ],
+        "sectors": [
+          "sociale",
+          "welfare",
+          "invecchiamento attivo",
+          "volontariato"
+        ],
+        "beneficiaries": [
+          "persone anziane",
+          "over 65",
+          "caregiver",
+          "comunità locali"
+        ],
+        "activities": [
+          "volontariato",
+          "partecipazione sociale",
+          "contrasto alla solitudine",
+          "reti di comunità",
+          "promozione del benessere"
+        ],
+        "purposes": [
+          "invecchiamento attivo",
+          "inclusione sociale",
+          "contrasto all'isolamento",
+          "partecipazione civica",
+          "benessere"
+        ],
+        "tags": [
+          "Brescia",
+          "Anziani",
+          "Volontariato",
+          "Reti di comunità",
+          "Nuova apertura"
+        ],
+        "eligibility": [
+          "Enti senza scopo di lucro, singoli o in partenariato. È obbligatorio coinvolgere almeno un ente della rete con lettera di adesione firmata.",
+          "Progetto da realizzare nella provincia di Brescia; la sede a Padova e l’operatività nazionale non dimostrano da sole la presenza progettuale e la rete locale richieste.",
+          "Intervento di 12–24 mesi, avviato dopo la presentazione, orientato a ridurre solitudine e isolamento delle persone anziane e a promuoverne volontariato e partecipazione.",
+          "Non sono ammissibili attività esclusivamente assistenziali o di cura, gestione ordinaria o mera prosecuzione di attività già in essere: serve un intervento nuovo, incrementale o evolutivo.",
+          "Domanda entro il 05/03/2027 ore 17:00; fino alle 17:30 è consentito solo completare richieste già in caricamento. Richiesti lettera accompagnatoria, progetto, piano economico, lettere della rete e, se applicabile, accordo di partenariato.",
+          "Nessun limite generale di anno di costituzione o soglia di entrate è indicato nel bando consultato; restano da verificare i criteri generali di ammissibilità di Fondazione Cariplo."
+        ],
+        "hardRequirements": [
+          {
+            "type": "document",
+            "label": "Progetto e attività nella provincia di Brescia: presenza operativa, destinatari e ricaduta territoriale devono essere documentati."
+          },
+          {
+            "type": "document",
+            "label": "Almeno un ente della rete locale con lettera di adesione firmata; accordo di partenariato se la candidatura è presentata in partenariato."
+          },
+          {
+            "type": "document",
+            "label": "Intervento nuovo o evolutivo di 12–24 mesi, avviato dopo la domanda; escluse attività solo assistenziali, gestione ordinaria e semplice prosecuzione."
+          },
+          {
+            "type": "document",
+            "label": "Budget con richiesta tra 20.000 € e 60.000 €, massimo 80% dei costi; copertura della quota restante e limiti alle opere di accessibilità da documentare."
+          }
+        ],
+        "foundationYear": null,
+        "annualRevenue": null,
+        "status": "aperto",
+        "submissionStatus": "open",
+        "applicantChecks": [
+          {
+            "label": "Per RB-0003 restano da documentare un progetto effettivo in provincia di Brescia, la rete locale, l’innovatività rispetto alle attività ordinarie, il budget e la copertura finanziaria. La sede a Padova e l’operatività nazionale non bastano.",
+            "status": "unknown"
+          }
+        ],
+        "eligibilityStatus": "da_verificare"
+      }
+    },
+    {
+      "id": "review-20261216-EU4HEALTH-DP-G-26-09",
+      "decision": "approved",
+      "reviewedAt": "2026-12-16",
+      "reviewedFields": [
+        "opening",
+        "deadline",
+        "legalForms",
+        "territories",
+        "hardRequirements",
+        "aid",
+        "foundationYear",
+        "annualRevenue",
+        "applicationUrl"
+      ],
+      "note": "Avviso HaDEA, topic sul Funding & Tenders Portal e call document ufficiale verificati il 16/12/2026. Opportunità aperta e fortemente coerente per tema con RB-0003; l'ammissibilità resta da verificare perché il profilo non documenta consorzio internazionale, PIC, capacità, esperienza specifica, ruolo e budget.",
+      "evidence": [
+        {
+          "url": "https://hadea.ec.europa.eu/calls-proposals/call-proposals-address-health-inequalities-people-intellectual-and-developmental-disabilities-across_en",
+          "checkedAt": "2026-12-16",
+          "note": "Pagina ufficiale HaDEA: riferimento EU4H-2027-SANTE-01-PJ-01, apertura 26/11/2026, scadenza 24/02/2027 ore 17:00 CET, obiettivi e attività ammissibili."
+        },
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/eu4h/wp-call/2027/call-fiche_eu4h-2027-sante-01-pj_en.pdf",
+          "checkedAt": "2026-12-16",
+          "note": "Call document ufficiale: dotazione topic 450.000 €, consorzio minimo 3 beneficiari in 3 paesi ammissibili, partecipanti, durata massima, esclusioni, capacità e documentazione."
+        },
+        {
+          "url": "https://hadea.ec.europa.eu/programmes/eu4health/how-apply_en",
+          "checkedAt": "2026-12-16",
+          "note": "Regole ufficiali EU4Health: tasso massimo ordinario 60%, elevabile all'80% soltanto per azioni di utilità eccezionale."
+        }
+      ],
+      "record": {
+        "id": "EU4HEALTH-DP-G-26-09",
+        "title": "EU4Health — disabilità intellettive e salute cardiovascolare",
+        "source": "Commissione europea · HaDEA",
+        "sourceUrl": "https://hadea.ec.europa.eu/calls-proposals/call-proposals-address-health-inequalities-people-intellectual-and-developmental-disabilities-across_en",
+        "applicationUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/eu4h-2027-sante-01-pj-01",
+        "evidenceUrls": [
+          "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/eu4h/wp-call/2027/call-fiche_eu4h-2027-sante-01-pj_en.pdf",
+          "https://hadea.ec.europa.eu/news/eu4health-2026-calls-proposals-2026-11-26_en"
+        ],
+        "opening": "2026-11-26",
+        "openingDate": "2026-11-26",
+        "opensAt": "2026-11-26T00:00:00+01:00",
+        "deadline": "2027-02-24",
+        "deadlineAt": "2027-02-24T17:00:00+01:00",
+        "status": "aperto",
+        "sourceStatus": "aperto",
+        "submissionStatus": "open",
+        "openingVerifiedAt": "2026-12-16T08:30:00+01:00",
+        "openingEvidenceUrl": "https://hadea.ec.europa.eu/calls-proposals/call-proposals-address-health-inequalities-people-intellectual-and-developmental-disabilities-across_en",
+        "newOpeningUntil": "2026-12-03T00:00:00+01:00",
+        "fund": 450000,
+        "maxGrant": null,
+        "foundationYear": null,
+        "annualRevenue": null,
+        "grantLabel": "Dotazione indicativa del topic",
+        "aid": "Dotazione indicativa del topic: 450.000 €. Cofinanziamento UE fino al 60% dei costi ammissibili; fino all’80% soltanto per progetti riconosciuti di utilità eccezionale secondo le condizioni EU4Health. Durata massima del progetto: 24 mesi.",
+        "territories": [
+          "unione europea",
+          "italia",
+          "spazio economico europeo",
+          "paesi associati a EU4Health"
+        ],
+        "legalForms": [
+          "aps",
+          "odv",
+          "ets",
+          "associazione",
+          "ente non profit",
+          "organizzazione di pazienti",
+          "organizzazione sanitaria",
+          "ente pubblico",
+          "ente privato"
+        ],
+        "sectors": [
+          "salute",
+          "disabilità",
+          "prevenzione",
+          "salute cardiovascolare",
+          "inclusione"
+        ],
+        "beneficiaries": [
+          "persone con disabilità intellettive e dello sviluppo",
+          "bambini e giovani con disabilità",
+          "professionisti sanitari",
+          "operatori sanitari di comunità"
+        ],
+        "activities": [
+          "screening sanitari accessibili",
+          "prevenzione cardiovascolare",
+          "formazione degli operatori sanitari",
+          "valutazione dei sistemi sanitari",
+          "piani di inclusione",
+          "attività fisica e stili di vita sani"
+        ],
+        "purposes": [
+          "riduzione delle disuguaglianze di salute",
+          "accesso a servizi preventivi inclusivi",
+          "diagnosi precoce del rischio cardiovascolare",
+          "assistenza centrata sulla persona"
+        ],
+        "keywords": [
+          "EU4Health",
+          "disabilità intellettiva",
+          "disabilità dello sviluppo",
+          "salute cardiovascolare",
+          "screening",
+          "prevenzione",
+          "inclusione"
+        ],
+        "tags": [
+          "Unione europea",
+          "Salute",
+          "Disabilità",
+          "Prevenzione",
+          "Consorzio internazionale"
+        ],
+        "eligibility": [
+          "Sono ammesse persone giuridiche pubbliche o private stabilite in Stati UE, paesi SEE o paesi associati al programma EU4Health. La forma APS di RB-0003 è compatibile in linea generale, ma l'ente deve essere registrato e validato nel Participant Register.",
+          "La proposta deve essere presentata da un consorzio di almeno 3 beneficiari indipendenti provenienti da 3 diversi paesi ammissibili; entità affiliate e partner associati non contano per questa soglia.",
+          "Il progetto deve affrontare le disuguaglianze di salute delle persone con disabilità intellettive e dello sviluppo, con specifica attenzione alla prevenzione, diagnosi precoce e gestione dei rischi cardiovascolari.",
+          "Sono previste attività europee coordinate: screening accessibili, formazione di professionisti e operatori, programmi per lo sviluppo precoce e l'inclusione, valutazioni dei sistemi sanitari e piani operativi di inclusione.",
+          "La sede a Padova e l'operatività nazionale sono territorialmente compatibili, ma RB-0003 non documenta ancora il consorzio transnazionale, il ruolo progettuale, la capacità finanziaria e operativa, il PIC, il budget e l'esperienza specifica richiesta. Il match tematico non equivale ad ammissibilità.",
+          "Domanda elettronica sul Funding & Tenders Portal entro il 24 febbraio 2027 alle ore 17:00 CET. Il progetto può durare al massimo 24 mesi."
+        ],
+        "hardRequirements": [
+          {
+            "type": "document",
+            "label": "Consorzio obbligatorio di almeno 3 beneficiari indipendenti stabiliti in 3 diversi paesi ammissibili; entità affiliate e partner associati non concorrono alla soglia minima."
+          },
+          {
+            "type": "document",
+            "label": "Progetto europeo dedicato alle persone con disabilità intellettive e dello sviluppo, con focus documentato sulla salute cardiovascolare, sugli screening accessibili e sulla prevenzione inclusiva."
+          },
+          {
+            "type": "document",
+            "label": "Registrazione e validazione di tutti i beneficiari nel Participant Register con PIC; verifica di stato giuridico, esclusioni, capacità finanziaria e capacità operativa."
+          },
+          {
+            "type": "document",
+            "label": "Budget e piano di lavoro coerenti con la dotazione del topic, cofinanziamento e durata massima di 24 mesi; infrastrutture o attrezzature autonome, ricerca di base, sperimentazioni cliniche e attività duplicative non sono finanziabili."
+          },
+          {
+            "type": "document",
+            "label": "Domanda completa presentata elettronicamente entro il 24 febbraio 2027 ore 17:00 CET con formulario, budget dettagliato, CV, progetti precedenti e allegati richiesti."
+          }
+        ],
+        "hardKeyword": "consorzio europeo disabilità intellettive salute cardiovascolare",
+        "applicantChecks": [
+          {
+            "label": "Consorzio di almeno 3 beneficiari indipendenti in 3 paesi ammissibili e definizione del ruolo di RB-0003.",
+            "status": "unknown"
+          },
+          {
+            "label": "PIC e validazione dell'ente, capacità finanziaria e operativa, budget e copertura della quota non finanziata.",
+            "status": "unknown"
+          },
+          {
+            "label": "Esperienza e accesso documentato ai destinatari, agli operatori sanitari e alle reti europee sulla disabilità intellettiva e la prevenzione cardiovascolare.",
+            "status": "unknown"
+          },
+          {
+            "label": "Piano di lavoro europeo, indicatori, durata, CV, progetti precedenti e allegati della candidatura.",
+            "status": "unknown"
+          }
+        ],
+        "eligibilityStatus": "da_verificare"
+      }
     }
   ]
 }
