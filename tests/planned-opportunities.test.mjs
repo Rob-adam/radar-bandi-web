@@ -5,13 +5,14 @@ import {renderPlannedOpportunities} from '../src/dashboard-wrapper.js';
 const records=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_programmati.json',import.meta.url))).bandi;
 const future={id:'future-example',title:'Iniziativa futura',status:'programmato',opening:'2026-11-16',deadline:'2027-02-16',maxGrant:20000,tracking:{verifiedAt:'2026-11-09'}};
 test('verified Cattolica opening is published once and excluded from future counts',()=>{
- const live=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_catalogo_extra.json',import.meta.url))).bandi.filter(b=>b.id==='CATTOLICA-UNA-MANO-2026');
+ const liveCatalog=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_catalogo_extra.json',import.meta.url))).bandi;
+ const live=liveCatalog.filter(b=>b.id==='CATTOLICA-UNA-MANO-2026');
  assert.equal(live.length,1);assert.equal(live[0].submissionStatus,'open');
  assert.ok(!records.some(b=>['EU4HEALTH-OA-g-26-91','CATTOLICA-UNA-MANO-2026','OXFAM-COPOWER-2026-R2'].includes(b.id)));
  assert.equal(records.length,1);
  const autonomy=records.find(item=>item.id==='FC-DESTINAZIONE-AUTONOMIA-2027');
  assert.ok(autonomy);assert.equal(autonomy.status,'programmato');assert.equal(autonomy.submissionStatus,'forthcoming');
- assert.ok(!live.some(item=>item.id===autonomy.id));
+ assert.ok(!liveCatalog.some(item=>item.id===autonomy.id));
 });
 test('CoPower second round is promoted only after the official application form opens',()=>{
  const live=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_catalogo_extra.json',import.meta.url))).bandi.filter(item=>item.id==='OXFAM-COPOWER-2026-R2');
