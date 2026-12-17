@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 REVIEWS = ROOT / 'data/radar_bandi_reviews.json'
 CATALOG = ROOT / 'public/radar_bandi_catalogo_extra.json'
+PLANNED = ROOT / 'public/radar_bandi_programmati.json'
 AUTO = ROOT / 'public/radar_bandi_auto.json'
 QUEUE = ROOT / 'data/radar_bandi_ai_queue.json'
 REPORT = ROOT / 'public/radar_bandi_publication.json'
@@ -84,8 +85,21 @@ def publish(catalog, decisions, queue, automatic):
 
 
 def main():
-    catalog, queue, report = publish(load(CATALOG), load(REVIEWS).get('reviews', []), load(QUEUE), load(AUTO))
+    decisions = load(REVIEWS).get('reviews', [])
+    catalog, queue, report = publish(load(CATALOG), decisions, load(QUEUE), load(AUTO))
+    planned_before = load(PLANNED)
+    planned_records = [b for b in catalog.get('bandi', []) if b.get('status') == 'programmato' or b.get('submissionStatus') in {'scheduled', 'forthcoming'}]
+    catalog['bandi'] = [b for b in catalog.get('bandi', []) if b not in planned_records]
+    managed_ids = {d.get('record', {}).get('id') for d in decisions if d.get('record', {}).get('id')}
+    planned_existing = [b for b in planned_before.get('bandi', []) if b.get('id') not in managed_ids]
+    planned = copy.deepcopy(planned_before) or {'schemaVersion': 1}
+    planned['bandi'] = planned_existing + planned_records
+    planned['total'] = len(planned['bandi'])
+    if planned['bandi'] != planned_before.get('bandi', []):
+        now = datetime.now(ZoneInfo('Europe/Rome'))
+        planned['updatedAt'] = now.strftime('%d/%m/%Y %H:%M')
     write(CATALOG, catalog)
+    write(PLANNED, planned)
     write(QUEUE, queue)
     write(REPORT, report)
     published_urls = {b['sourceUrl'].rstrip('/') for b in catalog.get('bandi', []) if b.get('tracking', {}).get('publicationReviewId')}
