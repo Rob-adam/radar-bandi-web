@@ -182,8 +182,14 @@ test('four newly documented calls reach a national APS without certifying its re
 
 test('licensed health dashboard promotes the opened cardiovascular call and keeps future programmes separate',async()=>{
  const html=await(await app.fetch(new Request('https://test.local/?p='+p,{headers:{accept:'text/html',cookie:testCookie}}),env)).text();
- assert.doesNotMatch(html,/Prossime aperture e programmi annunciati/);
- assert.match(html,/const plannedInfo=\{"count":0,"updatedAt":null\}/);
+ assert.match(html,/Prossime aperture e programmi annunciati/);
+ const planned=JSON.parse(html.match(/const plannedInfo=(\{[^;]+\});/)[1]);
+ const catalog=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_programmati.json',import.meta.url)));
+ assert.equal(planned.count,1);
+ assert.equal(planned.updatedAt,catalog.updatedAt);
+ assert.match(html,/Destinazione Autonomia/);
+ assert.match(html,/AVVISO PUBBLICATO · candidature non ancora aperte/);
+ assert.ok(!catalog.bandi.some(b=>b.id==='EU4HEALTH-CR-CV-NCD-G-26-15'));
  assert.doesNotMatch(html,/PROGRAMMATO · date indicative, candidatura non verificata/);
  for(const name of ['radar_bandi_catalogo','radar_bandi_catalogo_extra']){
   const body=await(await app.fetch(new Request('https://test.local/'+name+'.json?scope=national'),env)).json();
