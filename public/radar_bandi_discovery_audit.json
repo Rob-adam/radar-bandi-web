@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "total": 141,
+  "total": 138,
   "counts": {
     "not_a_call": 3,
-    "documentary_review": 28,
+    "documentary_review": 26,
     "not_a_new_grant": 7,
     "not_a_grant": 82,
-    "source_unavailable": 21
+    "source_unavailable": 20
   },
   "note": "Esiti di raccolta e triage, distinti dalla verifica documentale e dalla ammissibilità del cliente. Una lettura fallita non aggiorna la data dell’ultima lettura riuscita.",
   "items": [
@@ -17,8 +17,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-B502E34F2C01",
@@ -27,8 +27,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "RLD12026053903",
@@ -37,28 +37,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
-    },
-    {
-      "id": "PIE-AUTO-F0F5E54D3F6B",
-      "title": "Bando 2026-2027 per l’erogazione di contributi per il recupero dei beni confiscati previsti dalla L.R. 14/2007, art. 7 lett. a) e lett. c bis)",
-      "sourceUrl": "https://bandi.regione.piemonte.it/contributi-finanziamenti/bando-2026-2027-lerogazione-contributi-recupero-dei-beni-confiscati-previsti-dalla-lr-142007-art-7",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
-    },
-    {
-      "id": "PIE-AUTO-A78390947982",
-      "title": "Distretti del Commercio: bando regionale per il sostegno, anni 2026-2028, di progetti per la valorizzazione della rete commerciale dei Distretti del Commercio inseriti nell'Elenco regionale del Piemonte.",
-      "sourceUrl": "https://bandi.regione.piemonte.it/contributi-finanziamenti/distretti-commercio-bando-regionale-sostegno-anni-2026-2028-progetti-valorizzazione-rete-commerciale",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-9D36A454F526",
@@ -97,8 +77,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-0ED70F7D483F",
@@ -107,8 +87,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-866D64FA7F3D",
@@ -307,8 +287,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-E22005E8DE9F",
@@ -337,7 +317,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -347,7 +327,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -357,8 +337,18 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
+    },
+    {
+      "id": "RLAV2026058030",
+      "title": "AVVISO PUBBLICO PER LA PRESENTAZIONE DI MANIFESTAZIONI DI INTERESSE PER LA SPONSORIZZAZIONE DELL’INIZIATIVA GIORNATE GIOVANI LOMBARDIA 2027",
+      "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/politiche-sociali/giovani/avviso-pubblico-presentazione-manifestazioni-interesse-sponsorizzazione-iniziativa-giornate-giovani-lombardia-2027-RLAV2026058030",
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-BCFC0543D4A1",
@@ -367,7 +357,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -377,7 +367,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -387,7 +377,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -407,8 +397,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-0E6C472F9B3A",
@@ -427,7 +417,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -437,7 +427,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -447,8 +437,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "RLP12026057023",
@@ -457,8 +447,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-55FDB62358D8",
@@ -477,8 +467,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-B9DFE2A9DE94",
@@ -487,7 +477,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -497,8 +487,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-5E8EB6C3611F",
@@ -507,7 +497,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -517,8 +507,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-A15AD7611A44",
@@ -527,7 +517,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -537,8 +527,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "RLW12025050944",
@@ -547,8 +537,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-802DE2802F3C",
@@ -557,8 +547,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-C0E39D4A4358",
@@ -567,8 +557,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-365CE1EF1564",
@@ -577,7 +567,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -587,18 +577,18 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
       "id": "REG-AUTO-48DE2F6731B6",
       "title": "BANDO CONTRIBUTI PER ABBONAMENTI AL TRASPORTO PUBBLICO LOCALE (TPL) - Edizione 2026-2027",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13491&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-16T22:09:11+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-5D9EB4C71740",
@@ -607,7 +597,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -617,7 +607,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -627,8 +617,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-D37749662A16",
@@ -637,8 +627,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-DD3AA18AD8A1",
@@ -887,7 +877,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -1257,8 +1247,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-8F97D7B298AC",
@@ -1267,7 +1257,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -1277,7 +1267,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -1287,7 +1277,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -1297,7 +1287,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
       "detailFetchedAt": "2026-12-16T22:09:11+01:00"
     },
     {
@@ -1327,8 +1317,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-5CB7CC82AFC2",
@@ -1337,8 +1327,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-323C49FE70D2",
@@ -1351,44 +1341,14 @@
       "detailFetchedAt": "2026-10-27T06:19:40+01:00"
     },
     {
-      "id": "RLG12026057926",
-      "title": "DaaS - Accreditamento",
-      "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/sanita/monitoraggio-servizi-sanitari/daas-accreditamento-RLG12026057926",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
-    },
-    {
-      "id": "RLG12026057927",
-      "title": "DaaS - Progetto",
-      "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/sanita/monitoraggio-servizi-sanitari/daas-progetto-RLG12026057927",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
-    },
-    {
       "id": "FC-AUTO-7C161955409D",
       "title": "Destinazione Autonomia: progetti di vita, progetti di territorio",
       "sourceUrl": "https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/",
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
-    },
-    {
-      "id": "FC-AUTO-FF192E349832",
-      "title": "ERDERA Joint Transnational Call 2027",
-      "sourceUrl": "https://www.fondazionecariplo.it/bando/erdera-joint-transnational-call-2027/",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "PIE-AUTO-E06D74EBFB0F",
@@ -1397,8 +1357,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "REG-AUTO-2DA7C42694E9",
@@ -1407,8 +1367,18 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
+    },
+    {
+      "id": "RLV12026058083",
+      "title": "Lr 22/2026 - Piano Lombardia (DG Enti locali - UTR)",
+      "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/ambiente-territorio/autonomie-locali/lr-22-2026-piano-lombardia-dg-enti-locali-utr-RLV12026058083",
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     },
     {
       "id": "FC-AUTO-DB003F0373FF",
@@ -1417,8 +1387,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-17T06:59:56+01:00",
-      "detailFetchedAt": "2026-12-17T06:59:56+01:00"
+      "detailFetchAttemptedAt": "2026-12-17T14:13:49+01:00",
+      "detailFetchedAt": "2026-12-17T14:13:49+01:00"
     }
   ]
 }
