@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogUpdatedAt": "2026-12-17T14:17:45+01:00",
+  "catalogUpdatedAt": "2026-12-17T23:11:41+01:00",
   "regionsEnabled": [
     "abruzzo",
     "basilicata",
@@ -1242,9 +1242,9 @@
       "source": "Regione Piemonte · Bandi",
       "sourceUrl": "https://bandi.regione.piemonte.it/pre-informazione-fondi-ue/interventi-la-prevenzione-della-produzione-dei-rifiuti-rivolta-soggetti",
       "contentHash": "31cd6f496940d81bef204a1e0222928000e1f914af00d864de74dc2f58c6be28",
-      "version": 164,
+      "version": 166,
       "firstSeenAt": "2026-08-29T14:19:47+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -1354,7 +1354,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -6521,7 +6521,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -6530,9 +6530,9 @@
       "source": "Regione Trentino-Alto Adige · Bandi",
       "sourceUrl": "https://www.regione.taa.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti#main-content",
       "contentHash": "10d44ab959135d14dc5218c6b63af6ca841d064248199d45ed790d56d4ba69d5",
-      "version": 493,
+      "version": 495,
       "firstSeenAt": "2026-09-26T13:36:28+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -6626,7 +6626,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -6635,9 +6635,9 @@
       "source": "Regione Trentino-Alto Adige · Bandi",
       "sourceUrl": "https://www.regione.taa.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti#footer",
       "contentHash": "6dd4c74fd88d19d9fb52db1a98052285acd511b8fc04ec12ad3abecef19513c2",
-      "version": 493,
+      "version": 495,
       "firstSeenAt": "2026-09-26T13:36:28+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -6731,7 +6731,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -14013,14 +14013,15 @@
       "id": "REG-AUTO-5E8EB6C3611F",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13179&fromPage=Elenco&high=",
-      "contentHash": "741616723c0c7611ca87a227e4fe32fae5744a7d03202fefb0addf47d76524f0",
-      "version": 273,
+      "contentHash": "4afe6a71f2d63e5aefb4d5ef15559b3976e5edef1f2935384cffa806a4721c48",
+      "version": 275,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -14088,28 +14089,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13179&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 07/07/2026 Scadenza: 04/03/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2121-2027 Interventi di recupero, promozione e valorizzazione delle aree interne attraverso interventi ad alto impatto culturale. Oggetto PR Veneto FESR 2021-2027, Priorità 5 Un'Europa più vicina ai cittadini attraverso la promozione dello sviluppo sostenibile e integrato di tutti i tipi di territorio e delle iniziative locali. Obiettivo Specifico 5.2 “Promuovere lo sviluppo sociale, economico e ambientale integrato e inclusivo a livello locale, la cultura, il patrimonio naturale, il turismo sostenibile e la sicurezza nelle aree diverse da quelle urbane. Azione 5.2.2 Interventi di recupero, promozione e valorizzazione delle aree interne attraverso interventi ad alto impatto culturale. Approvazione del bando “Interventi di recupero, promozione e valorizzazione delle aree interne attraverso interventi ad alto impatto culturale”. La modulistica del bando è stata approvata con Decreto n. 15468 del 03/07/2026 Decreto n. 18078 del 3 settembre 2026 - Rettifica dell'Allegato A alla DGR 653 del 30.06.2026 Decreto n. 20862 del 2 novembre 2026 - Proroga dei termini di presentazione della domanda e aggiornamento dell'art. 4 \"soggetti ammissibili\" La domanda di sostegno deve essere compilata e presentata esclusivamente per via telematica , attraverso il Sistema Informativo per la Programmazione dei fondi (Fondi.RVE) della Regione: https://www.regione.veneto.it/web/programmi-comunitari/sistemainformativofondirve Dati BUR Numero atto: 653 Data atto: 30/06/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 5850000,00 Struttura Direzione Cultura TEL 041 2792784-2719 FAX MAIL @ progettiue.cultura@regione.veneto.it PEC @ cultura@pec.regione.veneto.it Destinatari Ente Materie Cultura Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Bando [file .pdf - 827 KB] 07/07/2026 08:26:47 Numero allegato: 37284 Nome allegato: Bando [file .pdf - 827 KB] Ultima modifica: 07/07/2026 08:26:47 All. A1 Schema di strategia settoriale [file .PDF - 291 KB] 08/07/2026 10:10:20 Numero allegato: 37297 Nome allegato: All. A1 Schema di strategia settoriale [file .PDF - 291 KB] Ultima modifica: 08/07/2026 10:10:20 All. A1 Schema di strategia editabile [file .docx - 138 KB] 07/07/2026 08:29:24 Numero allegato: 37287 Nome allegato: All. A1 Schema di strategia editabile [file .docx - 138 KB] Ultima modifica: 07/07/2026 08:29:24 All. A2 Relazione tecnico illustrativa [file .PDF - 341 KB] 08/07/2026 10:10:58 Numero allegato: 37298 Nome allegato: All. A2 Relazione tecnico illustrativa [file .PDF - 341 KB] Ultima modifica: 08/07/2026 10:10:58 All. A2 Relazione illustrativa editabile [file .docx - 13 KB] 07/07/2026 08:30:35 Numero allegato: 37289 Nome allegato: All. A2 Relazione illustrativa editabile [file .docx - 13 KB] Ultima modifica: 07/07/2026 08:30:35 All. A3 Verifica climatica [file .PDF - 324 KB] 08/07/2026 10:11:34 Numero allegato: 37299 Nome allegato: All. A3 Verifica climatica [file .PDF - 324 KB] Ultima modifica: 08/07/2026 10:11:34 All. A3 Verifica climatica editabile [file .docx - 2425 KB] 08/07/2026 10:15:24 Numero allegato: 37301 Nome allegato: All. A3 Verifica climatica editabile [file .docx - 2425 KB] Ultima modifica: 08/07/2026 10:15:24 All. A4 Elenco comuni aree interne [file .PDF - 303 KB] 08/07/2026 10:12:12 Numero allegato: 37300 Nome allegato: All. A4 Elenco comuni aree interne [file .PDF - 303 KB] Ultima modifica: 08/07/2026 10:12:12",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -14759,10 +14766,10 @@
       "id": "REG-AUTO-9D36A454F526",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13335&fromPage=Elenco&high=",
-      "contentHash": "f66551fc1b460a1b72e64704ee298104fbcdd2ce330de3ebd022446ced08b57e",
-      "version": 47,
+      "contentHash": "48c0c985103d7f97d57840a99e69c413aac15eb5add620aa0567578923e5aa14",
+      "version": 48,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T06:59:56+01:00",
+      "lastChangedAt": "2026-12-17T23:10:56+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -14835,7 +14842,7 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13335&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "13335 1 B ando PUBBLICATO Data scadenza: 24/12/2026 23:59 Indizione della procedura a evidenza pubblica per il conferimento della concessione mineraria di acqua termale n. 158 denominata \"GOETHE\" in Comune di Pescantina (VR). Struttura: Direzione Difesa del Suolo e della Costa, SOS Lavori e Servizi Tecnici",
-        "sourceStale": true
+        "sourceStale": false
       },
       "triage": {
         "status": "rules-excluded-ets",
@@ -14853,7 +14860,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -14861,10 +14868,10 @@
       "id": "REG-AUTO-5ED9D6FEF7FE",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13192&fromPage=Elenco&high=",
-      "contentHash": "6ff7b987d46a127c207aba41b43d95699d2ab94c4a5b5ca45ff49a5533d22a29",
-      "version": 47,
+      "contentHash": "aa49507d61c1a69fe21f1391aec85f142773ba967260e2d63ad7c0e7a09cb75c",
+      "version": 48,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T06:59:56+01:00",
+      "lastChangedAt": "2026-12-17T23:10:56+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -14935,7 +14942,7 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13192&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "13192 1 B ando PUBBLICATO Data scadenza: 29/12/2026 23:59 Proroga al 29/12/2026 dei termini di presentazione delle domande di saldo e di conclusione dei progetti ed integrazione del Bando approvato con DGR n. 338 del 29/03/2023 Struttura: Unità Organizzativa Lavori Pubblici",
-        "sourceStale": true
+        "sourceStale": false
       },
       "triage": {
         "status": "rules-excluded-ets",
@@ -14953,7 +14960,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -14961,10 +14968,10 @@
       "id": "REG-AUTO-866D64FA7F3D",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13363&fromPage=Elenco&high=",
-      "contentHash": "ce896d2c668b1e695b19d55eeb0252589accb9e0b3299c794dfe9b8b1c0dea5a",
-      "version": 47,
+      "contentHash": "b1b8a15d7d0eb7f80404f397dc4645300c4d4dccbbcf1f6e9f9eb0cc5a0aa1e3",
+      "version": 48,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T06:59:56+01:00",
+      "lastChangedAt": "2026-12-17T23:10:56+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15036,7 +15043,7 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13363&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "13363 1 B ando PUBBLICATO Data scadenza: 31/12/2026 23:59 Bando Gemellaggi degli Enti territoriali locali 2026 - Approvazione dei risultati d'istruttoria e della relativa graduatoria delle istanze presentate Struttura: Direzione Relazioni Internazionali",
-        "sourceStale": true
+        "sourceStale": false
       },
       "triage": {
         "status": "rules-excluded-ets",
@@ -15054,7 +15061,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -15062,14 +15069,15 @@
       "id": "REG-AUTO-365CE1EF1564",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12238&fromPage=Elenco&high=",
-      "contentHash": "b7367917d9bc39ca6184e0626e800045faf5896e8de2066b5a25edb89a799b79",
-      "version": 275,
+      "contentHash": "51880c9b425c0c89285124f456bcc816eb4361cd8d185d52cb6bb83afb2de628",
+      "version": 277,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15138,28 +15146,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12238&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 01/08/2025 Scadenza: 30/06/2027 13:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo Programma Garanzia di Occupabilità dei Lavoratori GOL - Adeguamento e ulteriore finanziamento dell'Avviso pubblico n. 5 per la presentazione dei progetti finalizzati all'attuazione del Percorso 5 Ricollocazione collettiva Oggetto Con Deliberazione n. 882 del 29 luglio 2025 si stanziano le risorse delle annualità 2023-2024-2025 del Programma GOL (PNRR) per l'attuazione del Percorso 5 Ricollocazione collettiva. Inoltre tale provvedimento aggiorna l'Avviso pubblico n. 5 di cui alla DGR n. 601/2023 di attuazione del Percorso 5. Le principali innovazioni riguardano nello specifico: introduzione di percorsi individuali o individualizzati di formazione per il rafforzamento delle competenze specifiche dei beneficiari; coinvolgimento di minimo 4 beneficiari nel progetto. Nel caso non fosse possibile coinvolgere tale numero minimo, potranno essere comunque presentati progetti che prevedono unicamente interventi individuali o individualizzati; possibilità di coinvolgere lavoratori di più aziende, anche appartenenti a settori diversi e ubicate in province diverse; estesa la durata della formazione digitale per offrire percorsi più strutturati e incisivi. La dotazione finanziaria per l’attuazione degli interventi è di € 2.991.375,00 Per maggiori informazioni: https://spazio-operatori.regione.veneto.it/w/bandi/pnrrgol/2025/882 Dati BUR Numero atto: 882 Data atto: 29/07/2025 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Finanziamento Importo 2991375,00 Struttura Direzione Lavoro TEL 041 279 5936 - 5924 FAX 041 279 5948 MAIL @ lavoro@regione.veneto.it PEC @ lavoro@pec.regione.veneto.it Destinatari Cittadino Ente Impresa Materie Lavoro Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR 882 del 29_07_2025 [file .pdf - 260 KB] 18/08/2025 13:01:07 Numero allegato: 34447 Nome allegato: DGR 882 del 29_07_2025 [file .pdf - 260 KB] Ultima modifica: 18/08/2025 13:01:07 Avviso pubblico n. 5 aggiornato [file .pdf - 1087 KB] 18/08/2025 13:01:07 Numero allegato: 34448 Nome allegato: Avviso pubblico n. 5 aggiornato [file .pdf - 1087 KB] Ultima modifica: 18/08/2025 13:01:07",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -15167,14 +15181,15 @@
       "id": "REG-AUTO-EEE38120D90C",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13135&fromPage=Elenco&high=",
-      "contentHash": "b7c062142c0c53854b0d339a3887f3eaf29d37694d93784662deddae8712db3b",
-      "version": 278,
+      "contentHash": "9c8ae6e10b0a980b229e599d9ca056563092c857828db2ad0d1cb019c67d63f6",
+      "version": 280,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15243,28 +15258,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13135&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 19/06/2026 Scadenza: 12/01/2027 12:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR FESR 2021-2027 Azione 1.3.7 Sostegno alla competitività del sistema commerciale e valorizzazione dei distretti del commercio Oggetto Il Bando a supporto di progetti finalizzati alla rigenerazione urbana e alla ripresa economica nell'ambito dei distretti del commercio - Anno 2026 (DGR n. 484/2026) , dà attuazione al PR FESR 2021-2027 della Regione del Veneto , Obiettivo Specifico 1.3 “Rafforzare la crescita sostenibile e la competitività delle PMI e la creazione di posti di lavoro nelle PMI, anche grazie agli investimenti produttivi (FESR)”, Azione 1.3.7 “Sostegno alla competitività del sistema commerciale e valorizzazione dei distretti del commercio”. Con il presente Bando la Regione del Veneto, in coerenza con le politiche attive indirizzate alla salvaguardia e alla riqualificazione del sistema dei centri storici e alla rivitalizzazione del tessuto urbano, intende rilanciare la propensione agli investimenti del sistema produttivo nei settori del commercio, della somministrazione di alimenti e bevande e dei servizi , mediante forme aggregative di piccole e medie imprese (PMI) che sviluppino un progetto finalizzato ad accrescere l'attrattività e la competitività delle imprese commerciali, l’innovazione dei sistemi di offerta commerciale, la valorizzazione e promozione delle eccellenze commerciali (shopping), enogastronomiche e storiche locali. Il raggiungimento di tali finalità richiede l’adesione degli operatori di settore ad una visione strategica e di investimento comune, che deve muovere dal territorio e dai soggetti impegnati nello sviluppo locale verso la costituzione di un partenariato, secondo il modello previsto dai Distretti del commercio , di cui all’art. 8 della legge regionale 28 dicembre 2012, n. 50 “Politiche per lo sviluppo del sistema commerciale nella Regione del Veneto\". Gli interventi previsti dal presente Bando devono essere realizzati nei Distretti del commercio riconosciuti ed elencati nell’Appendice I al Bando . La domanda di partecipazione al Bando deve essere compilata e presentata da parte del Promotore di cui all’art. 5, par. 5.4, del Bando, esclusivamente per via telematica, attraverso il Sistema Informativo per la Programmazione dei fondi (Fondi.RVE) della Regione, la cui pagina dedicata è raggiungibile al seguente link: https://www.regione.veneto.it/web/programmi-comunitari/sistemainformativofondirve L’apertura dei termini per la compilazione e la presentazione della domanda di sostegno è prevista a partire dalle ore 10.00 del 22 settembre 2026 fino alle ore 12.00 del 12 gennaio 2027 . Con Decreto del Direttore della Direzione Industria Artigianato Commercio e Servizi e Internazionalizzazione delle Imprese n. 246 del 15 giugno 2026 si è proceduto all'approvazione della modulistica da utilizzarsi per la presentazione della domanda di accesso alle agevolazioni (vedasi sezione Allegati a fondo pagina). In data 27 ottobre 2026, è stato pubblicato tra gli allegati al bando un chiarimento, sotto forma di FAQ, in merito agli obblighi di comunicazione connessi alle Operazioni di Importanza Strategica. In data 7 dicembre 2026 sono stati pubblicati ulteriori chiarimenti, sotto forma di FAQ, in merito al bando in oggetto. Dati BUR Numero atto: 484 Data atto: 09/06/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 10000000,00 Struttura Direzione Industria Artigianato Commercio E Servizi E Internazionalizzazione Delle Imprese TEL 041 279 5824/4284/4255/4230/4250 FAX MAIL @ sviluppoeconomico@regione.veneto.it PEC @ sviluppoeconomico@pec.regione.veneto.it Destinatari Ente Impresa Materie Attività produttive FESR Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Bando 2026 [file .pdf - 1026 KB] 22/06/2026 08:52:48 Numero allegato: 37108 Nome allegato: Bando 2026 [file .pdf - 1026 KB] Ultima modifica: 22/06/2026 08:52:48 DDR 246-2026_approvazione allegati [file .pdf - 3463 KB] 22/06/2026 08:53:54 Numero allegato: 37109 Nome allegato: DDR 246-2026_approvazione allegati [file .pdf - 3463 KB] Ultima modifica: 22/06/2026 08:53:54 Allegati editabili [file .zip - 198 KB] 22/06/2026 08:55:55 Numero allegato: 37110 Nome allegato: Allegati editabili [file .zip - 198 KB] Ultima modifica: 22/06/2026 08:55:55 Scheda sintetica bando [file .pdf - 215 KB] 24/09/2026 16:57:05 Numero allegato: 37818 Nome allegato: Scheda sintetica bando [file .pdf - 215 KB] Ultima modifica: 24/09/2026 16:57:05 FAQ Informatiche [file .pdf - 206 KB] 24/09/2026 16:57:37 Numero allegato: 37819 Nome allegato: FAQ Informatiche [file .pdf - 206 KB] Ultima modifica: 24/09/2026 16:57:37 Manuale utente Fondi.RVE [file .pdf - 2464 KB] 24/09/2026 17:03:02 Numero allegato: 37820 Nome allegato: Manuale utente Fondi.RVE [file .pdf - 2464 KB] Ultima modifica: 24/09/2026 17:03:02 Faq Operazioni importanza strategica [file .pdf - 36 KB] 27/10/2026 18:08:22 Numero allegato: 38067 Nome allegato: Faq Operazioni importanza strategica [file .pdf - 36 KB] Ultima modifica: 27/10/2026 18:08:22 FAQ Aggiornate 07.12.2026 [file .pdf - 238 KB] 07/12/2026 21:32:31 Numero allegato: 38403 Nome allegato: FAQ Aggiornate 07.12.2026 [file .pdf - 238 KB] Ultima modifica: 07/12/2026 21:32:31",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -15272,14 +15293,15 @@
       "id": "REG-AUTO-4D19CF6A3B12",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13338&fromPage=Elenco&high=",
-      "contentHash": "fe283cf5efc0617651a2a483270f3387f52e1426c1e2198af1b0c59a8e8f5641",
-      "version": 276,
+      "contentHash": "ab2cbb46be5d7005c12a06e85ffb72b44042636a40c8a6922555616a64445706",
+      "version": 278,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15348,28 +15370,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13338&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 22/09/2026 Scadenza: 19/01/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027 Azione 1.3.11 sub A - Interventi a sostegno delle imprese culturali, creative e dell'audiovisivo - Sub A \"Consolidamento di imprese esistenti\" - II edizione Oggetto PR Veneto FESR 2021-2027, Priorità 1 “Un'Europa più competitiva e intelligente attraverso la promozione di una trasformazione economica innovativa e intelligente e della connettività regionale alle tecnologie dell'informazione e della comunicazione (TIC)”. Obiettivo Specifico 1.3 “Rafforzare la crescita sostenibile e la competitività delle PMI e la creazione di posti di lavoro nelle PMI, anche grazie agli investimenti produttivi. Azione 1.3.11 “Interventi a sostegno delle imprese culturali, creative e dell’audiovisivo. Sub A - Consolidamento di imprese esistenti”. Approvazione “Bando Azione 1.3.11 Interventi a sostegno delle imprese culturali, creative e dell’audiovisivo - Sub A “Consolidamento di imprese esistenti” – II edizione. Nuovo Allegato A1 \"Codici ATECO\" approvato con DDR n. 19985 del 15.10.2026 La domanda va presentata: dalle ore 10:00 del giorno 15.10.2026 alle ore 17:00 del giorno 19.01.2027 esclusivamente per via telematica al seguente link: https://www.regione.veneto.it/web/programmi-comunitari/sistemainformativofondirve Per informazioni: AVEPA – Area Gestione FESR Tel. 0497708711 Mail: gestione.fesr@avepa.it Modulistica e allegati tecnici approvati con DDR n. 18909 del 24.09.2026 Dati BUR Numero atto: 993 Data atto: 15/09/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 4294000,00 Struttura Direzione Cultura TEL 041 2792784 FAX MAIL @ progettiue.cultura@regione.veneto.it PEC @ cultura@pec.regione.veneto.it Destinatari Impresa Materie Cultura Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Bando [file .pdf - 671 KB] 23/09/2026 13:02:43 Numero allegato: 37812 Nome allegato: Bando [file .pdf - 671 KB] Ultima modifica: 23/09/2026 13:02:43 All.A1 Codici ATECO [file .pdf - 190 KB] 20/10/2026 12:41:32 Numero allegato: 38016 Nome allegato: All.A1 Codici ATECO [file .pdf - 190 KB] Ultima modifica: 20/10/2026 12:41:32 All.A2 Proposta progettuale editabile [file .docx - 205 KB] 28/09/2026 08:36:04 Numero allegato: 37847 Nome allegato: All.A2 Proposta progettuale editabile [file .docx - 205 KB] Ultima modifica: 28/09/2026 08:36:04 All.A2 Proposta progettuale [file .pdf - 190 KB] 28/09/2026 08:36:26 Numero allegato: 37848 Nome allegato: All.A2 Proposta progettuale [file .pdf - 190 KB] Ultima modifica: 28/09/2026 08:36:26 All.A3 Polizza catastrofale editabile [file .docx - 13 KB] 28/09/2026 09:59:41 Numero allegato: 37852 Nome allegato: All.A3 Polizza catastrofale editabile [file .docx - 13 KB] Ultima modifica: 28/09/2026 09:59:41 All.A3 Polizza catastrofale [file .pdf - 67 KB] 28/09/2026 08:36:59 Numero allegato: 37849 Nome allegato: All.A3 Polizza catastrofale [file .pdf - 67 KB] Ultima modifica: 28/09/2026 08:36:59 All.A4 Relazione editabile [file .docx - 13 KB] 28/09/2026 08:37:33 Numero allegato: 37850 Nome allegato: All.A4 Relazione editabile [file .docx - 13 KB] Ultima modifica: 28/09/2026 08:37:33 All.A4 Relazione [file .pdf - 125 KB] 28/09/2026 08:38:02 Numero allegato: 37851 Nome allegato: All.A4 Relazione [file .pdf - 125 KB] Ultima modifica: 28/09/2026 08:38:02 FAQ [file .pdf - 70 KB] 25/11/2026 08:41:38 Numero allegato: 38275 Nome allegato: FAQ [file .pdf - 70 KB] Ultima modifica: 25/11/2026 08:41:38 Slide presentazione generale [file .pdf - 608 KB] 30/11/2026 08:58:45 Numero allegato: 38300 Nome allegato: Slide presentazione generale [file .pdf - 608 KB] Ultima modifica: 30/11/2026 08:58:45 Slide presentazione bando 1 [file .pdf - 1585 KB] 30/11/2026 08:59:07 Numero allegato: 38301 Nome allegato: Slide presentazione bando 1 [file .pdf - 1585 KB] Ultima modifica: 30/11/2026 08:59:07 Slide presentazione bando 2 [file .pdf - 1128 KB] 30/11/2026 08:59:37 Numero allegato: 38302 Nome allegato: Slide presentazione bando 2 [file .pdf - 1128 KB] Ultima modifica: 30/11/2026 08:59:37",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -15377,10 +15405,10 @@
       "id": "REG-AUTO-C98C29EDAA38",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13377&fromPage=Elenco&high=",
-      "contentHash": "d89f6178eae862b419c0f4053df0fa21a01a953789a8ae428528a036cd532f84",
-      "version": 47,
+      "contentHash": "93650682eecf553ee72474d4cea9b75dc158c776fe6c287405af376466806dbb",
+      "version": 48,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T06:59:56+01:00",
+      "lastChangedAt": "2026-12-17T23:10:56+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15446,7 +15474,7 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13377&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "13377 1 B ando PUBBLICATO Data scadenza: 29/01/2027 23:59 Concorso per studenti - Commemorazione del Giorno del Ricordo Struttura: Direzione Formazione e Istruzione",
-        "sourceStale": true
+        "sourceStale": false
       },
       "triage": {
         "status": "rules-excluded-ets",
@@ -15464,7 +15492,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -15472,14 +15500,15 @@
       "id": "REG-AUTO-77C619EEDA39",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13057&fromPage=Elenco&high=",
-      "contentHash": "fdbcc8440ba8651ad28382cf47dad050afb10f3bb9a74d632a1cb1bc4885fb01",
-      "version": 277,
+      "contentHash": "f11876169f3483ca5ef80e78e663b177c67aa77dbec05f1f2407a2e374300c20",
+      "version": 279,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15546,28 +15575,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13057&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 30/04/2026 Scadenza: 02/02/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027 Azione 1.3.11 Sub C - \"Interventi a favore della produzione cinematografica e audiovisiva\" Oggetto PR Veneto FESR 2021-2027. Priorità 1 OS 1.3 Azione 1.3.11 “Interventi a sostegno delle imprese culturali, creative e dell’audiovisivo - Sub C - Produzione audiovisiva\". Approvazione bando anno 2026 “Erogazione di contributi a favore della produzione cinematografica e audiovisiva”. La domanda va presentata esclusivamente per via telematica utilizzando il seguente link: https://www.regione.veneto.it/web/programmi-comunitari/sistemainformativofondirve dalle ore 10:00 del 12 maggio 2026 alle ore 17:00 del 30 giugno 2026 - Primo sportello importo - € 1.840.000,00 dalle ore 10:00 del 1 dicembre 2026 alle ore 17:00 del 2 febbraio 2027 - Secondo sportello importo - € 1.840.000,00 Per informazioni: AVEPA – Area Gestione FESR Tel. 0497708711 Mail: gestione.fesr@avepa.it Dati BUR Numero atto: 285 Data atto: 28/04/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 3680000,00 Struttura Direzione Beni Attivita' Culturali E Sport TEL 041 279 2604 - 2414 FAX 0412792783 MAIL @ spettacolocultura@regione.veneto.it PEC @ cultura@pec.regione.veneto.it Destinatari Impresa Materie Cultura Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Allegato A - bando [file .pdf - 894 KB] 08/05/2026 18:30:43 Numero allegato: 36797 Nome allegato: Allegato A - bando [file .pdf - 894 KB] Ultima modifica: 08/05/2026 18:30:43 All.A1 Scheda progetto [file .pdf - 251 KB] 08/05/2026 18:31:12 Numero allegato: 36798 Nome allegato: All.A1 Scheda progetto [file .pdf - 251 KB] Ultima modifica: 08/05/2026 18:31:12 All.A1 Scheda progetto editabile [file .docx - 3130 KB] 08/05/2026 18:31:30 Numero allegato: 36799 Nome allegato: All.A1 Scheda progetto editabile [file .docx - 3130 KB] Ultima modifica: 08/05/2026 18:31:30 All.A2 Costi e orari dipendenti [file .pdf - 181 KB] 08/05/2026 18:31:50 Numero allegato: 36800 Nome allegato: All.A2 Costi e orari dipendenti [file .pdf - 181 KB] Ultima modifica: 08/05/2026 18:31:50 All.A3 Dichiarazione dipendenti [file .pdf - 225 KB] 08/05/2026 18:32:13 Numero allegato: 36801 Nome allegato: All.A3 Dichiarazione dipendenti [file .pdf - 225 KB] Ultima modifica: 08/05/2026 18:32:13 All.A3 Dichiarazione dipendenti edit. [file .docx - 198 KB] 08/05/2026 18:34:56 Numero allegato: 36805 Nome allegato: All.A3 Dichiarazione dipendenti edit. [file .docx - 198 KB] Ultima modifica: 08/05/2026 18:34:56 All.A4 Elenco spese ammissibili [file .pdf - 213 KB] 08/05/2026 18:33:34 Numero allegato: 36803 Nome allegato: All.A4 Elenco spese ammissibili [file .pdf - 213 KB] Ultima modifica: 08/05/2026 18:33:34 All.A5 Certificazione ambientale [file .pdf - 182 KB] 08/05/2026 18:34:24 Numero allegato: 36804 Nome allegato: All.A5 Certificazione ambientale [file .pdf - 182 KB] Ultima modifica: 08/05/2026 18:34:24 All.A5 Certificazione ambientale edit. [file .docx - 198 KB] 08/05/2026 18:36:23 Numero allegato: 36806 Nome allegato: All.A5 Certificazione ambientale edit. [file .docx - 198 KB] Ultima modifica: 08/05/2026 18:36:23 All.A6 Referenze bancarie [file .pdf - 201 KB] 08/05/2026 18:38:17 Numero allegato: 36809 Nome allegato: All.A6 Referenze bancarie [file .pdf - 201 KB] Ultima modifica: 08/05/2026 18:38:17 All.A6 Referenze bancarie editabile [file .docx - 12 KB] 08/05/2026 18:37:37 Numero allegato: 36808 Nome allegato: All.A6 Referenze bancarie editabile [file .docx - 12 KB] Ultima modifica: 08/05/2026 18:37:37 All.A7 Dichiarazione spese ricettive [file .pdf - 224 KB] 08/05/2026 18:39:42 Numero allegato: 36810 Nome allegato: All.A7 Dichiarazione spese ricettive [file .pdf - 224 KB] Ultima modifica: 08/05/2026 18:39:42 All.A7 Dich. spese ricettive editabile [file .docx - 198 KB] 08/05/2026 18:41:10 Numero allegato: 36811 Nome allegato: All.A7 Dich. spese ricettive editabile [file .docx - 198 KB] Ultima modifica: 08/05/2026 18:41:10 All.A8 Schema di relazione finale [file .pdf - 205 KB] 08/05/2026 18:41:57 Numero allegato: 36812 Nome allegato: All.A8 Schema di relazione finale [file .pdf - 205 KB] Ultima modifica: 08/05/2026 18:41:57 All.A8 Schema di relazione finale edit. [file .docx - 18 KB] 08/05/2026 18:42:23 Numero allegato: 36813 Nome allegato: All.A8 Schema di relazione finale edit. [file .docx - 18 KB] Ultima modifica: 08/05/2026 18:42:23 All.A9 Dich. polizza catastrofale [file .pdf - 223 KB] 08/05/2026 18:43:17 Numero allegato: 36814 Nome allegato: All.A9 Dich. polizza catastrofale [file .pdf - 223 KB] Ultima modifica: 08/05/2026 18:43:17 All.A9 Dich. polizza catastrofale edit. [file .docx - 14 KB] 08/05/2026 18:43:39 Numero allegato: 36815 Nome allegato: All.A9 Dich. polizza catastrofale edit. [file .docx - 14 KB] Ultima modifica: 08/05/2026 18:43:39",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -15575,10 +15610,10 @@
       "id": "REG-AUTO-55FDB62358D8",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13376&fromPage=Elenco&high=",
-      "contentHash": "24ad84fc66196e497882a172eae0c171003e00c4a60ed67aaf73b4b4b7cc49b9",
-      "version": 47,
+      "contentHash": "101a37e197849d436aee531e2cfcdd7f94bb3fd4e5a2b679d74ef7fc569b4ab5",
+      "version": 48,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T06:59:56+01:00",
+      "lastChangedAt": "2026-12-17T23:10:56+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15651,7 +15686,7 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13376&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "13376 1 B ando PUBBLICATO Data scadenza: 13/02/2027 23:59 Indizione della procedura a evidenza pubblica per il conferimento della concessione mineraria di bentonite, caolino, terre refrattarie, terre da sbianca, argille per porcellana e terraglia forte n. 307 denominata \"COSTA BENEDETTA\" in Comune di Sarego (VI) e per il rilascio dell'autorizzazione a eseguire i lavori di coltivazione. Approvazione del disciplinare. Struttura: Direzione Difesa del Suolo e della Costa, SOS Lavori e Servizi Tecnici",
-        "sourceStale": true
+        "sourceStale": false
       },
       "triage": {
         "status": "rules-excluded-ets",
@@ -15669,7 +15704,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -15677,14 +15712,15 @@
       "id": "REG-AUTO-A15AD7611A44",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13333&fromPage=Elenco&high=",
-      "contentHash": "9b9d2ccbea8375f8dac88b4d8be7323c80e536411fe4a2aa0f94fd10ef36efc9",
-      "version": 274,
+      "contentHash": "8a3fe869c9d20e10c0975c3edf3c3139c21ffd279ae97112e0135fb0a4798648",
+      "version": 276,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15753,28 +15789,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13333&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 18/09/2026 Scadenza: 25/03/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo Bando per l'evoluzione delle destinazioni turistiche venete in Smart Tourism Destination - terza edizione. DGR 992 del 15 settembre 2026. Azione 1.2.4 terza edizione Oggetto Programma Regionale Veneto FESR 2021-2027. Priorità 1 “Un’Europa più competitiva e intelligente attraverso la promozione di una trasformazione economica innovativa e intelligente e della connettività regionale alle TIC” OS 1.2 “Permettere ai cittadini, alle imprese, alle organizzazioni di ricerca e alle autorità pubbliche di cogliere i vantaggi della digitalizzazione” Azione 1.2.4 “Organizzazione dell’offerta turistica sul digitale attraverso l’utilizzo del DMS regionale e azioni pilota per Ecosistema Digitale Veneto”. Approvazione “Bando per l’evoluzione delle destinazioni turistiche venete in Smart Tourism Destination” - terza edizione. L’apertura dei termini per la compilazione e la presentazione della domanda di sostegno è prevista a partire dalle ore 10.00 del 22 ottobre 2026 fino alle ore 17.00 del 25 marzo 2027 Dati BUR Numero atto: 992 Data atto: 15/09/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Bando di gara Importo 2500000,00 Struttura Direzione Turismo e Marketing Territoriale TEL 049/7708711 FAX MAIL @ gestione.fesr@avepa.it PEC @ protocollo@cert.avepa.it Destinatari Cittadino Impresa Materie Turismo Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG NESSUN CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Dgr n. 992 del 15 settembre 2026 [file .pdf - 148 KB] 22/09/2026 09:40:24 Numero allegato: 37799 Nome allegato: Dgr n. 992 del 15 settembre 2026 [file .pdf - 148 KB] Ultima modifica: 22/09/2026 09:40:24 Allegato A - Bando [file .pdf - 599 KB] 22/09/2026 09:41:06 Numero allegato: 37801 Nome allegato: Allegato A - Bando [file .pdf - 599 KB] Ultima modifica: 22/09/2026 09:41:06 Decreto n. 18764 del 21_9_2026 [file .pdf - 904 KB] 24/09/2026 08:45:32 Numero allegato: 37814 Nome allegato: Decreto n. 18764 del 21_9_2026 [file .pdf - 904 KB] Ultima modifica: 24/09/2026 08:45:32 Allegato B Decreto n. 18764_2026 [file .pdf - 221 KB] 24/09/2026 08:50:58 Numero allegato: 37816 Nome allegato: Allegato B Decreto n. 18764_2026 [file .pdf - 221 KB] Ultima modifica: 24/09/2026 08:50:58 Allegato C Decreto 18764_2026 [file .pdf - 290 KB] 24/09/2026 08:51:33 Numero allegato: 37817 Nome allegato: Allegato C Decreto 18764_2026 [file .pdf - 290 KB] Ultima modifica: 24/09/2026 08:51:33 FAQ_DGR n. 992_2026 [file .pdf - 73 KB] 02/11/2026 08:52:45 Numero allegato: 38082 Nome allegato: FAQ_DGR n. 992_2026 [file .pdf - 73 KB] Ultima modifica: 02/11/2026 08:52:45",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -15782,14 +15824,15 @@
       "id": "REG-AUTO-5D9EB4C71740",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13304&fromPage=Elenco&high=",
-      "contentHash": "dfe97c9ae17a1dae894d105ab52355b6c5e09c8f656f594ecc03b4e15e056ef0",
-      "version": 275,
+      "contentHash": "d99a451f6e4455aa2672f233c6d1a801857f4e362062f34e9530849702d6766c",
+      "version": 277,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15858,28 +15901,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13304&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 01/09/2026 Scadenza: 30/09/2027 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo Avvio di selezione \"a sportello\" di interventi urgenti di edilizia scolastica da sostenere finanziariamente con fondi regionali negli anni 2026-2027. Legge regionale n. 59/1999, art. 3-bis. Oggetto Il presente provvedimento avvia nell’anno in corso una procedura di selezione \"a sportello\" per interventi urgenti di edilizia scolastica di competenza dei Comuni o di Istituzioni scolastiche paritarie non commerciali riferiti agli anni 2026-2027, da sostenere finanziariamente con risorse del bilancio regionale 2027, fino ad esaurimento delle risorse stanziate. Dati BUR Numero atto: 935 Data atto: 31/08/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 0,00 Struttura Unità Organizzativa Edilizia Pubblica TEL 0412792018 FAX MAIL @ ediliziapubblica@regione.veneto.it PEC @ LLPPedilizia@pec.regione.veneto.it Destinatari Cittadino Ente Impresa Materie Edilizia scolastica Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Allegato A - Avviso [file .pdf - 241 KB] 02/09/2026 15:51:20 Numero allegato: 37687 Nome allegato: Allegato A - Avviso [file .pdf - 241 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato B - Modulo Comuni [file .pdf - 164 KB] 02/09/2026 15:51:20 Numero allegato: 37688 Nome allegato: Allegato B - Modulo Comuni [file .pdf - 164 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato C - Modulo Altri Soggetti [file .pdf - 159 KB] 02/09/2026 15:51:20 Numero allegato: 37689 Nome allegato: Allegato C - Modulo Altri Soggetti [file .pdf - 159 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato D - Dichiarazione Urgenza Indif [file .pdf - 67 KB] 02/09/2026 15:51:20 Numero allegato: 37690 Nome allegato: Allegato D - Dichiarazione Urgenza Indif [file .pdf - 67 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato E - Dichiarazione Numero Alunni [file .pdf - 76 KB] 02/09/2026 15:51:20 Numero allegato: 37691 Nome allegato: Allegato E - Dichiarazione Numero Alunni [file .pdf - 76 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato F - Dichiarazione Costo interv [file .pdf - 99 KB] 02/09/2026 15:51:20 Numero allegato: 37692 Nome allegato: Allegato F - Dichiarazione Costo interv [file .pdf - 99 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato G - Dichiarazione Proprietario [file .pdf - 61 KB] 02/09/2026 15:51:20 Numero allegato: 37693 Nome allegato: Allegato G - Dichiarazione Proprietario [file .pdf - 61 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato H - Dichiarazioni DGR 690 2018 [file .pdf - 165 KB] 02/09/2026 15:51:20 Numero allegato: 37694 Nome allegato: Allegato H - Dichiarazioni DGR 690 2018 [file .pdf - 165 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato I - Dichiarazione RUP [file .pdf - 84 KB] 02/09/2026 15:51:20 Numero allegato: 37695 Nome allegato: Allegato I - Dichiarazione RUP [file .pdf - 84 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato L - Dichiarazione assenza contr [file .pdf - 90 KB] 02/09/2026 15:51:20 Numero allegato: 37696 Nome allegato: Allegato L - Dichiarazione assenza contr [file .pdf - 90 KB] Ultima modifica: 02/09/2026 15:51:20 Allegato M - Dichiarazione ARES [file .pdf - 80 KB] 02/09/2026 15:51:20 Numero allegato: 37697 Nome allegato: Allegato M - Dichiarazione ARES [file .pdf - 80 KB] Ultima modifica: 02/09/2026 15:51:20",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -15887,14 +15936,16 @@
       "id": "REG-AUTO-8F97D7B298AC",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11598&fromPage=Elenco&high=",
-      "contentHash": "296823a205bfad47aa209def3a534b743b2e5f618cde22ec75ed5f8585cf2379",
-      "version": 276,
+      "contentHash": "4ccb9cf7d294542b97023ddae53c13507d116fb077a8e1ffc0dbf02c40412f9e",
+      "version": 278,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText",
+        "sourceStatus"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -15961,28 +16012,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11598&fromPage=Elenco&high=",
         "sourceStatus": "aperto",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 03/12/2024 Scadenza: 31/12/2029 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027 - Fondo Veneto Energia - Sezione Efficientamento energetico delle imprese Oggetto Con DGR n. 1418 del 28 novembre 2024, sono state approvate le Disposizioni Operative per l’attuazione della “Sezione Efficientamento energetico delle imprese” del “Fondo Veneto Energia”, a sua volta incluso nel “Fondo di Partecipazione PR Veneto FESR 2021-2027” affidato alla gestione di Veneto Innovazione S.p.A. La Sezione, che si configura come strumento finanziario, è destinata a promuovere azioni mirate a migliorare l'efficienza energetica del tessuto produttivo veneto, in termini di riduzione dei consumi energetici e di minori emissioni di gas a effetto serra, nonché a potenziare l'utilizzo di energia da fonti rinnovabili. La “Sezione Efficientamento energetico delle imprese” da attuazione al PR Veneto FESR, Priorità 2, OS 2.1 - Azione 2.1.2 “Efficientamento energetico imprese”. --- Tutte le specifiche concernenti le modalità di funzionamento della Sezione e la relativa modulistica sono reperibili alla seguente pagina https://www.venetosviluppo.it/index.php/finanza-agevolata/fondo-di-partecipazione-pr-veneto-fesr-2021-2027?view=article&id=319:efficientamento-energetico-imprese-azione-2-1-2&catid=24:veneto-innovazione-finanza-agevolata Per informazioni è possibile rivolgersi a: Veneto Innovazione S.p.A. – Area Agevolazioni Tel Centralino: (+39) 041 3967211 Tel Area Agevolazioni: (+39) 041 3967251 (il numero è attivo dal lunedì al venerdì dalle ore 9.00 alle ore 13.00) email: agevolazioni@venetoinnovazione.it pec: agevolazioni@pec.venetoinnovazione.it Dati BUR Numero atto: 1418 Data atto: 28/11/2024 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 31000000,00 Struttura Direzione Ricerca Innovazione E Competitivita' Energetica TEL 041 2794273 FAX MAIL @ ricercainnovazionenergia@regione.veneto.it PEC @ ricercainnovazionenergia@pec.regione.veneto.it Destinatari Impresa Materie Energia Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR 1418_2024 [file .pdf - 258 KB] 04/03/2025 15:00:16 Numero allegato: 32430 Nome allegato: DGR 1418_2024 [file .pdf - 258 KB] Ultima modifica: 04/03/2025 15:00:16 DGR 1418_2024_Allegato_A [file .pdf - 759 KB] 04/03/2025 15:00:16 Numero allegato: 32431 Nome allegato: DGR 1418_2024_Allegato_A [file .pdf - 759 KB] Ultima modifica: 04/03/2025 15:00:16",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -15990,14 +16047,16 @@
       "id": "REG-AUTO-7ACD582ED719",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11267&fromPage=Elenco&high=",
-      "contentHash": "a8c3faec16a62c926d191f9b89fcd8f59031efd201a927a4d10584100644f99e",
-      "version": 274,
+      "contentHash": "19f47f22a87629e7bad54e1dce8d7bde7c77ea84dba4741acdb8df63dd538ef5",
+      "version": 276,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText",
+        "sourceStatus"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -16064,28 +16123,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11267&fromPage=Elenco&high=",
         "sourceStatus": "aperto",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 17/12/2024 Scadenza: 31/12/2029 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027. Fondo Veneto Competitività - Sezione Start up Oggetto Con DGR n. 1476 del 12 dicembre 2024, sono state approvate le Disposizioni operative per l'attuazione della \"Sezione Start up\" del \"Fondo Veneto Competitività\", a sua volta incluso nel “Fondo di Partecipazione PR Veneto FESR 2021-2027” affidato alla gestione di Veneto Innovazione S.p.A. La Sezione, che si configura come Strumento finanziario, sostiene gli investimenti a supporto dell’autoimprenditorialità e del consolidamento di nuove imprese, nei settori del manifatturiero, dei servizi e del commercio, che siano correlati a progetti aventi ad oggetto contenuti di interesse trasversale quali: innovazione, digitalizzazione, transizione verso modelli di sviluppo sostenibile. Lo strumento finanziario prevede la concessione di un prestito, a tasso zero e non assistito da alcuna forma di garanzia, a copertura del 100% delle spese di investimento. Il prestito è convertibile, parzialmente, in sovvenzione a fondo perduto al verificarsi di specifici criteri di premialità quali, a titolo esemplificativo, la creazione di nuova occupazione o l’ottenimento di certificazioni ambientali (fino ad un contributo massimo a fondo perduto pari al 40%). La “Sezione Start up” dà attuazione al PR Veneto FESR, Priorità 1, OS 1.1 - Azione 1.3.5 \"Supporto all'autoimprenditorialità e alla nascita di nuove imprese\". Tutte le specifiche concernenti le modalità di funzionamento della Sezione e la relativa modulistica sono reperibili al seguente LINK . Per informazioni è possibile rivolgersi a : Veneto Innovazione S.p.A. – Area Agevolazioni Telefono: 041 3967251 ( il numero è attivo dal lunedì al venerdì dalle ore 9.00 alle ore 13.00 ) email: agevolazioni@venetoinnovazione.it pec: agevolazioni@pec.venetoinnovazione.it AGGIORNAMENTI : Con Deliberazione n.35/2025, Veneto Innovazione ha approvato l'elenco dei soggetti qualificati ad operare sulla LINEA B della Sezione (vedi allegati alla fine della presente pagina web). Dati BUR Numero atto: 1476 Data atto: 12/12/2024 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Finanziamento Importo 14000000,00 Struttura Direzione Industria Artigianato Commercio E Servizi E Internazionalizzazione Delle Imprese TEL 041279 5847 5879 4250 FAX 0412794253 MAIL @ industriartigianatocommercioservizi@regione.veneto.it PEC @ industriartigianatocommercioservizi@pec.regione.veneto.it Destinatari Impresa Materie Attività produttive Europa FESR Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP H19C23000160009 ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Disposizioni operative Start up [file .pdf - 613 KB] 17/12/2024 15:48:19 Numero allegato: 31582 Nome allegato: Disposizioni operative Start up [file .pdf - 613 KB] Ultima modifica: 17/12/2024 15:48:19 LINEA B - Elenco soggetti qualificati [file .pdf - 193 KB] 27/05/2025 18:51:57 Numero allegato: 33417 Nome allegato: LINEA B - Elenco soggetti qualificati [file .pdf - 193 KB] Ultima modifica: 27/05/2025 18:51:57 Scheda sintetica Sezione Start Up [file .pdf - 154 KB] 05/06/2025 18:23:43 Numero allegato: 33549 Nome allegato: Scheda sintetica Sezione Start Up [file .pdf - 154 KB] Ultima modifica: 05/06/2025 18:23:43",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -16093,14 +16158,16 @@
       "id": "REG-AUTO-CCEC3CB25F4A",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=10275&fromPage=Elenco&high=",
-      "contentHash": "969dee7965cd785d405efa6c29ab677db4a698312c748dad14976f23fdc4e394",
-      "version": 275,
+      "contentHash": "f67e32937d375edfa2740b583b63fb99a38183442c010480535b5b1101ecce42",
+      "version": 277,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText",
+        "sourceStatus"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -16167,28 +16234,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=10275&fromPage=Elenco&high=",
         "sourceStatus": "aperto",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 22/12/2023 Scadenza: 31/12/2029 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027. Fondo Veneto Competitività - Sezione Transizione Oggetto Con DGR n. 1567 del 12 dicembre 2023, sono state approvate le Disposizioni operative per l'attuazione della \"Sezione Transizione\" del \"Fondo Veneto Competitività\", a sua volta incluso nel “Fondo di Partecipazione PR Veneto FESR 2021-2027” affidato alla gestione di Veneto Innovazione S.p.A., successivamente aggiornate con DGR n. 757 dell'8 luglio 2025 , Allegato B. La Sezione, che si configura come Strumento finanziario, persegue l’obiettivo di migliorare i livelli di competitività delle imprese mediante l’introduzione di innovazioni tecnologiche di prodotto e di processo, il sostegno agli investimenti in tecnologie avanzate, la promozione e attuazione di processi di Transizione 4.0 e la riconversione dell’attività produttiva verso un modello di economia circolare e di sviluppo sostenibile. La “Sezione Transizione” dà attuazione al PR Veneto FESR, Priorità 1, OS 1.1 - Azione 1.1.3. “Sostegno agli investimenti e alle attività di ricerca e di innovazione delle PMI – Sub. A Sostegno agli investimenti delle imprese in tecnologie avanzate” e OS 1.3. - Azione 1.3.1 “Sostegno al posizionamento competitivo delle PMI mediante la promozione di processi di Transizione 4.0 e modelli di sviluppo sostenibile\". Tutte le specifiche concernenti le modalità di funzionamento della Sezione e la relativa modulistica sono reperibili al seguente LINK . Per informazioni è possibile rivolgersi a: Veneto Innovazione S.p.A. – Area Agevolazioni Tel Centralino: (+39) 041 3967211 Tel Area Agevolazioni: (+39) 041 3967251 ( il numero è attivo dal lunedì al venerdì dalle ore 9.00 alle ore 13.00 ) email: agevolazioni@venetoinnovazione.it pec: agevolazioni@pec.venetoinnovazione.it Dati BUR Numero atto: 1567 Data atto: 12/12/2023 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Finanziamento Importo 40000000,00 Struttura Direzione Industria Artigianato Commercio E Servizi E Internazionalizzazione Delle Imprese TEL 041279 5847 5879 4250 FAX 0412794253 MAIL @ industriartigianatocommercioservizi@regione.veneto.it PEC @ industriartigianatocommercioservizi@pec.regione.veneto.it Destinatari Impresa Materie Attività produttive Europa FESR Ricerca e innovazione Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP H19C23000140009 ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR n. 1567/2023 [file .pdf - 214 KB] 30/04/2024 14:30:32 Numero allegato: 28918 Nome allegato: DGR n. 1567/2023 [file .pdf - 214 KB] Ultima modifica: 30/04/2024 14:30:32 Disposizioni Operative Aggiornate [file .pdf - 885 KB] 21/10/2025 11:02:48 Numero allegato: 35153 Nome allegato: Disposizioni Operative Aggiornate [file .pdf - 885 KB] Ultima modifica: 21/10/2025 11:02:48",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -16196,14 +16269,16 @@
       "id": "REG-AUTO-2DD9680DDFE9",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11273&fromPage=Elenco&high=",
-      "contentHash": "09daec64301807d50c54f2aa291554cf7a2c82e567e76b2135374de1a38c92db",
-      "version": 275,
+      "contentHash": "c3bc159ca23e542f718e15ba0f52b4f9b0ce2b2a8694da00186b1633321e6ddd",
+      "version": 277,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText",
+        "sourceStatus"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -16267,28 +16342,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11273&fromPage=Elenco&high=",
         "sourceStatus": "aperto",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 20/12/2024 Scadenza: 31/12/2029 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027. Fondo Veneto Ricerca, Sviluppo e Innovazione - Sezione Innovazione nelle PMI. Oggetto Con DGR n. 1477 del 12 dicembre 2024 , sono state approvate le Disposizioni operative per l'attuazione della \"Sezione Innovazione nelle PMI\" del \"Fondo Veneto Ricerca, Sviluppo e Innovazione\", a sua volta incluso nel “Fondo di Partecipazione PR Veneto FESR 2021-2027” affidato alla gestione di Veneto Innovazione S.p.A. La “Sezione Innovazione nelle PMI” dà attuazione al PR Veneto FESR, Priorità 1, OS 1.1 - Azione 1.1.3. “Sostegno agli investimenti e alle attività di ricerca e di innovazione delle PMI – Sub. B \"Sostegno alle attività di ricerca e di innovazione delle PMI\". La Sezione, che si configura come Strumento finanziario, persegue l’obiettivo di sostenere progetti riguardanti gli ambiti della ricerca industriale, dello sviluppo sperimentale, della ricerca applicata, dell’innovazione di processo e dell’organizzazione. Nello specifico sono previste le seguenti due Linee di finanziamento: - LINEA \"A\" dedicata ai progetti di ricerca e sviluppo ; - LINEA \"B\" dedicata ai progetti di innovazione dei processi e dell'organizzazione . Tutte le specifiche concernenti le modalità di funzionamento della Sezione e la relativa modulistica sono reperibili al seguente link Per informazioni è possibile rivolgersi a: Veneto Innovazione S.p.A. – Area Agevolazioni Tel. 041 3967251 ( il numero è attivo dal lunedì al venerdì dalle ore 9.00 alle ore 13.00 ) email: agevolazioni@venetoinnovazione.it pec: agevolazioni@pec.venetoinnovazione.it Rettifica della informativa ai sensi dell’art. 13 del Regolamento 2016/679/UE – GDPR (art. 25 Disposizioni operative) Si informa che nella sezione \"Allegati\" è stata pubblicata una rettifica delle Disposizioni operative, approvate con DGR n. 1477 del 12 dicembre 2024, concernente la corretta identificazione del Delegato al trattamento dei dati, ai sensi della DGR n. 596 del 08.05.2018. La presente rettifica modifica pertanto l'art. 25 delle Disposizioni operative. Si informa che, in relazione alle “Disposizioni Operative” approvate con DGR n. 1477 del 12 dicembre 2024, il decreto n. 9 del 31.03.2025, disponibile tra gli allegati, ha disposto la modifica delle limitazioni per la richiesta di acconto riguardo alla sola quota di finanziamento agevolato. Dati BUR Numero atto: 1477 Data atto: 12/12/2024 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria - Non Selezionata - Importo 0,00 Struttura Direzione Ricerca Innovazione E Competitivita' Energetica TEL 0412794273 FAX ND MAIL @ ricercainnovazionenergia@regione.veneto.it PEC @ ricercainnovazionenergia@pec.regione.veneto.it Destinatari Impresa Materie Attività produttive FESR Ricerca e innovazione Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Disposizioni Operative All. A [file .pdf - 838 KB] 23/12/2024 11:05:30 Numero allegato: 31643 Nome allegato: Disposizioni Operative All. A [file .pdf - 838 KB] Ultima modifica: 23/12/2024 11:05:30 Rettifica Informativa art. 13 GDPR [file .pdf - 120 KB] 21/01/2025 09:10:52 Numero allegato: 31968 Nome allegato: Rettifica Informativa art. 13 GDPR [file .pdf - 120 KB] Ultima modifica: 21/01/2025 09:10:52 ddr n. 9 del 31.03.2025 [file .pdf - 149 KB] 12/05/2025 15:31:54 Numero allegato: 33247 Nome allegato: ddr n. 9 del 31.03.2025 [file .pdf - 149 KB] Ultima modifica: 12/05/2025 15:31:54",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -17152,7 +17233,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -17161,9 +17242,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fc-imprese/",
       "contentHash": "7471d0def871e4cd939d605e5cd316ad53dcd8bcdbbf221c8bc3a34e97101f77",
-      "version": 301,
+      "version": 303,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -17260,7 +17341,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -17269,9 +17350,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fc-voucher-professionisti/",
       "contentHash": "ae35eaff362bf162e0e0dfd2e349a171dff0c9bfc9547d7129229662d023e018",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -17366,7 +17447,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -17463,7 +17544,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -17563,7 +17644,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -17660,7 +17741,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -17758,7 +17839,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -17860,7 +17941,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -17959,7 +18040,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18058,7 +18139,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18158,7 +18239,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18260,7 +18341,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18362,7 +18443,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18461,7 +18542,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18561,7 +18642,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18660,7 +18741,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18756,7 +18837,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18852,7 +18933,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -18952,7 +19033,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -19048,7 +19129,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -19148,7 +19229,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -19157,9 +19238,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/lavori-di-riparazione-di-dispositivi-mobili-in-dotazione-al-corpo-della-polizialocale-di-matera/",
       "contentHash": "09e5e40329b335c8605f2d723ed703c23c13c358c72d2cb0a285ebac436a7505",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19258,7 +19339,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -19356,7 +19437,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -19365,9 +19446,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-per-il-finanziamento-di-interventi-di-efficientamento-energetico-e-miglioramento-degli-impianti-di-illuminazione-pubblica/",
       "contentHash": "ea405c37eeec18f954836ab94536a400f306e94b89959bdca98be7d98f4a4273",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19468,7 +19549,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -19477,9 +19558,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-contratti-di-sviluppo-a-valenza-regionale/",
       "contentHash": "a1352586fa055afca68bf43918f269ecb9b46d7264d53c0356e2dcc3d2f374ad",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19575,7 +19656,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -19584,9 +19665,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-basilavoro-2-0-incentivi-alle-imprese-per-lassunzione-stabile-di-lavoratori-disoccupati-e-provenienti-da-crisi-industriali/",
       "contentHash": "d4b0837f9f95f7c50afb2c9674613870f2ad9606fa91e8c7956691f07ec60c0b",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19687,7 +19768,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -19696,9 +19777,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-basilstep-tirocini-e-lavoro/",
       "contentHash": "2685336214ad72bb62cda3a1068bf8312e6647da978841a08651205b6437855b",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19794,7 +19875,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -19803,9 +19884,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-pronti-per-lexport-misure-di-internazionalizzazione-per-le-imprese-lucane/",
       "contentHash": "599427a76431428610f840051e7c2e5377bed9536a5dfec10e8a5f7018e07dd1",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19904,7 +19985,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -20006,7 +20087,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20107,7 +20188,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20207,7 +20288,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20305,7 +20386,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20406,7 +20487,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20503,7 +20584,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20601,7 +20682,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20698,7 +20779,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20800,7 +20881,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -20901,7 +20982,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21003,7 +21084,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21105,7 +21186,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21202,7 +21283,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21302,7 +21383,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21404,7 +21485,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21500,7 +21581,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21602,7 +21683,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21701,7 +21782,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21803,7 +21884,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -21905,7 +21986,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22007,7 +22088,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22109,7 +22190,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22207,7 +22288,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22305,7 +22386,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22406,7 +22487,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22506,7 +22587,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22606,7 +22687,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22708,7 +22789,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22807,7 +22888,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -22909,7 +22990,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23011,7 +23092,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23113,7 +23194,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23215,7 +23296,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23317,7 +23398,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23419,7 +23500,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23518,7 +23599,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23620,7 +23701,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23720,7 +23801,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23822,7 +23903,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -23919,7 +24000,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24021,7 +24102,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24123,7 +24204,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24220,7 +24301,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24322,7 +24403,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24419,7 +24500,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24521,7 +24602,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24623,7 +24704,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24721,7 +24802,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24822,7 +24903,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -24924,7 +25005,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25025,7 +25106,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25125,7 +25206,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25225,7 +25306,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25321,7 +25402,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25423,7 +25504,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25520,7 +25601,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25622,7 +25703,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25721,7 +25802,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25820,7 +25901,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25917,7 +25998,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -25926,9 +26007,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-per-la-presentazione-delle-domande-di-accesso-al-fondo-microfinanza-fse-2021-2027/",
       "contentHash": "0bbc6f9ccc729966cedc392f1706a8afbc98de49964c1ea9a5e754a30583aa64",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26026,7 +26107,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -26124,7 +26205,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -26223,7 +26304,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -26232,9 +26313,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/struttura-residenziale-per-anziani-nel-comune-di-grottole/",
       "contentHash": "bbe007ab22acda86f3d62422212a74072245d82d63e0f70822381778aa42b76d",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26328,7 +26409,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -26337,9 +26418,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/patto-territoriale-basilicata-nord-occidentale-adeguamento-e-messa-in-sicurezza-dellinfrastruttura-viaria-savoia-basentana-connessa-allarea-pip-sita-in-loc-seta/",
       "contentHash": "cb140b53808abb79c66779e5e961bf38848ca7c5a3e87ced296702eb1c9adbc4",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26440,7 +26521,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -26449,9 +26530,9 @@
       "source": "Regione Liguria · Bandi",
       "sourceUrl": "https://www.regione.liguria.it/component/publiccompetitions/publiccompetition/2213:istruzione-tecnica-superiore-pogr-risorse-fse-2014-2020.html",
       "contentHash": "899f964d6910679c2a1f48a3e8755951da66d36f884d061056673f6e66e46243",
-      "version": 303,
+      "version": 305,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26549,7 +26630,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -26877,14 +26958,15 @@
       "id": "REG-AUTO-0B29A6670558",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13403&fromPage=Elenco&high=",
-      "contentHash": "4b6d65ac59cc5a96d0824b134b69ab3e349e18991d1c039ef088c533e2e8e3ff",
-      "version": 230,
+      "contentHash": "2544bef954d0a39aedf1d4eb5d4f8455506c2574bf9d3b5ac6c3520d8fc166ed",
+      "version": 232,
       "firstSeenAt": "2026-10-26T14:18:12+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -26946,28 +27028,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13403&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 02/10/2026 Scadenza: 15/01/2027 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo Complemento regionale per lo sviluppo rurale 2023-2027 per il Veneto. Bando di apertura termini DGR n. 990/2026. Oggetto La Giunta regionale del Veneto, con deliberazione n. 990 del 15 settembre 2026 , ha approvato l’attivazione dei bandi relativi ai seguenti interventi del Complemento regionale per lo sviluppo rurale 2023-2027 (CSR) per il Veneto: I bandi sono pubblicati nel Bollettino Ufficiale della Regione del Veneto n. 135 del 2 ottobre 2026 . Testi dei bandi per intervento e azione SRD01 – Investimenti produttivi agricoli per la competitività delle aziende agricole – PG Risorse a bando: 20.000.000,00 Scadenza bando: 15 gennaio 2027 SRD02 – Investimenti produttivi agricoli per ambiente, clima e benessere animale Azione A Investimenti per la mitigazione dei cambiamenti climatici – PG Risorse a bando: 1.500.000,00 Scadenza bando: 15 gennaio 2027 Azione B Investimenti per la tutela delle risorse naturali – PG Risorse a bando: 3.000.000,00 Scadenza bando: 15 gennaio 2027 Azione C Investimenti irrigui – PG Risorse a bando: 3.000.000,00 Scadenza bando: 15 gennaio 2027 Azione D Investimenti per il benessere animale – PG Risorse a bando: 3.000.000,00 Scadenza bando: 15 gennaio 2027 SRD02 – Investimenti produttivi agricoli per ambiente, clima e benessere animale Azione A Investimenti per la mitigazione dei cambiamenti climatici Risorse a bando: 1.500.000,00 Scadenza bando: 31 dicembre 2026 SRD03 Investimenti nelle aziende agricole per la diversificazione in attività non agricole – PG Risorse a bando: 1.000.000,00 Scadenza bando: 15 gennaio 2027 SRD06 Investimenti per la prevenzione ed il ripristino del potenziale produttivo agricolo – Az. 1 Avversità-infestazioni– PG Risorse a bando: 2.000.000,00 Scadenza bando: 15 gennaio 2027 SRE01 – Insediamento giovani agricoltori Risorse a bando: 14.000.000,00 euro Scadenza bando: 15 gennaio 2027 SRH01- Erogazione servizi di consulenza - a catalogo Risorse a bando: 5.000.000,00 euro Scadenza bando: 31 dicembre 2026 SRH03 - Formazione degli imprenditori agricoli, degli addetti alle imprese operanti nei settori agricoltura, zootecnia, industrie alimentari, e degli altri soggetti privati e pubblici funzionali allo sviluppo delle aree rurali - a catalogo Risorse a bando: 6.000.000,00 euro Scadenza bando: 31 dicembre 2026 Contatti Per informazioni specifiche sui bandi: Direzione Agroalimentare e Servizio Fitosanitario Tel. 041 2795547 e-mail: agroalimentare@regione.veneto.it Per informazioni specifiche sul bando SRH01 e generali sui bandi e la loro pianificazione: Direzione Sviluppo Rurale e Agroambiente Tel. 041/2795452 e-mail: adgsr.agroambiente@regione.veneto.it Per informazioni sulle procedure amministrative e sulle modulistiche necessarie alla presentazione delle domande: AVEPA (Agenzia veneta per i pagamenti) Tel. 049/7708711 E-mail: direzione@avepa.it Sito web: www.avepa.it Dati BUR Numero atto: 990 Data atto: 15/09/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria - Non Selezionata - Importo 0,00 Struttura Direzione Sviluppo Rurale e Agroambiente TEL 0412795432 FAX MAIL @ adgsr.agroambiente@regione.veneto.it PEC @ adgsr.agroambiente@pec.regione.veneto.it Destinatari Cittadino Ente Impresa Materie Agricoltura e foreste Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Non ci sono file associati",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -27199,8 +27287,8 @@
       "version": 88,
       "firstSeenAt": "2026-10-27T23:27:12+01:00",
       "lastChangedAt": "2026-12-17T14:17:45+01:00",
-      "present": true,
-      "missingSince": null,
+      "present": false,
+      "missingSince": "2026-12-17T23:10:56+01:00",
       "lastChangeFields": [
         "detailFetchOk",
         "discoveryText",
@@ -28194,14 +28282,15 @@
       "id": "REG-AUTO-E3AD91C8BE0B",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13430&fromPage=Elenco&high=",
-      "contentHash": "abacfabb6c284d34b2668048f11bed976acb9fa849fd50818e5f78d707329231",
-      "version": 160,
+      "contentHash": "7181ba5444a0b82e8c3ee8ab842440683e310c577e80bf4932c03ef5c813d1d3",
+      "version": 162,
       "firstSeenAt": "2026-11-06T20:36:59+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -28270,28 +28359,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13430&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 02/11/2026 Scadenza: 28/01/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027, Priorità 9 \"Alloggi a prezzi accessibili\" Obiettivo Specifico 2.11 \"Promuovere l'accesso ad alloggi sostenibili e a prezzi accessibili (FESR)\", Azione 2.11.2: \"Interventi su alloggi e complessi immobiliari per progetti di Social Housing\", Sub Azione 1 \"Interventi su alloggi con attribuzione delle unità abitative per finalità sociali, ai sensi dell'art. 46 della Legge Regionale n. 39 del 03.11.2017\", Sub Azione 2 \"Interventi su alloggi non rientranti nell'ambito di applicazione della Legge Regionale n. 39 del 03.11.2017\". Bando per la selezione delle proposte da ammettere a finanziamento. Oggetto Bando relativo all’Azione 2.11.2 denominato “interventi su alloggi e complessi immobiliari per progetti di Social Housing” del PR Veneto FESR 2021-2027 rivolto agli enti pubblici del Veneto, tra cui Comuni, Aziende Territoriali per l’Edilizia Residenziale (AA.TT.ER), Aziende speciali, Istituzioni Pubbliche di Assistenza e Beneficenza (I.P.A.B) le Aziende Unità Locale Socio-Sanitaria (A.U.L.S.S), le Aziende Ospedaliere (AO) del Veneto e gli Istituti Oncologici Veneti (IOV) che finanzia interventi di recupero edilizio ed efficientamento energetico su alloggi e immobili pubblici sfitti per carenze manutentive, con l’obiettivo di renderli immediatamente abitabili e assegnabili nell’ambito di progetti di social housing. Dati BUR Numero atto: 1252 Data atto: 30/10/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Finanziamento Importo 25000000,00 Struttura Unità Organizzativa Edilizia Pubblica Residenziale TEL 0412792402 FAX 0412792391 MAIL @ edilizia@regione.veneto.it PEC @ ediliziaospedaliera@pec.regione.veneto.it Destinatari Ente Materie Casa Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR di approvazione bando ERS [file .pdf - 1108 KB] 06/11/2026 11:26:23 Numero allegato: 38128 Nome allegato: DGR di approvazione bando ERS [file .pdf - 1108 KB] Ultima modifica: 06/11/2026 11:26:23 Decreto-reg-n-21159-del-06.11.2026 [file .pdf - 1825 KB] 11/11/2026 11:07:52 Numero allegato: 38171 Nome allegato: Decreto-reg-n-21159-del-06.11.2026 [file .pdf - 1825 KB] Ultima modifica: 11/11/2026 11:07:52 Allegato-A1-decreto-n-21159-del-06.11.26 [file .docx - 4519 KB] 18/11/2026 10:35:54 Numero allegato: 38244 Nome allegato: Allegato-A1-decreto-n-21159-del-06.11.26 [file .docx - 4519 KB] Ultima modifica: 18/11/2026 10:35:54 Allegato-A2-decreto-n-21159-del-06.11.26 [file .docx - 1640 KB] 18/11/2026 10:36:57 Numero allegato: 38245 Nome allegato: Allegato-A2-decreto-n-21159-del-06.11.26 [file .docx - 1640 KB] Ultima modifica: 18/11/2026 10:36:57 Allegato-A3-decreto-n-21159-del-06.11.26 [file .docx - 2297 KB] 18/11/2026 10:39:24 Numero allegato: 38248 Nome allegato: Allegato-A3-decreto-n-21159-del-06.11.26 [file .docx - 2297 KB] Ultima modifica: 18/11/2026 10:39:24 Allegato-A4-decreto-n-21159-del-06.11.26 [file .docx - 4515 KB] 18/11/2026 10:41:49 Numero allegato: 38249 Nome allegato: Allegato-A4-decreto-n-21159-del-06.11.26 [file .docx - 4515 KB] Ultima modifica: 18/11/2026 10:41:49 PR-FESR-2021-27-FAQ-bando-ERS-12.2026 [file .pdf - 102 KB] 11/12/2026 09:49:20 Numero allegato: 38438 Nome allegato: PR-FESR-2021-27-FAQ-bando-ERS-12.2026 [file .pdf - 102 KB] Ultima modifica: 11/12/2026 09:49:20",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -28299,14 +28394,15 @@
       "id": "REG-AUTO-9AC76430822E",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13429&fromPage=Elenco&high=",
-      "contentHash": "5be7290c42abc1616d5b4fdbad58704496f631e85fa47739f61bda80002a6e40",
-      "version": 160,
+      "contentHash": "3333719068746428bf4d4199d26164fc6a8d405b31c0e0ddb30010878415c402",
+      "version": 162,
       "firstSeenAt": "2026-11-06T20:36:59+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -28375,28 +28471,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13429&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 02/11/2026 Scadenza: 28/01/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR Veneto FESR 2021-2027, Priorità 9 \"Alloggi a prezzi accessibili\" Obiettivo Specifico 2.11 \"Promuovere l'accesso ad alloggi sostenibili e a prezzi accessibili (FESR)\". Azione 2.11.1 \"Interventi su alloggi di Edilizia Residenziale Pubblica (ERP)\". Bando per la selezione delle proposte da ammettere a finanziamento Oggetto Bando denominato “Interventi su alloggi di Edilizia Residenziale Pubblica (ERP) nell'ambito del PR Veneto FESR 2021-2027 rivolto esclusivamente ai soggetti pubblici che gestiscono il patrimonio ERP nel Veneto quali Aziende Territoriali per l’Edilizia Residenziale (ATER), Comuni e Aziende speciali comunali per riqualificare il patrimonio ERP esistente attualmente sfitto per carenze manutentive, al fine di ridurre le attese per l’assegnazione degli alloggi, favorire l’inclusione sociale e promuovere la sostenibilità energetica. Dati BUR Numero atto: 1251 Data atto: 30/10/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Finanziamento Importo 25000000,00 Struttura Unità Organizzativa Edilizia Pubblica Residenziale TEL 0412792402 FAX 0412792391 MAIL @ edilizia@regione.veneto.it PEC @ ediliziaospedaliera@pec.regione.veneto.it Destinatari Ente Materie Casa Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR di approvazione bando ERP [file .pdf - 678 KB] 06/11/2026 11:18:19 Numero allegato: 38126 Nome allegato: DGR di approvazione bando ERP [file .pdf - 678 KB] Ultima modifica: 06/11/2026 11:18:19 Decreto-reg-n-21143-del-06.11.2026 [file .pdf - 2022 KB] 11/11/2026 11:06:21 Numero allegato: 38170 Nome allegato: Decreto-reg-n-21143-del-06.11.2026 [file .pdf - 2022 KB] Ultima modifica: 11/11/2026 11:06:21 Allegato-A1-decreto-n-21143-del-06.11.26 [file .docx - 19 KB] 18/11/2026 10:32:33 Numero allegato: 38240 Nome allegato: Allegato-A1-decreto-n-21143-del-06.11.26 [file .docx - 19 KB] Ultima modifica: 18/11/2026 10:32:33 Allegato-A2-decreto-n-21143-del-06.11.26 [file .docx - 10 KB] 18/11/2026 10:33:10 Numero allegato: 38241 Nome allegato: Allegato-A2-decreto-n-21143-del-06.11.26 [file .docx - 10 KB] Ultima modifica: 18/11/2026 10:33:10 Allegato-A3-decreto-n-21143-del-06.11.26 [file .docx - 44 KB] 18/11/2026 10:33:52 Numero allegato: 38242 Nome allegato: Allegato-A3-decreto-n-21143-del-06.11.26 [file .docx - 44 KB] Ultima modifica: 18/11/2026 10:33:52 Allegato-A4-decreto-n-21143-del-06.11.26 [file .docx - 17 KB] 18/11/2026 10:34:30 Numero allegato: 38243 Nome allegato: Allegato-A4-decreto-n-21143-del-06.11.26 [file .docx - 17 KB] Ultima modifica: 18/11/2026 10:34:30 PR-FESR-2021-27-FAQ-bando-ERP-11.2026 [file .pdf - 63 KB] 26/11/2026 15:58:06 Numero allegato: 38292 Nome allegato: PR-FESR-2021-27-FAQ-bando-ERP-11.2026 [file .pdf - 63 KB] Ultima modifica: 26/11/2026 15:58:06",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -28516,10 +28618,10 @@
       "id": "REG-AUTO-E75D9BEE4FC8",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13432&fromPage=Elenco&high=",
-      "contentHash": "b911490bd49ec28562efb78107e0fc9e52a93e4b967ef786b4e7c9bff042076b",
-      "version": 14,
+      "contentHash": "5e8bfa23cc2ee69a3a1b1bfa9fb403d5e3c66bd01ea93fec72bd86dcf45841b2",
+      "version": 15,
       "firstSeenAt": "2026-11-07T14:16:40+01:00",
-      "lastChangedAt": "2026-12-17T06:59:56+01:00",
+      "lastChangedAt": "2026-12-17T23:10:56+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -28592,7 +28694,7 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13432&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "13432 1 B ando PUBBLICATO Data scadenza: 04/01/2027 23:59 Indizione di procedura a evidenza pubblica per conferimento di concessione mineraria di acqua minerale per imbottigliamento n. 47, denominata \"FONTEBLU\", in Comune di Fossalta di Portogruaro (VE). Struttura: Direzione Difesa del Suolo e della Costa, SOS Lavori e Servizi Tecnici",
-        "sourceStale": true
+        "sourceStale": false
       },
       "triage": {
         "status": "rules-excluded-ets",
@@ -28610,7 +28712,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -31079,11 +31181,11 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/sanita/monitoraggio-servizi-sanitari/daas-progetto-RLG12026057927",
       "contentHash": "2deac76fc542a5e3f242b2afa6a8ab710496f6d4112e5c1d005abc40d8dfde5b",
-      "version": 74,
+      "version": 76,
       "firstSeenAt": "2026-11-26T22:39:06+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
-      "present": false,
-      "missingSince": "2026-12-17T14:13:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
+      "present": true,
+      "missingSince": null,
       "lastChangeFields": [
         "detailFetchOk",
         "discoveryText"
@@ -31180,7 +31282,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T07:03:49+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -31519,9 +31621,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fondo-regionale-per-la-transizione-verde-contributi-alle-mpmi-per-gli-investimenti-nella-transizione-energetica-ecologica/",
       "contentHash": "e278e730739a48bf9fe9aebcd8ffc8dfbc22df53d41d7db305966de02f69a4ef",
-      "version": 54,
+      "version": 56,
       "firstSeenAt": "2026-12-02T03:41:41+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31622,7 +31724,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -31631,9 +31733,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-progetto-regionale-retti-e-corretti-a-valere-sullazione-ama-es-del-ministero-della-giustizia/",
       "contentHash": "b51d875e5a4b7c5e5b9179fa150d354accd0326d51a917c6c03cfdbef206b26a",
-      "version": 54,
+      "version": 56,
       "firstSeenAt": "2026-12-02T03:41:41+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31734,7 +31836,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -31743,9 +31845,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/dgr-n-637-2023-patrocinio-oneroso-per-iniziative-di-interesse-pubblico-i-quadrimestre-2027/",
       "contentHash": "9da4ab2971bc35343b5f6f455459bc209dda4528d1681884ddf38a3c7627220d",
-      "version": 54,
+      "version": 56,
       "firstSeenAt": "2026-12-02T03:41:41+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31842,7 +31944,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -31851,9 +31953,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/istruzione-formazione-lavoro/formazione-professionale/percorsi-istruzione-formazione-professionale-iefp-iii-anno-anno-formativo-2026-2027-pr-fse-2021-2027-RLW12025050944",
       "contentHash": "d8e97c4168726a2c6b08f3850164f81bcfe47393770da84ad68740de6f705c1a",
-      "version": 54,
+      "version": 56,
       "firstSeenAt": "2026-12-02T03:41:41+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31950,7 +32052,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -32183,14 +32285,15 @@
       "id": "REG-AUTO-BCFC0543D4A1",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13490&fromPage=Elenco&high=",
-      "contentHash": "84bd31d059d562fdc06131ff34a6259823158f6e21c7d5cf8444504f1ab2208f",
-      "version": 43,
+      "contentHash": "ec39387653ba8649afd12f585df062f73ece6e333fd00b1aa02611242b0512fd",
+      "version": 45,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -32253,28 +32356,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13490&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 27/11/2026 Scadenza: 20/01/2027 12:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo Bando Stufe 2025 - NUOVA FINESTRA DI COMPLETAMENTO Oggetto Nuova fase di completamento della domanda per il Bando Stufe 2025, riservato a coloro che, già inclusi nella graduatoria delle domande ammesse a presentare il completamento della domanda, alla data di chiusura del Bando erano privi della Lettera di Accoglimento Incentivi rilasciata dal GSE. Dati BUR Numero atto: 1427 Data atto: 26/11/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 1912161,00 Struttura Direzione Aria, Clima, Biodiversità e Parchi TEL 041/2792143 - 2186 FAX MAIL @ aria.biodiversita.parchi@regione.veneto.it PEC @ aria.biodiversita.parchi@pec.regione.veneto.it Destinatari Cittadino Materie Ambiente Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP H11G26000110001 ATTI COLLEGATI Bando Stufe 2025 Bando 15/10/2025 12:00:00 Titolo: Bando Stufe 2025 Numero atto: 12112 Tipo atto: Bando Scadenza atto: 15/10/2025 12:00:00 ALLEGATI DGR 1427 2026-Approv Nuovo Completamento [file .pdf - 196 KB] 01/12/2026 10:43:23 Numero allegato: 38337 Nome allegato: DGR 1427 2026-Approv Nuovo Completamento [file .pdf - 196 KB] Ultima modifica: 01/12/2026 10:43:23 DGR 1427 2026 _ All A - Bando [file .pdf - 258 KB] 01/12/2026 10:43:23 Numero allegato: 38338 Nome allegato: DGR 1427 2026 _ All A - Bando [file .pdf - 258 KB] Ultima modifica: 01/12/2026 10:43:23 DGR 1427 2026 _ All B - Convenzione VI [file .pdf - 472 KB] 01/12/2026 10:43:23 Numero allegato: 38339 Nome allegato: DGR 1427 2026 _ All B - Convenzione VI [file .pdf - 472 KB] Ultima modifica: 01/12/2026 10:43:23",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -32282,10 +32391,10 @@
       "id": "REG-AUTO-0E6C472F9B3A",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13454&fromPage=Elenco&high=",
-      "contentHash": "20b0ef94acfcefff25f010c38f6546716f3db33684285b5bdffc9d838a12bc63",
-      "version": 6,
+      "contentHash": "e2c534d4099169d4e3d30e4b26ef17d98c31a78fb3c67ad0824bfb0ab5015e76",
+      "version": 7,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-17T06:59:56+01:00",
+      "lastChangedAt": "2026-12-17T23:10:56+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -32358,7 +32467,7 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13454&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "13454 1 B ando PUBBLICATO Data scadenza: 30/01/2027 23:59 Indizione della procedura a evidenza pubblica per il conferimento della concessione mineraria di acqua termale n. 156, denominata \"FERRO DI CAVALLO\", in Comune di Battaglia Terme (PD). Struttura: Direzione Difesa del Suolo e della Costa, SOS Lavori e Servizi Tecnici",
-        "sourceStale": true
+        "sourceStale": false
       },
       "triage": {
         "status": "rules-excluded-ets",
@@ -32376,7 +32485,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": true
     },
@@ -32384,14 +32493,15 @@
       "id": "REG-AUTO-31FC175BF866",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13452&fromPage=Elenco&high=",
-      "contentHash": "e5386880df9a5f0ba4154c078fd5fa29ee4f1bb1d32c1095461114560d4f2e9e",
-      "version": 41,
+      "contentHash": "d087c9fd78c94071e2155afdc2d24c9403442e138aaa55a731c543c46ccd3006",
+      "version": 43,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -32460,28 +32570,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13452&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 01/12/2026 Scadenza: 30/01/2027 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo Indizione di procedure di evidenza pubblica per il conferimento di n. 4 concessioni minerarie di acqua termale nel Comune di Abano Terme (PD) Oggetto Con il decreto n. 21571 del 13/11/2026 sono state indette le procedure di evidenza pubblica per il conferimento di n. 4 concessioni minerarie di acqua termale nel Comune di Abano Terme (PD); inoltre è stato approvato il disciplinare di gara contenente i criteri per il conferimento delle concessioni medesime. Le domande potranno essere presentate entro il termine perentorio di 60 giorni dalla pubblicazione nel BUR del Veneto del decreto di indizione delle procedure in oggetto. Dati BUR Numero atto: 21571 Data atto: 13/11/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Bando di gara Importo 0,00 Struttura Direzione Difesa del Suolo e della Costa, SOS Lavori e Servizi Tecnici TEL 0412792130 FAX 0412792234 MAIL @ difesasuolo@regione.veneto.it PEC @ difesasuolo@pec.regione.veneto.it Destinatari Impresa Materie Ambiente Attività produttive Territorio Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG NESSUN CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Decreto_bando indizione gare [file .pdf - 356 KB] 17/11/2026 10:42:13 Numero allegato: 38228 Nome allegato: Decreto_bando indizione gare [file .pdf - 356 KB] Ultima modifica: 17/11/2026 10:42:13 Disciplinare di gara [file .pdf - 3274 KB] 17/11/2026 10:46:04 Numero allegato: 38229 Nome allegato: Disciplinare di gara [file .pdf - 3274 KB] Ultima modifica: 17/11/2026 10:46:04",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -32489,14 +32605,15 @@
       "id": "REG-AUTO-B9DFE2A9DE94",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13470&fromPage=Elenco&high=",
-      "contentHash": "a9d6b62ea6c8312455c701dc63484b984afabb0ea2ad7c82e53229327864de8a",
-      "version": 42,
+      "contentHash": "329322839e3ef68250fa1ce0ccafcc9fa45fb3013ae6bbfb67b64cc8921514a9",
+      "version": 44,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -32556,28 +32673,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13470&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 27/11/2026 Scadenza: 25/02/2027 17:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo PR FESR 2021-2027 - Azione 4.2.1 - Bando VET Innovation 2027 Oggetto Il bando intende sostenere le Scuole della Formazione Professionale (SFP) del territorio regionale nell'acquisizione di dotazioni infrastrutturali e laboratoriali, con l’obiettivo di assicurare alla popolazione giovanile strumenti efficaci in termini di adattamento alle esigenze del mercato del lavoro, la garanzia di un apprendimento di qualità, il sostegno dell'adeguamento sostenibile, inclusivo ed efficace dei sistemi di istruzione e formazione, in coerenza con la L.R. n. 8/2017 “Il sistema educativo della Regione Veneto”. Ai fini del presente bando sono ammissibili al sostegno gli interventi volti al potenziamento delle dotazioni laboratoriali (es. allestimento laboratori tecnologici e ambienti per la didattica digitale, da accompagnare con interventi di valorizzazione dell’esistente), compreso il potenziamento delle infrastrutture tecnologiche per la didattica a distanza (es. hw, sw, cablaggi ecc.) e adeguamento strutturale delle Scuole della Formazione Professionale (es. allestimento di spazi modulari per una didattica flessibile ed inclusiva) e opere accessorie correlate. L'apertura dei termini per la compilazione e la presentazione della domanda di sostegno è prevista dalle ore 10.00 del 30 novembre 2026 e sarà attiva fino alle ore 17.00 del giorno 25 febbraio 2027. Dati BUR Numero atto: 1408 Data atto: 26/11/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Finanziamento Importo 7063373,00 Struttura Direzione Formazione e Istruzione TEL 0412795013 - 5019 - 5325 - 5094 FAX 0412795085 MAIL @ formazioneistruzione@regione.veneto.it PEC @ formazioneistruzione@pec.regione.veneto.it Destinatari Ente Materie FESR Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR n. 1408 del 26/11/2026 [file .pdf - 140 KB] 30/11/2026 10:24:09 Numero allegato: 38308 Nome allegato: DGR n. 1408 del 26/11/2026 [file .pdf - 140 KB] Ultima modifica: 30/11/2026 10:24:09 Allegato A - Avviso [file .pdf - 475 KB] 30/11/2026 10:24:23 Numero allegato: 38309 Nome allegato: Allegato A - Avviso [file .pdf - 475 KB] Ultima modifica: 30/11/2026 10:24:23",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -32687,14 +32810,15 @@
       "id": "REG-AUTO-48DE2F6731B6",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13491&fromPage=Elenco&high=",
-      "contentHash": "b2d47748688d5bf3bf11ba706475e761cdd68f4cb50a201259cd035e395c80ae",
-      "version": 42,
+      "contentHash": "03a1c21fe9c169cd4544defbf74877de4d6454a638b072ad7d784b8475510a7a",
+      "version": 44,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -32760,7 +32884,7 @@
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 27/11/2026 Scadenza: 31/08/2027 12:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo BANDO CONTRIBUTI PER ABBONAMENTI AL TRASPORTO PUBBLICO LOCALE (TPL) - Edizione 2026-2027 Oggetto Concessione di contributi per l'acquisto di abbonamenti annuali al trasporto pubblico locale (TPL) urbani ed extraurbani e al trasporto pubblico ferroviario regionale e locale, rivolto a cittadini residenti in Veneto. Dati BUR Numero atto: 1424 Data atto: 26/11/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 5700000,00 Struttura Direzione Aria, Clima, Biodiversità e Parchi TEL 041/2792143 - 2186 FAX MAIL @ aria.biodiversita.parchi@regione.veneto.it PEC @ aria.biodiversita.parchi@pec.regione.veneto.it Destinatari Cittadino Materie Ambiente Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP H11G25000250001 ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR 1424 2026 - Approvazione Bando [file .pdf - 221 KB] 01/12/2026 11:05:24 Numero allegato: 38340 Nome allegato: DGR 1424 2026 - Approvazione Bando [file .pdf - 221 KB] Ultima modifica: 01/12/2026 11:05:24 DGR 1424 2026 - All A_Bando [file .pdf - 257 KB] 01/12/2026 11:05:24 Numero allegato: 38341 Nome allegato: DGR 1424 2026 - All A_Bando [file .pdf - 257 KB] Ultima modifica: 01/12/2026 11:05:24 DGR 1424 2026 - All B_Accordo collab. [file .pdf - 275 KB] 01/12/2026 11:05:24 Numero allegato: 38342 Nome allegato: DGR 1424 2026 - All B_Accordo collab. [file .pdf - 275 KB] Ultima modifica: 01/12/2026 11:05:24 DGR 1424 2026 - All C_Accordo collab. IV [file .pdf - 277 KB] 01/12/2026 11:05:24 Numero allegato: 38343 Nome allegato: DGR 1424 2026 - All C_Accordo collab. IV [file .pdf - 277 KB] Ultima modifica: 01/12/2026 11:05:24 DGR 1424 2026 - All D_Convenzione con VI [file .pdf - 285 KB] 01/12/2026 11:05:24 Numero allegato: 38344 Nome allegato: DGR 1424 2026 - All D_Convenzione con VI [file .pdf - 285 KB] Ultima modifica: 01/12/2026 11:05:24 DDR 23232 2026 - TPL abbonamenti ammessi [file .pdf - 145 KB] 14/12/2026 08:47:23 Numero allegato: 38441 Nome allegato: DDR 23232 2026 - TPL abbonamenti ammessi [file .pdf - 145 KB] Ultima modifica: 14/12/2026 08:47:23 DDR 23232 2026_All A- Elenco abbonamenti [file .pdf - 934 KB] 14/12/2026 08:48:38 Numero allegato: 38442 Nome allegato: DDR 23232 2026_All A- Elenco abbonamenti [file .pdf - 934 KB] Ultima modifica: 14/12/2026 08:48:38",
         "detailFetchOk": true,
-        "sourceStale": true
+        "sourceStale": false
       },
       "triage": {
         "status": "ai-required",
@@ -32786,7 +32910,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -32794,14 +32918,15 @@
       "id": "REG-AUTO-52142866BD52",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13492&fromPage=Elenco&high=",
-      "contentHash": "0bfce00d186bda303230bf3cbaff23267758608de9daf1e51b2e81157dfbd1b8",
-      "version": 41,
+      "contentHash": "58e4bec0f5c337f37ba4c782533f5266f2f8c8e7829cd125df538ada266d0d02",
+      "version": 43,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -32861,28 +32986,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13492&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 27/11/2026 Scadenza: 30/11/2027 12:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo BANDO AUTO 2026 Oggetto Concessione di un contributo ai privati cittadini residenti in Veneto, per la rottamazione di autoveicoli e motoveicoli a più elevate emissioni e contestuale acquisto di veicoli a basse o nulle emissioni di nuova immatricolazione. La misura rientra tra quelle prioritariamente individuate dall’aggiornamento del Piano Regionale per la Tutela ed il Risanamento dell'Atmosfera (PRTRA). Dati BUR Numero atto: 1425 Data atto: 26/11/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria - Non Selezionata - Importo 8000000,00 Struttura Direzione Aria, Clima, Biodiversità e Parchi TEL 041/2792143 - 2186 FAX MAIL @ aria.biodiversita.parchi@regione.veneto.it PEC @ aria.biodiversita.parchi@pec.regione.veneto.it Destinatari Cittadino Materie Ambiente Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP H11G26000150001 ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR 1425 2026 - Approvazione Bando [file .pdf - 207 KB] 01/12/2026 11:42:45 Numero allegato: 38349 Nome allegato: DGR 1425 2026 - Approvazione Bando [file .pdf - 207 KB] Ultima modifica: 01/12/2026 11:42:45 DGR 1425 2026 - All A_Bando [file .pdf - 295 KB] 01/12/2026 11:42:45 Numero allegato: 38350 Nome allegato: DGR 1425 2026 - All A_Bando [file .pdf - 295 KB] Ultima modifica: 01/12/2026 11:42:45 DGR 1425 2026 - All B_Elenco Comuni [file .pdf - 180 KB] 01/12/2026 11:42:45 Numero allegato: 38351 Nome allegato: DGR 1425 2026 - All B_Elenco Comuni [file .pdf - 180 KB] Ultima modifica: 01/12/2026 11:42:45 DGR 1425 2026 - All A_Convenzione con VI [file .pdf - 289 KB] 01/12/2026 11:42:45 Numero allegato: 38352 Nome allegato: DGR 1425 2026 - All A_Convenzione con VI [file .pdf - 289 KB] Ultima modifica: 01/12/2026 11:42:45",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -32890,14 +33021,15 @@
       "id": "REG-AUTO-9341F3203EAD",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13493&fromPage=Elenco&high=",
-      "contentHash": "d9fd453425a0b7b1a13ebbd4241cef381652804654a270fec8fc7d6380cbf4a5",
-      "version": 40,
+      "contentHash": "e68bf34e83e3675fe5db86b0a6dfd99603d03ac8881012436c6b9f4cf4c7ef20",
+      "version": 42,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -32959,28 +33091,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13493&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 27/11/2026 Scadenza: 14/02/2028 12:00 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo BANDO TRASFORMAZIONE ALIMETAZIONE VEICOLI - 2027 Oggetto Assegnazione di un contributo a privati cittadini residenti in Veneto e alle imprese aventi sede legale e operativa in Veneto per la trasformazione dei veicoli di proprietà a benzina o gasolio in veicoli con doppia alimentazione, ovvero a benzina/metano, gasolio/metano, gasolio/GPL. La misura è correlata a quelle individuate dall’aggiornamento del Piano Regionale per la Tutela ed il Risanamento dell'Atmosfera (PRTRA) Dati BUR Numero atto: 1426 Data atto: 26/11/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria - Non Selezionata - Importo 3000000,00 Struttura Direzione Aria, Clima, Biodiversità e Parchi TEL 041/2792143 - 2186 FAX MAIL @ aria.biodiversita.parchi@regione.veneto.it PEC @ aria.biodiversita.parchi@pec.regione.veneto.it Destinatari Cittadino Impresa Materie Ambiente Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP H11G26000150001 ATTI COLLEGATI Non ci sono atti collegati ALLEGATI DGR 1426 2026 _ Approvazione Bando [file .pdf - 215 KB] 01/12/2026 11:55:08 Numero allegato: 38353 Nome allegato: DGR 1426 2026 _ Approvazione Bando [file .pdf - 215 KB] Ultima modifica: 01/12/2026 11:55:08 DGR 1426 2026 _ All A - Bando [file .pdf - 313 KB] 01/12/2026 11:55:08 Numero allegato: 38354 Nome allegato: DGR 1426 2026 _ All A - Bando [file .pdf - 313 KB] Ultima modifica: 01/12/2026 11:55:08 DGR 1426 2026 _ All B - Elenco Comuni [file .pdf - 180 KB] 01/12/2026 11:55:08 Numero allegato: 38355 Nome allegato: DGR 1426 2026 _ All B - Elenco Comuni [file .pdf - 180 KB] Ultima modifica: 01/12/2026 11:55:08 DGR 1426 2026 _ All C - Convenzione UC [file .pdf - 213 KB] 01/12/2026 11:55:08 Numero allegato: 38356 Nome allegato: DGR 1426 2026 _ All C - Convenzione UC [file .pdf - 213 KB] Ultima modifica: 01/12/2026 11:55:08",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -33102,9 +33240,9 @@
       "source": "Fondazione Cariplo",
       "sourceUrl": "https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/",
       "contentHash": "3ff4b3c89c1c7274d7977848c9a7a79968f681e3fc227d68366e02fa6144dcf9",
-      "version": 44,
+      "version": 46,
       "firstSeenAt": "2026-12-04T21:56:05+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33198,7 +33336,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -33309,9 +33447,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/istruzione-formazione-lavoro/universita-formazione-accademica/3-selezione-contenuti-creativi-donazione-organi-RLG12026057833",
       "contentHash": "8f08d4b76aa980011c248b549cc06ce1c01f7f910a3ae4f164ae2f7538b62673",
-      "version": 28,
+      "version": 30,
       "firstSeenAt": "2026-12-09T12:34:01+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33414,7 +33552,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -33423,9 +33561,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/cultura-turismo-sport/promozione-turistica/solo-inlombardia-RLP12026057023",
       "contentHash": "a574ff9640c3b6de8b42740590bff584493f4fdcab257b797f7ff467505ec84e",
-      "version": 24,
+      "version": 26,
       "firstSeenAt": "2026-12-10T23:53:59+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33525,7 +33663,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -33534,9 +33672,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-oratori-di-comunita/",
       "contentHash": "4f9cca9bc69396b708aafe77912e1e85181b327f09a9c24dbd96d21847c44a53",
-      "version": 14,
+      "version": 16,
       "firstSeenAt": "2026-12-14T15:15:48+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33631,7 +33769,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -33745,9 +33883,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/ambiente-territorio/autonomie-locali/lr-22-2026-piano-lombardia-dg-enti-locali-utr-RLV12026058083",
       "contentHash": "890ca36967e40f9df44ca1399c7fd3cda7c755a13f4b846c8e6d4af24fd8bd37",
-      "version": 8,
+      "version": 10,
       "firstSeenAt": "2026-12-15T15:01:45+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33840,7 +33978,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -34076,14 +34214,15 @@
       "id": "REG-AUTO-A19C868D2855",
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13515&fromPage=Elenco&high=",
-      "contentHash": "3e4b7eeeb7de6861ff3cdfca4c59e4c1bf98fbed2f50f14a71e94a984412a808",
-      "version": 4,
+      "contentHash": "9770c06c720308fc16d824333331971b45c3f520f60b153d9da614026c8503a2",
+      "version": 6,
       "firstSeenAt": "2026-12-16T22:09:11+01:00",
-      "lastChangedAt": "2026-12-17T07:03:49+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
-        "detailFetchOk"
+        "detailFetchOk",
+        "discoveryText"
       ],
       "needsAnalysis": true,
       "snapshot": {
@@ -34152,28 +34291,34 @@
         "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13515&fromPage=Elenco&high=",
         "sourceStatus": "da-verificare",
         "discoveryText": "Portale Bandi Avvisi Concorsi - Regione del Veneto HOME H BANDI B AVVISI A CONCORSI C SCADENZARIO S Dettaglio Bando Dettaglio Bando TORNA ALLA LISTA Pubblicazione: 07/12/2026 Scadenza: 02/07/2027 23:59 Stato Atto: PUBBLICATO PUBBLICATO PUBBLICATO Titolo Approvazione e apertura dei termini del secondo bando per l'accesso ai contributi per l'acquisto di terreni agricoli da parte di giovani agricoltori per l'avviamento dell'impresa. Legge 15 marzo 2024 n. 36, art. 3 \"Fondo per favorire il primo insediamento dei giovani nell'agricoltura\". Oggetto DELIBERAZIONE DELLA GIUNTA REGIONALE N. 1444 del 1/12/2026 Approvazione e apertura dei termini del secondo bando per l'accesso ai contributi per l'acquisto di terreni agricoli da parte di giovani agricoltori per l'avviamento dell'impresa. Legge 15 marzo 2024 n. 36, art. 3 \"Fondo per favorire il primo insediamento dei giovani nell'agricoltura\". CONDUTTORE: AVEPA DESTINATARI: Imprese di giovani agricoltori. NORMATIVA DI RIFERIMENTO Legge 15 marzo 2024 n. 36, art. 3. FINALITA’: erogazione di un contributo pubblico in conto capitale per l'acquisto di terreni agricoli da parte di giovani agricoltori per l'avviamento dell'impresa. ULTERIORI INFORMAZIONI: Per ulteriori informazioni contattare il dott. Antonsilvio Barbini al seguente numero di telefono: 041 2795649. Dati BUR Numero atto: 1444 Data atto: 01/12/2026 00:00:00 Vedi dettaglio dell'atto Procedimento L'atto non è associato a nessun procedimento. Categoria Contributo Importo 883133,74 Struttura Direzione Agroalimentare e Servizio Fitosanitario TEL FAX MAIL @ PEC @ Destinatari Impresa Materie Agricoltura e foreste Acquisti Verdi - Politiche Sostenibili L'atto non appartiene alla categoria \"Acquisti Verdi\" L'atto non appartiene alla categoria \"Politiche Sostenibili\" NOTE: CIG CUP ATTI COLLEGATI Non ci sono atti collegati ALLEGATI Non ci sono file associati",
-        "detailFetchOk": false,
-        "sourceStale": true
+        "detailFetchOk": true,
+        "sourceStale": false
       },
       "triage": {
-        "status": "source-unavailable",
+        "status": "ai-required",
         "needsAnalysis": true,
         "etsRelevant": null,
         "excludedForEts": false,
         "reasons": [
-          "fonte_non_accessibile"
+          "destinatari_da_interpretare"
         ],
         "evidence": [
-          "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli."
+          "titolo_specifico",
+          "fonte_ufficiale_collegata",
+          "territorio_noto",
+          "natura_bando_riconoscibile",
+          "testo_sufficiente",
+          "stato_o_scadenza_noti"
         ],
         "audience": {
-          "scope": "unknown",
-          "specificLegalFormConfirmed": false,
           "known": false,
+          "scope": "unknown",
+          "evidence": [],
+          "specificLegalFormConfirmed": false,
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -34182,9 +34327,9 @@
       "source": "Fondazione Cariplo",
       "sourceUrl": "https://www.fondazionecariplo.it/bando/nature-calling-2/",
       "contentHash": "5d11e2a10220c3f7b9c5592b11036a23cfc3c2ea9c3315578d66c7bd9478c668",
-      "version": 6,
+      "version": 8,
       "firstSeenAt": "2026-12-16T22:09:11+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -34289,7 +34434,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     },
@@ -34298,9 +34443,9 @@
       "source": "Regione Lombardia",
       "sourceUrl": "https://www.bandi.regione.lombardia.it/servizi/servizio/catalogo/dettaglio/politiche-sociali/giovani/avviso-pubblico-presentazione-manifestazioni-interesse-sponsorizzazione-iniziativa-giornate-giovani-lombardia-2027-RLAV2026058030",
       "contentHash": "6f774d7b769ba95d430b9845b7dac648c64b6c19b479619e3eb827db9ca5f6b5",
-      "version": 2,
+      "version": 4,
       "firstSeenAt": "2026-12-17T14:13:49+01:00",
-      "lastChangedAt": "2026-12-17T14:17:45+01:00",
+      "lastChangedAt": "2026-12-17T23:11:41+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -34398,12 +34543,12 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-17T14:17:45+01:00"
+        "evaluatedAt": "2026-12-17T23:11:41+01:00"
       },
       "excludedForEts": false
     }
   },
-  "triageUpdatedAt": "2026-12-17T14:17:45+01:00",
+  "triageUpdatedAt": "2026-12-17T23:11:41+01:00",
   "triageSummary": {
     "rulesResolved": 4,
     "rulesExcludedForEts": 92,
