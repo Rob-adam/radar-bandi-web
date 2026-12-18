@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {renderPlannedOpportunities} from '../src/dashboard-wrapper.js';
 const records=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_programmati.json',import.meta.url))).bandi;
 const future={id:'future-example',title:'Iniziativa futura',status:'programmato',opening:'2026-11-16',deadline:'2027-02-16',maxGrant:20000,tracking:{verifiedAt:'2026-11-09'}};
+const dashboard=fs.readFileSync(new URL('../public/index.html',import.meta.url),'utf8');
 test('verified Cattolica opening is published once and excluded from future counts',()=>{
  const liveCatalog=JSON.parse(fs.readFileSync(new URL('../public/radar_bandi_catalogo_extra.json',import.meta.url))).bandi;
  const live=liveCatalog.filter(b=>b.id==='CATTOLICA-UNA-MANO-2026');
@@ -51,4 +52,11 @@ test('an official notice with a forthcoming submission system remains distinct f
  const b={...future,submissionStatus:'forthcoming'};
  const html=renderPlannedOpportunities([b],{areas:'salute'});
  assert.match(html,/AVVISO PUBBLICATO · candidature non ancora aperte/);assert.doesNotMatch(html,/Nuova apertura/);
+});
+
+test('the dashboard loads the separate scheduled catalogue for its dedicated filter',()=>{
+ assert.match(dashboard,/PLANNED_CATALOG_URL="\/radar_bandi_programmati\.json"/);
+ assert.match(dashboard,/fetch\(PLANNED_CATALOG_URL/);
+ assert.match(dashboard,/\.\.\.d3\.bandi/);
+ assert.match(dashboard,/submissionStatus==="forthcoming"/);
 });
