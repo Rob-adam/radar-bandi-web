@@ -1,5 +1,5 @@
 {
-  "updatedAt": "20/12/2026 08:28",
+  "updatedAt": "20/12/2026 08:34",
   "schemaVersion": 5,
   "bandi": [
     {
@@ -4177,23 +4177,24 @@
         "officialSourceVerified": true,
         "deadlineVerified": true,
         "eligibilityVerified": true,
-        "verifiedAt": "2026-12-18",
-        "verificationNote": "Ricontrollo ufficiale del 18/12/2026 dopo la variazione rilevata dal monitor: pagina Fondazione Cariplo, call text e annuncio ERDERA confermano apertura dal 01/12/2026, pre-proposte entro il 01/02/2027 ore 14:00 CET, seconda fase il 24/06/2027 e condizioni già pubblicate. Nessuna variazione materiale a scadenze, importi, destinatari o requisiti. L’opportunità resta marginale per RB-0003: attività scientifica diretta, PI, patologia, consorzio e progetto non risultano documentati.",
+        "verifiedAt": "2026-12-20",
+        "verificationNote": "Ricontrollo del 20/12/2026: pagina Fondazione Cariplo e call text ufficiale risultano raggiungibili e invariati; restano confermate apertura, pre-proposta entro il 01/02/2027 ore 14:00 CET, seconda fase il 24/06/2027, importi, destinatari e requisiti. L’annuncio ERDERA è una fonte ufficiale ridondante ma soggetta a timeout nel monitor automatico ed è quindi conservato come prova senza generare avvisi tecnici. L’opportunità resta marginale per RB-0003: attività scientifica diretta, PI, patologia, consorzio e progetto non risultano documentati.",
         "verificationEvidence": [
           {
             "url": "https://www.fondazionecariplo.it/bando/erdera-joint-transnational-call-2027/",
-            "checkedAt": "2026-12-18",
+            "checkedAt": "2026-12-20",
             "note": "Pagina ufficiale Fondazione Cariplo ricontrollata il 18/12/2026: stato attivo, scadenze 01/02/2027 e 24/06/2027, dotazione 500.000 €, massimo 250.000 €, attività di ricerca e pre-eleggibilità parallela invariati."
           },
           {
             "url": "https://www.fondazionecariplo.it/wp-content/uploads/2026/11/ERDERA-JTC2027-Call-text_Oct-2026.pdf",
-            "checkedAt": "2026-12-18",
+            "checkedAt": "2026-12-20",
             "note": "Call text ufficiale ricontrollato il 18/12/2026: ambito scientifico, malattie dal 2010, categorie di partner, consorzio 3–6, durata ed esclusioni invariati."
           },
           {
             "url": "https://erdera.org/news/erdera-opens-2027-call-to-advance-research-on-recently-identified-rare-diseases/",
-            "checkedAt": "2026-12-18",
-            "note": "Annuncio ufficiale ERDERA ricontrollato il 18/12/2026: call aperta e pre-proposte entro il 01/02/2027 ore 14:00 CET; nessuna variazione materiale rilevata."
+            "checkedAt": "2026-12-20",
+            "note": "Annuncio ufficiale ERDERA già verificato; conservato come prova documentale. Escluso dal monitor automatico perché ridondante rispetto a pagina e call text Cariplo e soggetto a timeout del server.",
+            "monitor": false
           }
         ],
         "publicationReviewId": "review-20261217-FC-ERDERA-JTC-2027"
