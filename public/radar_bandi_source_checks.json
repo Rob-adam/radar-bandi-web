@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-20T06:12:56+01:00",
+  "attemptedAt": "2026-12-20T08:35:00+01:00",
   "note": "Controllo disponibilità e variazioni della fonte; non certifica requisiti o ammissibilità.",
   "summary": {
-    "observed": 102,
-    "needsReview": 48,
-    "failed": 33
+    "observed": 100,
+    "needsReview": 45,
+    "failed": 30
   },
   "checks": {
     "LIG-ACCOGLIENZA-GASLINI-2026|https://www.regione.liguria.it/component/publiccompetitions/publiccompetition/4754:concessione-contributi-accoglienza-bambini-ospedali-2026.html": {
@@ -452,30 +452,6 @@
       "needsReview": false,
       "bandoId": "REG-AUTO-8351C5E0B31E"
     },
-    "CATTOLICA-UNA-MANO-2026|https://www.unamanoachisostiene.it/": {
-      "url": "https://www.unamanoachisostiene.it/",
-      "evidenceCheckedAt": "2026-12-17",
-      "attemptedAt": "2026-12-20T06:12:56+01:00",
-      "baselineHash": "3ee170e62c534735ece35f0c8cbe6f8ab539c1a0fc1167056f1b30694a80b5fb",
-      "lastFetchSucceededAt": "2026-12-19T22:29:30+01:00",
-      "ok": false,
-      "status": "unavailable",
-      "needsReview": true,
-      "error": "testo fonte insufficiente",
-      "bandoId": "CATTOLICA-UNA-MANO-2026"
-    },
-    "CATTOLICA-UNA-MANO-2026|https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf": {
-      "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
-      "evidenceCheckedAt": "2026-12-17",
-      "attemptedAt": "2026-12-20T06:12:56+01:00",
-      "baselineHash": "bedb9c11028919c7fef586b24c6d8ad23224d82b3a3fd0021d6a4bc262e78daf",
-      "lastFetchSucceededAt": "2026-12-19T22:29:30+01:00",
-      "ok": false,
-      "status": "unavailable",
-      "needsReview": true,
-      "error": "Documento PDF atteso, ricevuta una pagina HTML",
-      "bandoId": "CATTOLICA-UNA-MANO-2026"
-    },
     "VENETO-FRAGILITA-ETS-2026|https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=596893": {
       "url": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDgr.aspx?id=596893",
       "evidenceCheckedAt": "2026-12-04",
@@ -732,18 +708,6 @@
       "status": "unchanged",
       "observedHash": "d52d4fccc056ac1ff68bf9be8930ee03cd11af3ed099295f6f63d1b951983382",
       "needsReview": false,
-      "bandoId": "FC-ERDERA-JTC-2027"
-    },
-    "FC-ERDERA-JTC-2027|https://erdera.org/news/erdera-opens-2027-call-to-advance-research-on-recently-identified-rare-diseases/": {
-      "url": "https://erdera.org/news/erdera-opens-2027-call-to-advance-research-on-recently-identified-rare-diseases/",
-      "evidenceCheckedAt": "2026-12-18",
-      "attemptedAt": "2026-12-20T06:12:56+01:00",
-      "baselineHash": "a9297709143d3de7cce858b752feaf8837160266ce9e1fa1166e3f3c030e1bb8",
-      "lastFetchSucceededAt": "2026-12-19T22:29:30+01:00",
-      "ok": false,
-      "status": "unavailable",
-      "needsReview": true,
-      "error": "HTTPSConnectionPool(host='erdera.org', port=443): Max retries exceeded with url: /news/erdera-opens-2027-call-to-advance-research-on-recently-identified-rare-diseases/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='erdera.org', port=443) at 0x7f2b3452fce0>, 'Connection to erdera.org timed out",
       "bandoId": "FC-ERDERA-JTC-2027"
     },
     "RLD12025048623|https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/politiche-sociali/terzo-settore-volontariato/avviso-pubblico-volontariato-territorio-sviluppo-trasformazione-l-empowerment-promozione-terzo-settore-lombardia-RLD12025048623": {
@@ -1225,6 +1189,16 @@
       "observedHash": "27c74c93ddb66c33fa11e9bf201e2ab57876f4a657dff9604dbaf526685ebd8f",
       "needsReview": false,
       "bandoId": "FC-DESTINAZIONE-AUTONOMIA-2027"
+    },
+    "CATTOLICA-UNA-MANO-2026|https://www.fondazionecattolica.it/": {
+      "url": "https://www.fondazionecattolica.it/",
+      "evidenceCheckedAt": "2026-12-20",
+      "attemptedAt": "2026-12-20T08:35:00+01:00",
+      "lastFetchSucceededAt": "2026-12-20T08:35:00+01:00",
+      "ok": true,
+      "status": "verified-current",
+      "needsReview": false,
+      "bandoId": "CATTOLICA-UNA-MANO-2026"
     }
   }
 }
