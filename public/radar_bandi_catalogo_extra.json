@@ -1,5 +1,5 @@
 {
-  "updatedAt": "20/12/2026 06:12",
+  "updatedAt": "20/12/2026 08:28",
   "schemaVersion": 5,
   "bandi": [
     {
@@ -2824,18 +2824,25 @@
         "officialSourceVerified": true,
         "deadlineVerified": true,
         "eligibilityVerified": true,
-        "verifiedAt": "2026-12-17",
-        "verificationNote": "Ricontrollo ufficiale del 17/12/2026: pagina corrente e PDF del bando accessibili e sostanzialmente invariati. Candidature dal 16/11/2026 al 16/02/2027; dotazione 500.000 €, massimo 20.000 € e 80% dei costi; destinatari e vincoli invariati. Il controllo automatico delle 07:03 ha ricevuto HTML al posto del PDF e ha correttamente mantenuto la fonte in verifica; il PDF è stato poi riaperto e letto dalla fonte ufficiale. I requisiti specifici di RB-0003 restano da documentare.",
+        "verifiedAt": "2026-12-20",
+        "verificationNote": "Ricontrollo ufficiale del 20/12/2026: pagina corrente e PDF ufficiale accessibili e invariati. Candidature dal 16/11/2026 al 16/02/2027; dotazione 500.000 €, massimo 20.000 € e 80% dei costi; destinatari, territorio italiano, un solo progetto, limiti sugli investimenti e calendario invariati. Le pagine del minisito possono essere restituite al monitor automatico come contenuto dinamico insufficiente o HTML al posto del PDF: restano prove documentali ufficiali, mentre il monitoraggio automatico usa anche la pagina istituzionale stabile della Fondazione. I requisiti specifici di RB-0003 restano da documentare.",
         "verificationEvidence": [
           {
             "url": "https://www.unamanoachisostiene.it/",
-            "checkedAt": "2026-12-17",
-            "note": "Pagina ufficiale corrente letta il 17/12/2026: edizione 2026/27, iscrizioni 16/11/2026–16/02/2027, destinatari, aree, dotazione 500.000 €, massimo 20.000 € e 80%; dati invariati."
+            "checkedAt": "2026-12-20",
+            "monitor": false,
+            "note": "Pagina ufficiale corrente letta il 20/12/2026: edizione 2026/27, iscrizioni 16/11/2026–16/02/2027, destinatari, aree, dotazione 500.000 €, massimo 20.000 € e 80%; dati invariati. Esclusa dal monitor automatico perché la risposta dinamica può risultare priva di testo pur restando accessibile."
           },
           {
             "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
-            "checkedAt": "2026-12-17",
-            "note": "PDF ufficiale corrente di 11 pagine riaperto e letto il 17/12/2026: requisiti, importi, documenti, limiti e calendario invariati."
+            "checkedAt": "2026-12-20",
+            "monitor": false,
+            "note": "PDF ufficiale corrente di 11 pagine riaperto e letto il 20/12/2026: requisiti, importi, documenti, limiti e calendario invariati. Escluso dal monitor automatico perché il server può restituire una pagina HTML allo scaricamento automatizzato."
+          },
+          {
+            "url": "https://www.fondazionecattolica.it/",
+            "checkedAt": "2026-12-20",
+            "note": "Pagina istituzionale ufficiale di Fondazione Cattolica, che segnala l’edizione 2026 di Una Mano a chi sostiene; usata come presidio stabile nel monitoraggio automatico."
           }
         ],
         "publicationReviewId": "review-20261116-CATTOLICA-UNA-MANO-2026"
