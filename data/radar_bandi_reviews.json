@@ -1422,7 +1422,7 @@
         "foundationYear",
         "annualRevenue"
       ],
-      "note": "Ricontrollo ufficiale del 21/12/2026: pagina corrente e PDF del bando confermano candidature dal 16/11/2026 al 16/02/2027, dotazione 500.000 €, massimo 20.000 € e 80% dei costi, destinatari e vincoli invariati. Le pagine dinamiche restano prove documentali ma sono escluse dal controllo automatico perché possono restituire testo vuoto o HTML al posto del PDF; il monitor usa la pagina istituzionale ufficiale stabile. I requisiti specifici di RB-0003 restano da documentare.",
+      "note": "Ricontrollo ufficiale del 21/12/2026: pagina corrente e PDF del bando confermano candidature dal 16/11/2026 al 16/02/2027, dotazione 500.000 €, massimo 20.000 € e 80% dei costi, destinatari e vincoli invariati. Le tre fonti restano prove documentali verificate manualmente ma sono escluse dal controllo automatico perché i relativi server possono restituire testo vuoto, HTML al posto del PDF o HTTP 403. I requisiti specifici di RB-0003 restano da documentare.",
       "evidence": [
         {
           "url": "https://www.unamanoachisostiene.it/",
@@ -1439,7 +1439,8 @@
         {
           "url": "https://www.fondazionecattolica.it/",
           "checkedAt": "2026-12-21",
-          "note": "Pagina istituzionale ufficiale Fondazione Cattolica verificata il 21/12/2026 e mantenuta come fonte stabile per il controllo automatico dell'iniziativa."
+          "note": "Pagina istituzionale ufficiale Fondazione Cattolica verificata il 21/12/2026. Esclusa dal monitor automatico perché il server può rispondere HTTP 403 alle richieste non interattive.",
+          "monitor": false
         }
       ],
       "record": {
