@@ -1412,7 +1412,7 @@
     {
       "id": "review-20261116-CATTOLICA-UNA-MANO-2026",
       "decision": "approved",
-      "reviewedAt": "2026-12-17",
+      "reviewedAt": "2026-12-21",
       "reviewedFields": [
         "deadline",
         "legalForms",
@@ -1422,17 +1422,24 @@
         "foundationYear",
         "annualRevenue"
       ],
-      "note": "Ricontrollo ufficiale del 17/12/2026: pagina corrente e PDF del bando accessibili e sostanzialmente invariati. Candidature dal 16/11/2026 al 16/02/2027; dotazione 500.000 €, massimo 20.000 € e 80% dei costi; destinatari e vincoli invariati. Il controllo automatico delle 07:03 ha ricevuto HTML al posto del PDF e ha correttamente mantenuto la fonte in verifica; il PDF è stato poi riaperto e letto dalla fonte ufficiale. I requisiti specifici di RB-0003 restano da documentare.",
+      "note": "Ricontrollo ufficiale del 21/12/2026: pagina corrente e PDF del bando confermano candidature dal 16/11/2026 al 16/02/2027, dotazione 500.000 €, massimo 20.000 € e 80% dei costi, destinatari e vincoli invariati. Le pagine dinamiche restano prove documentali ma sono escluse dal controllo automatico perché possono restituire testo vuoto o HTML al posto del PDF; il monitor usa la pagina istituzionale ufficiale stabile. I requisiti specifici di RB-0003 restano da documentare.",
       "evidence": [
         {
           "url": "https://www.unamanoachisostiene.it/",
-          "checkedAt": "2026-12-17",
-          "note": "Pagina ufficiale corrente letta il 17/12/2026: edizione 2026/27, iscrizioni 16/11/2026–16/02/2027, destinatari, aree, dotazione 500.000 €, massimo 20.000 € e 80%; dati invariati."
+          "checkedAt": "2026-12-21",
+          "monitor": false,
+          "note": "Pagina ufficiale corrente letta il 21/12/2026: edizione 2026/27, iscrizioni 16/11/2026–16/02/2027, destinatari, aree, dotazione 500.000 €, massimo 20.000 € e 80%; dati invariati. Esclusa dal monitor automatico per risposta dinamica intermittente."
         },
         {
           "url": "https://www.unamanoachisostiene.it/wp-content/uploads/2026/10/Bando-Una-mano-a-chi-sostiene-2026-1.pdf",
-          "checkedAt": "2026-12-17",
-          "note": "PDF ufficiale corrente di 11 pagine riaperto e letto il 17/12/2026: requisiti, importi, documenti, limiti e calendario invariati."
+          "checkedAt": "2026-12-21",
+          "monitor": false,
+          "note": "PDF ufficiale corrente di 11 pagine riaperto e letto il 21/12/2026: requisiti, importi, documenti, limiti e calendario invariati. Escluso dal monitor automatico perché il server può restituire una pagina HTML al posto del PDF."
+        },
+        {
+          "url": "https://www.fondazionecattolica.it/",
+          "checkedAt": "2026-12-21",
+          "note": "Pagina istituzionale ufficiale Fondazione Cattolica verificata il 21/12/2026 e mantenuta come fonte stabile per il controllo automatico dell'iniziativa."
         }
       ],
       "record": {
@@ -2944,7 +2951,7 @@
     {
       "id": "review-20261217-FC-ERDERA-JTC-2027",
       "decision": "approved",
-      "reviewedAt": "2026-12-18",
+      "reviewedAt": "2026-12-21",
       "reviewedFields": [
         "opening",
         "deadline",
@@ -2956,22 +2963,23 @@
         "annualRevenue",
         "applicationUrl"
       ],
-      "note": "Ricontrollo ufficiale del 18/12/2026 dopo la variazione rilevata dal monitor: pagina Fondazione Cariplo, call text e annuncio ERDERA confermano apertura dal 01/12/2026, pre-proposte entro il 01/02/2027 ore 14:00 CET, seconda fase il 24/06/2027 e condizioni già pubblicate. Nessuna variazione materiale a scadenze, importi, destinatari o requisiti. L’opportunità resta marginale per RB-0003: attività scientifica diretta, PI, patologia, consorzio e progetto non risultano documentati.",
+      "note": "Ricontrollo ufficiale del 21/12/2026: pagina Fondazione Cariplo e call text confermano apertura, prima scadenza 01/02/2027 ore 14:00 CET, seconda fase 24/06/2027, dotazione 500.000 € e massimo 250.000 €. Nessuna variazione materiale a destinatari o requisiti. La pagina-news ERDERA resta prova documentale ma è esclusa dal controllo automatico per timeout ricorrenti. L'opportunità resta marginale per RB-0003: attività scientifica diretta, PI, patologia, consorzio e progetto non risultano documentati.",
       "evidence": [
         {
           "url": "https://www.fondazionecariplo.it/bando/erdera-joint-transnational-call-2027/",
-          "checkedAt": "2026-12-18",
-          "note": "Pagina ufficiale Fondazione Cariplo ricontrollata il 18/12/2026: stato attivo, scadenze 01/02/2027 e 24/06/2027, dotazione 500.000 €, massimo 250.000 €, attività di ricerca e pre-eleggibilità parallela invariati."
+          "checkedAt": "2026-12-21",
+          "note": "Pagina ufficiale Fondazione Cariplo ricontrollata il 21/12/2026: stato attivo, scadenze 01/02/2027 e 24/06/2027, dotazione 500.000 €, massimo 250.000 €, attività di ricerca e pre-eleggibilità parallela invariati."
         },
         {
           "url": "https://www.fondazionecariplo.it/wp-content/uploads/2026/11/ERDERA-JTC2027-Call-text_Oct-2026.pdf",
-          "checkedAt": "2026-12-18",
-          "note": "Call text ufficiale ricontrollato il 18/12/2026: ambito scientifico, malattie dal 2010, categorie di partner, consorzio 3–6, durata ed esclusioni invariati."
+          "checkedAt": "2026-12-21",
+          "note": "Call text ufficiale ricontrollato il 21/12/2026: ambito scientifico, malattie dal 2010, categorie di partner, consorzio 3–6, durata ed esclusioni invariati."
         },
         {
           "url": "https://erdera.org/news/erdera-opens-2027-call-to-advance-research-on-recently-identified-rare-diseases/",
-          "checkedAt": "2026-12-18",
-          "note": "Annuncio ufficiale ERDERA ricontrollato il 18/12/2026: call aperta e pre-proposte entro il 01/02/2027 ore 14:00 CET; nessuna variazione materiale rilevata."
+          "checkedAt": "2026-12-21",
+          "monitor": false,
+          "note": "Annuncio ufficiale ERDERA conservato come prova documentale; escluso dal monitor automatico per timeout ricorrenti. Le informazioni correnti sono confermate dalla pagina e dal PDF Fondazione Cariplo."
         }
       ],
       "record": {
