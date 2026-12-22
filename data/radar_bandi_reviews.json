@@ -2783,7 +2783,7 @@
     {
       "id": "review-20261217-FC-DESTINAZIONE-AUTONOMIA-2027",
       "decision": "approved",
-      "reviewedAt": "2026-12-17",
+      "reviewedAt": "2026-12-22",
       "reviewedFields": [
         "opening",
         "deadline",
@@ -2795,22 +2795,27 @@
         "annualRevenue",
         "applicationUrl"
       ],
-      "note": "Pagina ufficiale, bando di 25 pagine e FAQ del 15/12/2026 verificati il 17/12/2026. Il bando è pubblicato e indicato come attivo, ma la pagina dichiara che modelli obbligatori e compilazione online saranno disponibili a breve: pubblicato quindi tra le opportunità programmate, senza badge Nuova apertura. Per RB-0003 restano da documentare partenariato pubblico-privato, sede operativa lombarda, Linea Casa, immobile, rete, ATS, budget e cofinanziamento.",
+      "note": "Ricontrollo ufficiale del 22/12/2026: la pagina ha aggiunto il webinar e la presentazione del 17/12/2026, senza modificare scadenza, importi o requisiti. La stessa pagina continua a dichiarare che modelli obbligatori e compilazione online saranno disponibili a breve: il bando resta quindi tra le opportunità programmate, senza badge Nuova apertura. Per RB-0003 restano da documentare partenariato pubblico-privato, sede operativa lombarda, Linea Casa, immobile, rete, ATS, budget e cofinanziamento.",
       "evidence": [
         {
           "url": "https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/",
-          "checkedAt": "2026-12-17",
-          "note": "Pagina ufficiale corrente: scadenza 01/04/2027, dotazione 18,5 milioni, contributo 100.000–1.500.000 €, 30% di cofinanziamento; modulo e allegati obbligatori annunciati a breve."
+          "checkedAt": "2026-12-22",
+          "note": "Pagina ufficiale ricontrollata il 22/12/2026: aggiunti webinar e presentazione del 17/12; scadenza 01/04/2027, dotazione 18,5 milioni e contributo 100.000–1.500.000 € invariati. La pagina continua a indicare modelli obbligatori e compilazione online disponibili a breve."
         },
         {
           "url": "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Bando-Destinazione-Autonomia-progetti-di-vita.pdf",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-22",
           "note": "Bando ufficiale di 25 pagine letto: soggetti, destinatari, territorio, partenariato, Linea Casa, ATS, immobili, durata, importi, documenti e scadenza ore 17:00."
         },
         {
           "url": "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/FAQ-DA_15-dic.pdf",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-22",
           "note": "FAQ ufficiali aggiornate al 15/12/2026: partenariato obbligatorio, sede operativa lombarda, rete territoriale e Linea Casa obbligatoria."
+        },
+        {
+          "url": "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Slides-DA-TEMPLATE_17.12.pdf",
+          "checkedAt": "2026-12-22",
+          "note": "Presentazione ufficiale del webinar 17/12/2026: riepiloga partenariato, sede operativa lombarda, Linea Casa, importi, scadenza 01/04/2027 ore 17:00 e documenti; non prova che il modulo online sia già disponibile."
         }
       ],
       "record": {
@@ -2821,7 +2826,8 @@
         "applicationUrl": "https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/",
         "evidenceUrls": [
           "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Bando-Destinazione-Autonomia-progetti-di-vita.pdf",
-          "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/FAQ-DA_15-dic.pdf"
+          "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/FAQ-DA_15-dic.pdf",
+          "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Slides-DA-TEMPLATE_17.12.pdf"
         ],
         "opening": null,
         "openingDate": null,
@@ -3114,6 +3120,176 @@
           },
           {
             "label": "Pre-proposta ERDERA, modulo Cariplo, budget, durata, firme e regole nazionali/regionali.",
+            "status": "unknown"
+          }
+        ],
+        "eligibilityStatus": "da_verificare"
+      }
+    },
+    {
+      "id": "review-20261222-PCM-DISABILITA-INCENTIVI-LAVORO-2026",
+      "decision": "approved",
+      "reviewedAt": "2026-12-22",
+      "reviewedFields": [
+        "opening",
+        "deadline",
+        "legalForms",
+        "territories",
+        "hardRequirements",
+        "aid",
+        "foundationYear",
+        "annualRevenue",
+        "applicationUrl"
+      ],
+      "note": "Pagina istituzionale, decreto del 23/07/2026, FAQ aggiornate al 27/11/2026 e modulistica verificati il 22/12/2026. Opportunità nazionale aperta fino al 31/12/2026, aggiunta con requisiti bloccanti espliciti. Per RB-0003 l'iscrizione RUNTS dichiarata è coerente, ma assunzione o trasformazione ammissibile, età e disabilità del lavoratore, UNILAV, regolarità contributiva e adempimenti L. 68/1999 non sono documentati.",
+      "evidence": [
+        {
+          "url": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+          "checkedAt": "2026-12-22",
+          "note": "Pagina ufficiale corrente: documentazione disponibile, dotazione 25 milioni €, assunzioni/trasformazioni entro il 31/12/2026 e invio della domanda tramite PEC."
+        },
+        {
+          "url": "https://disabilita.governo.it/media/433hhqat/dm-inclusione-lavorativa-finale-dopo-cu_signed.pdf",
+          "checkedAt": "2026-12-22",
+          "note": "Decreto ufficiale di 6 pagine: ETS RUNTS, contratto a tempo indeterminato under 35 ai sensi della L. 68/1999, importo, requisiti del datore, procedura e termine."
+        },
+        {
+          "url": "https://disabilita.governo.it/media/nr3hitv1/faq-su-inclusione-lavorativa-definitiva-agg-27-11-2026.pdf",
+          "checkedAt": "2026-12-22",
+          "note": "FAQ ufficiali aggiornate al 27/11/2026: periodo 23/07–31/12/2026, part-time e trasformazioni ammessi, contributo, DURC, collocamento mirato, documenti e PEC."
+        },
+        {
+          "url": "https://disabilita.governo.it/media/astiilbt/istanza-di-concessione-contributo-dl-48_23.pdf",
+          "checkedAt": "2026-12-22",
+          "note": "Modulo ufficiale di istanza verificato il 22/12/2026."
+        },
+        {
+          "url": "https://disabilita.governo.it/media/x1ncx2ex/dichiarazione-sostitutiva.pdf",
+          "checkedAt": "2026-12-22",
+          "note": "Dichiarazione sostitutiva ufficiale: RUNTS, dati assunti, UNILAV, collocamento mirato, requisiti, de minimis, IBAN e PEC."
+        }
+      ],
+      "record": {
+        "id": "PCM-DISABILITA-INCENTIVI-LAVORO-2026",
+        "title": "Incentivi per l’assunzione di giovani con disabilità negli ETS",
+        "source": "Dipartimento per le politiche in favore delle persone con disabilità",
+        "sourceUrl": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+        "applicationUrl": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+        "evidenceUrls": [
+          "https://disabilita.governo.it/media/433hhqat/dm-inclusione-lavorativa-finale-dopo-cu_signed.pdf",
+          "https://disabilita.governo.it/media/nr3hitv1/faq-su-inclusione-lavorativa-definitiva-agg-27-11-2026.pdf",
+          "https://disabilita.governo.it/media/astiilbt/istanza-di-concessione-contributo-dl-48_23.pdf",
+          "https://disabilita.governo.it/media/x1ncx2ex/dichiarazione-sostitutiva.pdf"
+        ],
+        "opening": "2026-10-01",
+        "openingDate": "2026-10-01",
+        "openingVerifiedAt": "2026-12-22T08:28:00+01:00",
+        "deadline": "2026-12-31",
+        "status": "aperto",
+        "sourceStatus": "aperto",
+        "submissionStatus": "open",
+        "fund": 25000000,
+        "maxGrant": null,
+        "foundationYear": null,
+        "annualRevenue": null,
+        "grantLabel": "Contributo per ciascuna assunzione ammissibile",
+        "aid": "Fino a 12.000 € una tantum per ciascuna assunzione o trasformazione ammissibile, più 1.000 € per ogni mese o frazione dalla data dell’assunzione fino al 31/12/2026. Importo soggetto a riproporzionamento se le domande ammissibili superano le risorse disponibili; erogazione in unica soluzione.",
+        "territories": [
+          "italia"
+        ],
+        "legalForms": [
+          "aps",
+          "odv",
+          "ets",
+          "fondazione",
+          "impresa sociale",
+          "ente non profit"
+        ],
+        "sectors": [
+          "disabilità",
+          "inclusione lavorativa",
+          "occupazione",
+          "terzo settore"
+        ],
+        "beneficiaries": [
+          "giovani con disabilità under 35",
+          "persone con disabilità",
+          "enti del terzo settore datori di lavoro"
+        ],
+        "activities": [
+          "assunzione a tempo indeterminato",
+          "trasformazione a tempo indeterminato",
+          "inserimento lavorativo",
+          "collocamento mirato"
+        ],
+        "purposes": [
+          "inclusione lavorativa",
+          "occupazione stabile",
+          "autonomia delle persone con disabilità"
+        ],
+        "keywords": [
+          "incentivo assunzioni",
+          "disabilità under 35",
+          "RUNTS",
+          "legge 68/1999",
+          "tempo indeterminato",
+          "collocamento mirato"
+        ],
+        "tags": [
+          "Nazionale",
+          "ETS RUNTS",
+          "Disabilità",
+          "Assunzioni",
+          "Scadenza imminente"
+        ],
+        "eligibility": [
+          "Possono presentare domanda gli Enti del Terzo Settore di cui all’art. 4 del D.lgs. 117/2017 iscritti al RUNTS. Non è indicato un requisito minimo di anzianità o di entrate.",
+          "L’assunzione deve riguardare una persona con disabilità di età inferiore a 35 anni, ai sensi della L. 68/1999, con contratto a tempo indeterminato per attività conformi allo statuto. È ammessa anche la trasformazione di un rapporto a termine, compreso il part-time.",
+          "Assunzione o trasformazione deve essere avvenuta tra il 23/07/2026 e il 31/12/2026 e il rapporto non deve cessare prima del 31/12/2026. Nessun requisito territoriale regionale: rileva il servizio di collocamento mirato della sede di lavoro.",
+          "Per RB-0003 il RUNTS è dichiarato, ma non risulta documentata un’assunzione o trasformazione conforme: l’opportunità è applicabile solo se tale presupposto esiste."
+        ],
+        "hardRequirements": [
+          {
+            "type": "document",
+            "label": "Assunzione o trasformazione a tempo indeterminato effettuata tra il 23/07/2026 e il 31/12/2026 di persona con disabilità under 35 ai sensi della L. 68/1999, per attività statutarie; rapporto ancora attivo al 31/12/2026."
+          },
+          {
+            "type": "document",
+            "label": "ETS iscritto al RUNTS; regolarità DURC, obblighi L. 68/1999, sicurezza sul lavoro e verifiche ex art. 48-bis DPR 602/1973; rispetto del regime de minimis se applicabile."
+          },
+          {
+            "type": "document",
+            "label": "Comunicazione al servizio di collocamento mirato competente e indicazione di richiesta nominativa, nulla osta, convenzione o altro atto previsto dalla L. 68/1999, ove ricorrente."
+          },
+          {
+            "type": "document",
+            "label": "Istanza e dichiarazione sostitutiva complete di dati dell’ente e del legale rappresentante, numero RUNTS, dati e codice fiscale del lavoratore, codice UNILAV, IBAN intestato all’ente, PEC e documento d’identità."
+          },
+          {
+            "type": "document",
+            "label": "Domanda entro il 31/12/2026 esclusivamente tramite la PEC indicata nella pagina ufficiale; le domande tardive sono inammissibili. Verificare ricevute di accettazione e consegna."
+          },
+          {
+            "type": "document",
+            "label": "Il contributo non spetta se per lo stesso lavoratore è già stato riconosciuto l’incentivo ex art. 28 DL 48/2023, anche presso altro datore di lavoro."
+          }
+        ],
+        "hardKeyword": "assunzione a tempo indeterminato di persona con disabilità under 35",
+        "applicantChecks": [
+          {
+            "label": "Esistenza per RB-0003 di un’assunzione o trasformazione ammissibile nel periodo 23/07–31/12/2026, con lavoratore under 35 e rapporto attivo al 31/12/2026.",
+            "status": "unknown"
+          },
+          {
+            "label": "UNILAV, certificazione della disabilità e atti del collocamento mirato; comunicazione al servizio competente.",
+            "status": "unknown"
+          },
+          {
+            "label": "Regolarità DURC, L. 68/1999, sicurezza, art. 48-bis, de minimis ed esclusione del precedente incentivo sul medesimo lavoratore.",
+            "status": "unknown"
+          },
+          {
+            "label": "Modulo, dichiarazione sostitutiva, documento del legale rappresentante, IBAN dedicato/intestato e PEC pronti entro la scadenza.",
             "status": "unknown"
           }
         ],
