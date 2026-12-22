@@ -3311,12 +3311,13 @@
         "annualRevenue",
         "applicationUrl"
       ],
-      "note": "Avviso CERV ufficiale v1.0 del 17/12/2026 verificato il 22/12/2026. Priorità 5 aperta fino al 20/05/2027 ore 17:00 CET, per un unico grande progetto transnazionale sull'autonomia delle persone con disabilità. RB-0003 è tematicamente coerente e non profit, ma il ruolo effettivo dipende da un consorzio in almeno tre Stati membri, autorità pubblica, organizzazioni nazionali/UE e capacità operativa e finanziaria non documentate.",
+      "note": "Avviso CERV ufficiale v1.0 del 17/12/2026 verificato il 22/12/2026. Priorità 5 aperta fino al 20/05/2027 ore 17:00 CET, per un unico grande progetto transnazionale sull'autonomia delle persone con disabilità. RB-0003 è tematicamente coerente e non profit, ma il ruolo effettivo dipende da un consorzio in almeno tre Stati membri, autorità pubblica, organizzazioni nazionali/UE e capacità operativa e finanziaria non documentate. Il portale dinamico è escluso dal monitor automatico; il PDF ufficiale resta controllato.",
       "evidence": [
         {
           "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals/CERV-2027-EQUAL",
           "checkedAt": "2026-12-22",
-          "note": "Pagina ufficiale Funding & Tenders della call CERV-2027-EQUAL verificata il 22/12/2026."
+          "note": "Pagina ufficiale Funding & Tenders della call CERV-2027-EQUAL verificata il 22/12/2026. Esclusa dal monitor automatico perché il portale carica i contenuti dinamicamente e restituisce testo insufficiente alle richieste non interattive; il PDF ufficiale resta monitorato.",
+          "monitor": false
         },
         {
           "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2027/call-fiche_cerv-2027-equal_en.pdf",
