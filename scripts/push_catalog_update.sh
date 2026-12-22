@@ -7,6 +7,7 @@ generated=(
   public/radar_bandi_source_checks.json public/radar_bandi_auto.json
   public/radar_bandi_coverage.json public/radar_bandi_catalogo_extra.json
   public/radar_bandi_publication.json public/radar_bandi_discovery_audit.json
+  public/radar_bandi_programmati.json
   data/radar_bandi_state.json data/radar_bandi_ai_queue.json
   data/radar_bandi_enrichment.json
 )
