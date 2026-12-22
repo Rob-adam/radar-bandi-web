@@ -3295,6 +3295,163 @@
         ],
         "eligibilityStatus": "da_verificare"
       }
+    },
+    {
+      "id": "review-20261222-CERV-2027-EQUAL-DISA",
+      "decision": "approved",
+      "reviewedAt": "2026-12-22",
+      "reviewedFields": [
+        "opening",
+        "deadline",
+        "legalForms",
+        "territories",
+        "hardRequirements",
+        "aid",
+        "foundationYear",
+        "annualRevenue",
+        "applicationUrl"
+      ],
+      "note": "Avviso CERV ufficiale v1.0 del 17/12/2026 verificato il 22/12/2026. Priorità 5 aperta fino al 20/05/2027 ore 17:00 CET, per un unico grande progetto transnazionale sull'autonomia delle persone con disabilità. RB-0003 è tematicamente coerente e non profit, ma il ruolo effettivo dipende da un consorzio in almeno tre Stati membri, autorità pubblica, organizzazioni nazionali/UE e capacità operativa e finanziaria non documentate.",
+      "evidence": [
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals/CERV-2027-EQUAL",
+          "checkedAt": "2026-12-22",
+          "note": "Pagina ufficiale Funding & Tenders della call CERV-2027-EQUAL verificata il 22/12/2026."
+        },
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2027/call-fiche_cerv-2027-equal_en.pdf",
+          "checkedAt": "2026-12-22",
+          "note": "Call document ufficiale v1.0 del 17/12/2026: apertura, scadenza, Priority 5, composizione del consorzio, budget, durata, attività e criteri verificati."
+        }
+      ],
+      "record": {
+        "id": "CERV-2027-EQUAL-DISA",
+        "title": "CERV 2027 EQUAL — diritti delle persone con disabilità e vita indipendente (Priority 5)",
+        "source": "Commissione europea — CERV",
+        "sourceUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals/CERV-2027-EQUAL",
+        "applicationUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals/CERV-2027-EQUAL",
+        "evidenceUrls": [
+          "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2027/call-fiche_cerv-2027-equal_en.pdf"
+        ],
+        "opening": "2026-12-17",
+        "openingDate": "2026-12-17",
+        "openingVerifiedAt": "2026-12-22T08:50:00+01:00",
+        "deadline": "2027-05-20",
+        "deadlineTime": "17:00 CET (Bruxelles)",
+        "status": "aperto",
+        "sourceStatus": "aperto",
+        "submissionStatus": "open",
+        "fund": 18200000,
+        "maxGrant": 3500000,
+        "foundationYear": null,
+        "annualRevenue": null,
+        "grantLabel": "Contributo UE per un progetto transnazionale Priority 5",
+        "aid": "Contributo richiesto tra 3.000.000 € e 3.500.000 € per progetto, in forma lump sum, con tasso di finanziamento del 90%. Il budget complessivo della call è stimato in 18,2 milioni € e può essere redistribuito tra le priorità.",
+        "territories": [
+          "unione europea",
+          "italia"
+        ],
+        "legalForms": [
+          "aps",
+          "odv",
+          "ets",
+          "associazione",
+          "ente non profit",
+          "ente pubblico"
+        ],
+        "sectors": [
+          "disabilità",
+          "diritti",
+          "inclusione sociale",
+          "vita indipendente",
+          "servizi di comunità"
+        ],
+        "beneficiaries": [
+          "persone con disabilità",
+          "organizzazioni di persone con disabilità",
+          "autorità pubbliche",
+          "operatori dei servizi"
+        ],
+        "activities": [
+          "partenariato transnazionale",
+          "centri per la vita indipendente",
+          "capacity building",
+          "formazione",
+          "scambio di buone pratiche",
+          "progetti pilota",
+          "advocacy"
+        ],
+        "purposes": [
+          "vita indipendente",
+          "deistituzionalizzazione",
+          "inclusione nella comunità",
+          "diritti delle persone con disabilità"
+        ],
+        "keywords": [
+          "CERV 2027",
+          "Priority 5",
+          "independent living",
+          "CIL",
+          "disability rights",
+          "consorzio europeo"
+        ],
+        "tags": [
+          "Unione europea",
+          "CERV",
+          "Disabilità",
+          "Vita indipendente",
+          "Partenariato"
+        ],
+        "eligibility": [
+          "La call è aperta dal 17/12/2026 al 20/05/2027 ore 17:00 CET tramite Funding & Tenders Portal.",
+          "Priority 5 finanzia un unico progetto transnazionale per l'Alleanza UE sulla vita indipendente e la creazione o sperimentazione di Centri per la Vita Indipendente; non finanzia progetti principalmente di ricerca.",
+          "Il coordinatore deve essere non profit. Il consorzio deve coprire almeno tre Stati membri e includere almeno un'autorità pubblica, organizzazioni nazionali di persone con disabilità e/o fornitori di servizi e almeno una organizzazione ombrello UE.",
+          "Il progetto deve avere durata 12–36 mesi, contributo richiesto 3–3,5 milioni €, coinvolgimento sostanziale e leadership delle persone con disabilità e sostenibilità dei centri pilota.",
+          "Per RB-0003 la forma associativa e l'operatività nazionale sono coerenti con un possibile ruolo di partner; non risultano documentati consorzio, autorità pubblica, partner UE, PIC, capacità finanziaria/operativa e progetto CIL."
+        ],
+        "hardRequirements": [
+          {
+            "type": "document",
+            "label": "Consorzio transnazionale con beneficiari in almeno tre Stati membri; soggetti associati non contano per il minimo."
+          },
+          {
+            "type": "document",
+            "label": "Coordinatore non profit; almeno un'autorità pubblica, organizzazioni nazionali di persone con disabilità e/o fornitori di servizi e almeno una organizzazione ombrello UE."
+          },
+          {
+            "type": "document",
+            "label": "Progetto 12–36 mesi sull'Alleanza UE per la vita indipendente e su Centri per la Vita Indipendente, con attività pilota e continuità dopo il finanziamento; la ricerca non può essere l'attività principale."
+          },
+          {
+            "type": "document",
+            "label": "Partecipazione, titolarità e leadership significative delle persone con disabilità per tutta la durata del progetto; accessibilità di attività, materiali e risultati."
+          },
+          {
+            "type": "document",
+            "label": "PIC e validazione legale, capacità operativa e finanziaria, application Part A/B/C, budget dettagliato lump sum e cofinanziamento minimo del 10%; invio entro il 20/05/2027 ore 17:00 CET."
+          }
+        ],
+        "hardKeyword": "consorzio transnazionale in almeno tre Stati membri",
+        "applicantChecks": [
+          {
+            "label": "Ruolo di RB-0003 nel consorzio e disponibilità di partner in almeno tre Stati membri.",
+            "status": "unknown"
+          },
+          {
+            "label": "Autorità pubblica, organizzazioni nazionali di persone con disabilità/fornitori e organizzazione ombrello UE nel partenariato.",
+            "status": "unknown"
+          },
+          {
+            "label": "PIC, capacità operativa e finanziaria, quota di cofinanziamento e progetto concreto di vita indipendente/CIL.",
+            "status": "unknown"
+          },
+          {
+            "label": "Coinvolgimento documentato e leadership delle persone con disabilità.",
+            "status": "unknown"
+          }
+        ],
+        "eligibilityStatus": "da_verificare"
+      }
     }
   ]
 }
