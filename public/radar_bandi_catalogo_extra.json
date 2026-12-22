@@ -1,5 +1,5 @@
 {
-  "updatedAt": "22/12/2026 01:43",
+  "updatedAt": "22/12/2026 08:42",
   "schemaVersion": 5,
   "bandi": [
     {
@@ -4200,7 +4200,320 @@
         ],
         "publicationReviewId": "review-20261217-FC-ERDERA-JTC-2027"
       }
+    },
+    {
+      "id": "PCM-DISABILITA-INCENTIVI-LAVORO-2026",
+      "title": "Incentivi per l’assunzione di giovani con disabilità negli ETS",
+      "source": "Dipartimento per le politiche in favore delle persone con disabilità",
+      "sourceUrl": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+      "applicationUrl": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+      "evidenceUrls": [
+        "https://disabilita.governo.it/media/433hhqat/dm-inclusione-lavorativa-finale-dopo-cu_signed.pdf",
+        "https://disabilita.governo.it/media/nr3hitv1/faq-su-inclusione-lavorativa-definitiva-agg-27-11-2026.pdf",
+        "https://disabilita.governo.it/media/astiilbt/istanza-di-concessione-contributo-dl-48_23.pdf",
+        "https://disabilita.governo.it/media/x1ncx2ex/dichiarazione-sostitutiva.pdf"
+      ],
+      "opening": "2026-10-01",
+      "openingDate": "2026-10-01",
+      "openingVerifiedAt": "2026-12-22T08:28:00+01:00",
+      "deadline": "2026-12-31",
+      "status": "aperto",
+      "sourceStatus": "aperto",
+      "submissionStatus": "open",
+      "fund": 25000000,
+      "maxGrant": null,
+      "foundationYear": null,
+      "annualRevenue": null,
+      "grantLabel": "Contributo per ciascuna assunzione ammissibile",
+      "aid": "Fino a 12.000 € una tantum per ciascuna assunzione o trasformazione ammissibile, più 1.000 € per ogni mese o frazione dalla data dell’assunzione fino al 31/12/2026. Importo soggetto a riproporzionamento se le domande ammissibili superano le risorse disponibili; erogazione in unica soluzione.",
+      "territories": [
+        "italia"
+      ],
+      "legalForms": [
+        "aps",
+        "odv",
+        "ets",
+        "fondazione",
+        "impresa sociale",
+        "ente non profit"
+      ],
+      "sectors": [
+        "disabilità",
+        "inclusione lavorativa",
+        "occupazione",
+        "terzo settore"
+      ],
+      "beneficiaries": [
+        "giovani con disabilità under 35",
+        "persone con disabilità",
+        "enti del terzo settore datori di lavoro"
+      ],
+      "activities": [
+        "assunzione a tempo indeterminato",
+        "trasformazione a tempo indeterminato",
+        "inserimento lavorativo",
+        "collocamento mirato"
+      ],
+      "purposes": [
+        "inclusione lavorativa",
+        "occupazione stabile",
+        "autonomia delle persone con disabilità"
+      ],
+      "keywords": [
+        "incentivo assunzioni",
+        "disabilità under 35",
+        "RUNTS",
+        "legge 68/1999",
+        "tempo indeterminato",
+        "collocamento mirato"
+      ],
+      "tags": [
+        "Nazionale",
+        "ETS RUNTS",
+        "Disabilità",
+        "Assunzioni",
+        "Scadenza imminente"
+      ],
+      "eligibility": [
+        "Possono presentare domanda gli Enti del Terzo Settore di cui all’art. 4 del D.lgs. 117/2017 iscritti al RUNTS. Non è indicato un requisito minimo di anzianità o di entrate.",
+        "L’assunzione deve riguardare una persona con disabilità di età inferiore a 35 anni, ai sensi della L. 68/1999, con contratto a tempo indeterminato per attività conformi allo statuto. È ammessa anche la trasformazione di un rapporto a termine, compreso il part-time.",
+        "Assunzione o trasformazione deve essere avvenuta tra il 23/07/2026 e il 31/12/2026 e il rapporto non deve cessare prima del 31/12/2026. Nessun requisito territoriale regionale: rileva il servizio di collocamento mirato della sede di lavoro.",
+        "Per RB-0003 il RUNTS è dichiarato, ma non risulta documentata un’assunzione o trasformazione conforme: l’opportunità è applicabile solo se tale presupposto esiste."
+      ],
+      "hardRequirements": [
+        {
+          "type": "document",
+          "label": "Assunzione o trasformazione a tempo indeterminato effettuata tra il 23/07/2026 e il 31/12/2026 di persona con disabilità under 35 ai sensi della L. 68/1999, per attività statutarie; rapporto ancora attivo al 31/12/2026."
+        },
+        {
+          "type": "document",
+          "label": "ETS iscritto al RUNTS; regolarità DURC, obblighi L. 68/1999, sicurezza sul lavoro e verifiche ex art. 48-bis DPR 602/1973; rispetto del regime de minimis se applicabile."
+        },
+        {
+          "type": "document",
+          "label": "Comunicazione al servizio di collocamento mirato competente e indicazione di richiesta nominativa, nulla osta, convenzione o altro atto previsto dalla L. 68/1999, ove ricorrente."
+        },
+        {
+          "type": "document",
+          "label": "Istanza e dichiarazione sostitutiva complete di dati dell’ente e del legale rappresentante, numero RUNTS, dati e codice fiscale del lavoratore, codice UNILAV, IBAN intestato all’ente, PEC e documento d’identità."
+        },
+        {
+          "type": "document",
+          "label": "Domanda entro il 31/12/2026 esclusivamente tramite la PEC indicata nella pagina ufficiale; le domande tardive sono inammissibili. Verificare ricevute di accettazione e consegna."
+        },
+        {
+          "type": "document",
+          "label": "Il contributo non spetta se per lo stesso lavoratore è già stato riconosciuto l’incentivo ex art. 28 DL 48/2023, anche presso altro datore di lavoro."
+        }
+      ],
+      "hardKeyword": "assunzione a tempo indeterminato di persona con disabilità under 35",
+      "applicantChecks": [
+        {
+          "label": "Esistenza per RB-0003 di un’assunzione o trasformazione ammissibile nel periodo 23/07–31/12/2026, con lavoratore under 35 e rapporto attivo al 31/12/2026.",
+          "status": "unknown"
+        },
+        {
+          "label": "UNILAV, certificazione della disabilità e atti del collocamento mirato; comunicazione al servizio competente.",
+          "status": "unknown"
+        },
+        {
+          "label": "Regolarità DURC, L. 68/1999, sicurezza, art. 48-bis, de minimis ed esclusione del precedente incentivo sul medesimo lavoratore.",
+          "status": "unknown"
+        },
+        {
+          "label": "Modulo, dichiarazione sostitutiva, documento del legale rappresentante, IBAN dedicato/intestato e PEC pronti entro la scadenza.",
+          "status": "unknown"
+        }
+      ],
+      "eligibilityStatus": "da_verificare",
+      "tracking": {
+        "needsAnalysis": false,
+        "specificLegalFormConfirmed": true,
+        "officialSourceVerified": true,
+        "deadlineVerified": true,
+        "eligibilityVerified": true,
+        "verifiedAt": "2026-12-22",
+        "verificationNote": "Pagina istituzionale, decreto del 23/07/2026, FAQ aggiornate al 27/11/2026 e modulistica verificati il 22/12/2026. Opportunità nazionale aperta fino al 31/12/2026, aggiunta con requisiti bloccanti espliciti. Per RB-0003 l'iscrizione RUNTS dichiarata è coerente, ma assunzione o trasformazione ammissibile, età e disabilità del lavoratore, UNILAV, regolarità contributiva e adempimenti L. 68/1999 non sono documentati.",
+        "verificationEvidence": [
+          {
+            "url": "https://disabilita.governo.it/it/avvisi-e-bandi/pubblicato-il-decreto-per-gli-incentivi-al-lavoro-delle-persone-con-disabilita-negli-enti-del-terzo-settore/",
+            "checkedAt": "2026-12-22",
+            "note": "Pagina ufficiale corrente: documentazione disponibile, dotazione 25 milioni €, assunzioni/trasformazioni entro il 31/12/2026 e invio della domanda tramite PEC."
+          },
+          {
+            "url": "https://disabilita.governo.it/media/433hhqat/dm-inclusione-lavorativa-finale-dopo-cu_signed.pdf",
+            "checkedAt": "2026-12-22",
+            "note": "Decreto ufficiale di 6 pagine: ETS RUNTS, contratto a tempo indeterminato under 35 ai sensi della L. 68/1999, importo, requisiti del datore, procedura e termine."
+          },
+          {
+            "url": "https://disabilita.governo.it/media/nr3hitv1/faq-su-inclusione-lavorativa-definitiva-agg-27-11-2026.pdf",
+            "checkedAt": "2026-12-22",
+            "note": "FAQ ufficiali aggiornate al 27/11/2026: periodo 23/07–31/12/2026, part-time e trasformazioni ammessi, contributo, DURC, collocamento mirato, documenti e PEC."
+          },
+          {
+            "url": "https://disabilita.governo.it/media/astiilbt/istanza-di-concessione-contributo-dl-48_23.pdf",
+            "checkedAt": "2026-12-22",
+            "note": "Modulo ufficiale di istanza verificato il 22/12/2026."
+          },
+          {
+            "url": "https://disabilita.governo.it/media/x1ncx2ex/dichiarazione-sostitutiva.pdf",
+            "checkedAt": "2026-12-22",
+            "note": "Dichiarazione sostitutiva ufficiale: RUNTS, dati assunti, UNILAV, collocamento mirato, requisiti, de minimis, IBAN e PEC."
+          }
+        ],
+        "publicationReviewId": "review-20261222-PCM-DISABILITA-INCENTIVI-LAVORO-2026"
+      }
+    },
+    {
+      "id": "CERV-2027-EQUAL-DISA",
+      "title": "CERV 2027 EQUAL — diritti delle persone con disabilità e vita indipendente (Priority 5)",
+      "source": "Commissione europea — CERV",
+      "sourceUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals/CERV-2027-EQUAL",
+      "applicationUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals/CERV-2027-EQUAL",
+      "evidenceUrls": [
+        "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2027/call-fiche_cerv-2027-equal_en.pdf"
+      ],
+      "opening": "2026-12-17",
+      "openingDate": "2026-12-17",
+      "openingVerifiedAt": "2026-12-22T08:50:00+01:00",
+      "deadline": "2027-05-20",
+      "deadlineTime": "17:00 CET (Bruxelles)",
+      "status": "aperto",
+      "sourceStatus": "aperto",
+      "submissionStatus": "open",
+      "fund": 18200000,
+      "maxGrant": 3500000,
+      "foundationYear": null,
+      "annualRevenue": null,
+      "grantLabel": "Contributo UE per un progetto transnazionale Priority 5",
+      "aid": "Contributo richiesto tra 3.000.000 € e 3.500.000 € per progetto, in forma lump sum, con tasso di finanziamento del 90%. Il budget complessivo della call è stimato in 18,2 milioni € e può essere redistribuito tra le priorità.",
+      "territories": [
+        "unione europea",
+        "italia"
+      ],
+      "legalForms": [
+        "aps",
+        "odv",
+        "ets",
+        "associazione",
+        "ente non profit",
+        "ente pubblico"
+      ],
+      "sectors": [
+        "disabilità",
+        "diritti",
+        "inclusione sociale",
+        "vita indipendente",
+        "servizi di comunità"
+      ],
+      "beneficiaries": [
+        "persone con disabilità",
+        "organizzazioni di persone con disabilità",
+        "autorità pubbliche",
+        "operatori dei servizi"
+      ],
+      "activities": [
+        "partenariato transnazionale",
+        "centri per la vita indipendente",
+        "capacity building",
+        "formazione",
+        "scambio di buone pratiche",
+        "progetti pilota",
+        "advocacy"
+      ],
+      "purposes": [
+        "vita indipendente",
+        "deistituzionalizzazione",
+        "inclusione nella comunità",
+        "diritti delle persone con disabilità"
+      ],
+      "keywords": [
+        "CERV 2027",
+        "Priority 5",
+        "independent living",
+        "CIL",
+        "disability rights",
+        "consorzio europeo"
+      ],
+      "tags": [
+        "Unione europea",
+        "CERV",
+        "Disabilità",
+        "Vita indipendente",
+        "Partenariato"
+      ],
+      "eligibility": [
+        "La call è aperta dal 17/12/2026 al 20/05/2027 ore 17:00 CET tramite Funding & Tenders Portal.",
+        "Priority 5 finanzia un unico progetto transnazionale per l'Alleanza UE sulla vita indipendente e la creazione o sperimentazione di Centri per la Vita Indipendente; non finanzia progetti principalmente di ricerca.",
+        "Il coordinatore deve essere non profit. Il consorzio deve coprire almeno tre Stati membri e includere almeno un'autorità pubblica, organizzazioni nazionali di persone con disabilità e/o fornitori di servizi e almeno una organizzazione ombrello UE.",
+        "Il progetto deve avere durata 12–36 mesi, contributo richiesto 3–3,5 milioni €, coinvolgimento sostanziale e leadership delle persone con disabilità e sostenibilità dei centri pilota.",
+        "Per RB-0003 la forma associativa e l'operatività nazionale sono coerenti con un possibile ruolo di partner; non risultano documentati consorzio, autorità pubblica, partner UE, PIC, capacità finanziaria/operativa e progetto CIL."
+      ],
+      "hardRequirements": [
+        {
+          "type": "document",
+          "label": "Consorzio transnazionale con beneficiari in almeno tre Stati membri; soggetti associati non contano per il minimo."
+        },
+        {
+          "type": "document",
+          "label": "Coordinatore non profit; almeno un'autorità pubblica, organizzazioni nazionali di persone con disabilità e/o fornitori di servizi e almeno una organizzazione ombrello UE."
+        },
+        {
+          "type": "document",
+          "label": "Progetto 12–36 mesi sull'Alleanza UE per la vita indipendente e su Centri per la Vita Indipendente, con attività pilota e continuità dopo il finanziamento; la ricerca non può essere l'attività principale."
+        },
+        {
+          "type": "document",
+          "label": "Partecipazione, titolarità e leadership significative delle persone con disabilità per tutta la durata del progetto; accessibilità di attività, materiali e risultati."
+        },
+        {
+          "type": "document",
+          "label": "PIC e validazione legale, capacità operativa e finanziaria, application Part A/B/C, budget dettagliato lump sum e cofinanziamento minimo del 10%; invio entro il 20/05/2027 ore 17:00 CET."
+        }
+      ],
+      "hardKeyword": "consorzio transnazionale in almeno tre Stati membri",
+      "applicantChecks": [
+        {
+          "label": "Ruolo di RB-0003 nel consorzio e disponibilità di partner in almeno tre Stati membri.",
+          "status": "unknown"
+        },
+        {
+          "label": "Autorità pubblica, organizzazioni nazionali di persone con disabilità/fornitori e organizzazione ombrello UE nel partenariato.",
+          "status": "unknown"
+        },
+        {
+          "label": "PIC, capacità operativa e finanziaria, quota di cofinanziamento e progetto concreto di vita indipendente/CIL.",
+          "status": "unknown"
+        },
+        {
+          "label": "Coinvolgimento documentato e leadership delle persone con disabilità.",
+          "status": "unknown"
+        }
+      ],
+      "eligibilityStatus": "da_verificare",
+      "tracking": {
+        "needsAnalysis": false,
+        "specificLegalFormConfirmed": true,
+        "officialSourceVerified": true,
+        "deadlineVerified": true,
+        "eligibilityVerified": true,
+        "verifiedAt": "2026-12-22",
+        "verificationNote": "Avviso CERV ufficiale v1.0 del 17/12/2026 verificato il 22/12/2026. Priorità 5 aperta fino al 20/05/2027 ore 17:00 CET, per un unico grande progetto transnazionale sull'autonomia delle persone con disabilità. RB-0003 è tematicamente coerente e non profit, ma il ruolo effettivo dipende da un consorzio in almeno tre Stati membri, autorità pubblica, organizzazioni nazionali/UE e capacità operativa e finanziaria non documentate.",
+        "verificationEvidence": [
+          {
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals/CERV-2027-EQUAL",
+            "checkedAt": "2026-12-22",
+            "note": "Pagina ufficiale Funding & Tenders della call CERV-2027-EQUAL verificata il 22/12/2026."
+          },
+          {
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/cerv/wp-call/2027/call-fiche_cerv-2027-equal_en.pdf",
+            "checkedAt": "2026-12-22",
+            "note": "Call document ufficiale v1.0 del 17/12/2026: apertura, scadenza, Priority 5, composizione del consorzio, budget, durata, attività e criteri verificati."
+          }
+        ],
+        "publicationReviewId": "review-20261222-CERV-2027-EQUAL-DISA"
+      }
     }
   ],
-  "publishedAt": "2026-12-22T01:43:06+01:00"
+  "publishedAt": "2026-12-22T08:42:33+01:00"
 }
