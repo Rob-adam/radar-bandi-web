@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "total": 139,
+  "total": 140,
   "counts": {
     "not_a_call": 3,
-    "documentary_review": 28,
+    "documentary_review": 42,
     "not_a_new_grant": 7,
     "not_a_grant": 82,
-    "source_unavailable": 19
+    "source_unavailable": 6
   },
   "note": "Esiti di raccolta e triage, distinti dalla verifica documentale e dalla ammissibilità del cliente. Una lettura fallita non aggiorna la data dell’ultima lettura riuscita.",
   "items": [
@@ -17,8 +17,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-B502E34F2C01",
@@ -27,8 +27,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "PIE-AUTO-EAA6311727C5",
@@ -37,8 +37,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-9D36A454F526",
@@ -77,8 +77,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-0ED70F7D483F",
@@ -87,8 +87,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-866D64FA7F3D",
@@ -287,8 +287,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-E22005E8DE9F",
@@ -311,34 +311,24 @@
       "detailFetchedAt": null
     },
     {
-      "id": "REG-AUTO-EEE38120D90C",
-      "title": "PR FESR 2021-2027 Azione 1.3.7 Sostegno alla competitività del sistema commerciale e valorizzazione dei distretti del commercio",
-      "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13135&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
-    },
-    {
       "id": "REG-AUTO-0B29A6670558",
       "title": "Complemento regionale per lo sviluppo rurale 2023-2027 per il Veneto. Bando di apertura termini DGR n. 990/2026.",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13403&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-4D19CF6A3B12",
       "title": "PR Veneto FESR 2021-2027 Azione 1.3.11 sub A - Interventi a sostegno delle imprese culturali, creative e dell'audiovisivo - Sub A \"Consolidamento di imprese esistenti\" - II edizione",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13338&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "RLAV2026058030",
@@ -347,18 +337,18 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
       "id": "REG-AUTO-BCFC0543D4A1",
       "title": "Bando Stufe 2025 - NUOVA FINESTRA DI COMPLETAMENTO",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13490&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-E3AD91C8BE0B",
@@ -367,18 +357,18 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-9AC76430822E",
       "title": "PR Veneto FESR 2021-2027, Priorità 9 \"Alloggi a prezzi accessibili\" Obiettivo Specifico 2.11 \"Promuovere l'accesso ad alloggi sostenibili e a prezzi accessibili (FESR)\". Azione 2.11.1 \"Interventi su alloggi di Edilizia Residenziale Pubblica (ERP)\". Bando per la selezione delle proposte da ammettere a finanziamento",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13429&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-C98C29EDAA38",
@@ -397,8 +387,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-0E6C472F9B3A",
@@ -414,21 +404,31 @@
       "id": "REG-AUTO-31FC175BF866",
       "title": "Indizione di procedure di evidenza pubblica per il conferimento di n. 4 concessioni minerarie di acqua termale nel Comune di Abano Terme (PD)",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13452&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
+    },
+    {
+      "id": "REG-AUTO-EEE38120D90C",
+      "title": "PR FESR 2021-2027 Azione 1.3.7 Sostegno alla competitività del sistema commerciale e valorizzazione dei distretti del commercio",
+      "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13135&fromPage=Elenco&high=",
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-77C619EEDA39",
       "title": "PR Veneto FESR 2021-2027 Azione 1.3.11 Sub C - \"Interventi a favore della produzione cinematografica e audiovisiva\"",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13057&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-1389959563EE",
@@ -437,8 +437,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "RLP12026057023",
@@ -447,7 +447,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -467,18 +467,18 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-B9DFE2A9DE94",
       "title": "PR FESR 2021-2027 - Azione 4.2.1 - Bando VET Innovation 2027",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13470&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-219CD0C441B9",
@@ -487,18 +487,28 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
+    },
+    {
+      "id": "REG-AUTO-8E01F58F2506",
+      "title": "Azione 2.8.4 TPL Sistemi di trasporto intelligenti: bigliettazione unica e infomobilità, Bando per l'attuazione dell'Azione 2.8.4 \"TPL - Sistemi di Trasporto intelligenti: bigliettazione unica e infomobilità\", nell'ambito dello Sviluppo Urbano Sostenibile (SUS) rivolto ai Comuni affidanti dei servizi di TPL individuati dalle SISUS",
+      "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13536&fromPage=Elenco&high=",
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-5E8EB6C3611F",
       "title": "PR Veneto FESR 2121-2027 Interventi di recupero, promozione e valorizzazione delle aree interne attraverso interventi ad alto impatto culturale.",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13179&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "RLG12026057833",
@@ -507,18 +517,18 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
       "id": "REG-AUTO-A15AD7611A44",
       "title": "Bando per l'evoluzione delle destinazioni turistiche venete in Smart Tourism Destination - terza edizione. DGR 992 del 15 settembre 2026. Azione 1.2.4 terza edizione",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13333&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-23A3E68CE3E0",
@@ -527,8 +537,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "RLW12025050944",
@@ -537,7 +547,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -547,8 +557,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-C0E39D4A4358",
@@ -557,28 +567,28 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-365CE1EF1564",
       "title": "Programma Garanzia di Occupabilità dei Lavoratori GOL - Adeguamento e ulteriore finanziamento dell'Avviso pubblico n. 5 per la presentazione dei progetti finalizzati all'attuazione del Percorso 5 Ricollocazione collettiva",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12238&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-A19C868D2855",
       "title": "Approvazione e apertura dei termini del secondo bando per l'accesso ai contributi per l'acquisto di terreni agricoli da parte di giovani agricoltori per l'avviamento dell'impresa. Legge 15 marzo 2024 n. 36, art. 3 \"Fondo per favorire il primo insediamento dei giovani nell'agricoltura\".",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13515&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-48DE2F6731B6",
@@ -587,8 +597,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-5D9EB4C71740",
@@ -597,8 +607,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-52142866BD52",
@@ -607,8 +617,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-5F4C03DFBDDD",
@@ -617,8 +627,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-D37749662A16",
@@ -627,8 +637,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-DD3AA18AD8A1",
@@ -877,8 +887,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-812AFFD77B13",
@@ -1247,8 +1257,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-8F97D7B298AC",
@@ -1257,18 +1267,18 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-7ACD582ED719",
       "title": "PR Veneto FESR 2021-2027. Fondo Veneto Competitività - Sezione Start up",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11267&fromPage=Elenco&high=",
-      "status": "source_unavailable",
-      "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
-      "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T08:45:48+01:00"
+      "status": "documentary_review",
+      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
+      "detailFetchOk": true,
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-CCEC3CB25F4A",
@@ -1277,8 +1287,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-2DD9680DDFE9",
@@ -1287,8 +1297,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-BC435CA980FD",
@@ -1317,8 +1327,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-5CB7CC82AFC2",
@@ -1327,8 +1337,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-323C49FE70D2",
@@ -1347,7 +1357,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -1357,8 +1367,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "PIE-AUTO-E06D74EBFB0F",
@@ -1367,8 +1377,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "REG-AUTO-2DA7C42694E9",
@@ -1377,8 +1387,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     },
     {
       "id": "RLV12026058083",
@@ -1387,7 +1397,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -1397,8 +1407,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2026-12-21T16:33:03+01:00",
-      "detailFetchedAt": "2026-12-21T16:33:03+01:00"
+      "detailFetchAttemptedAt": "2026-12-22T01:42:28+01:00",
+      "detailFetchedAt": "2026-12-22T01:42:28+01:00"
     }
   ]
 }
