@@ -2482,7 +2482,7 @@
     {
       "id": "review-20261215-FC-AUTO-BB9602444696",
       "decision": "approved",
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-23",
       "reviewedFields": [
         "opening",
         "deadline",
@@ -2493,17 +2493,22 @@
         "foundationYear",
         "annualRevenue"
       ],
-      "note": "Pagina e bando ufficiali verificati il 15/12/2026. Pubblicata come opportunità marginale per RB-0003: la sede a Padova e l'operatività nazionale non provano il radicamento progettuale in provincia di Brescia, la rete locale, il carattere innovativo, il budget o la copertura finanziaria.",
+      "note": "Pagina, bando e nuove FAQ ufficiali pubblicate il 22/12/2026 riletti il 23/12/2026. Confermati termine 05/03/2027, importi e territorio Brescia. FAQ: RUNTS non obbligatorio; rete con almeno un soggetto e lettera obbligatoria, partner finanziato facoltativo; un solo progetto da capofila; volontariato non valorizzabile economicamente; servizi di cura/assistenza esclusi. Per RB-0003 restano requisiti territoriali e progettuali da documentare. Rimossa etichetta Nuova apertura scaduta, senza nuova promozione.",
       "evidence": [
         {
           "url": "https://www.fondazionecariplo.it/bando/ancora-in-ballo-edizione-brescia/",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-23",
           "note": "Pagina ufficiale attiva: bando Ancora in ballo — edizione Brescia, dotazione 311.000 €, scadenza 05/03/2027."
         },
         {
           "url": "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Bando-Ancora-in-Ballo-Edizione-Brescia.pdf",
-          "checkedAt": "2026-12-15",
+          "checkedAt": "2026-12-23",
           "note": "Bando ufficiale di 7 pagine letto integralmente: provincia di Brescia, enti non profit, rete obbligatoria, durata 12–24 mesi, contributo 20.000–60.000 € fino all’80%, esclusioni e documentazione."
+        },
+        {
+          "url": "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/FAQ-Ancora-in-Ballo-Edizione-Brescia.pdf",
+          "checkedAt": "2026-12-23",
+          "note": "FAQ ufficiali del 22/12/2026 lette integralmente: candidatura online disponibile, rete/partner, RUNTS, unico progetto capofila, progetto Brescia 12–24 mesi, esclusioni, cofinanziamento e lavoro volontario."
         }
       ],
       "record": {
@@ -2512,7 +2517,8 @@
         "source": "Fondazione Cariplo",
         "sourceUrl": "https://www.fondazionecariplo.it/bando/ancora-in-ballo-edizione-brescia/",
         "evidenceUrls": [
-          "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Bando-Ancora-in-Ballo-Edizione-Brescia.pdf"
+          "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/Bando-Ancora-in-Ballo-Edizione-Brescia.pdf",
+          "https://www.fondazionecariplo.it/wp-content/uploads/2026/12/FAQ-Ancora-in-Ballo-Edizione-Brescia.pdf"
         ],
         "deadline": "2027-03-05",
         "deadlineAt": "2027-03-05T17:00:00+01:00",
@@ -2566,16 +2572,16 @@
           "Brescia",
           "Anziani",
           "Volontariato",
-          "Reti di comunità",
-          "Nuova apertura"
+          "Reti di comunità"
         ],
         "eligibility": [
-          "Enti senza scopo di lucro, singoli o in partenariato. È obbligatorio coinvolgere almeno un ente della rete con lettera di adesione firmata.",
+          "Enti senza scopo di lucro: RUNTS non obbligatorio. Almeno un soggetto di rete con lettera firmata è obbligatorio; partner finanziati facoltativi e distinti dai soggetti di rete, che non ricevono quote del contributo.",
           "Progetto da realizzare nella provincia di Brescia; la sede a Padova e l’operatività nazionale non dimostrano da sole la presenza progettuale e la rete locale richieste.",
           "Intervento di 12–24 mesi, avviato dopo la presentazione, orientato a ridurre solitudine e isolamento delle persone anziane e a promuoverne volontariato e partecipazione.",
           "Non sono ammissibili attività esclusivamente assistenziali o di cura, gestione ordinaria o mera prosecuzione di attività già in essere: serve un intervento nuovo, incrementale o evolutivo.",
           "Domanda entro il 05/03/2027 ore 17:00; fino alle 17:30 è consentito solo completare richieste già in caricamento. Richiesti lettera accompagnatoria, progetto, piano economico, lettere della rete e, se applicabile, accordo di partenariato.",
-          "Nessun limite generale di anno di costituzione o soglia di entrate è indicato nel bando consultato; restano da verificare i criteri generali di ammissibilità di Fondazione Cariplo."
+          "Nessun limite generale di anno di costituzione o soglia di entrate è indicato nel bando consultato; restano da verificare i criteri generali di ammissibilità di Fondazione Cariplo.",
+          "FAQ del 22/12/2026: un solo progetto da capofila; il lavoro volontario non può essere valorizzato nel piano economico. Il cofinanziamento minimo del 20% può provenire da risorse proprie o altre fonti chiaramente indicate. Non sono ammessi progetti finalizzati a erogare servizi di cura o assistenza."
         ],
         "hardRequirements": [
           {
@@ -2593,6 +2599,10 @@
           {
             "type": "document",
             "label": "Budget con richiesta tra 20.000 € e 60.000 €, massimo 80% dei costi; copertura della quota restante e limiti alle opere di accessibilità da documentare."
+          },
+          {
+            "type": "document",
+            "label": "Un solo progetto da capofila; format obbligatorio; nessuna valorizzazione economica del lavoro volontario nel budget. Verificare capacità e impegni nelle eventuali candidature multiple come partner/rete."
           }
         ],
         "foundationYear": null,
