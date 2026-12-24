@@ -1,5 +1,5 @@
 {
-  "updatedAt": "24/12/2026 07:13",
+  "updatedAt": "24/12/2026 08:36",
   "schemaVersion": 5,
   "bandi": [
     {
@@ -4524,7 +4524,158 @@
         ],
         "publicationReviewId": "review-20261222-CERV-2027-EQUAL-DISA"
       }
+    },
+    {
+      "id": "HORIZON-HLTH-2027-01-STAYHLTH-01",
+      "title": "Horizon Health — disabilità, vita indipendente e inclusione (ricerca in consorzio)",
+      "source": "Commissione europea — Horizon Europe / HaDEA",
+      "sourceUrl": "https://hadea.ec.europa.eu/news/2027-horizon-europe-health-calls-are-open-proposals-2026-10-29_en",
+      "applicationUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-STAYHLTH-01",
+      "evidenceUrls": [
+        "https://ec.europa.eu/transparency/documents-register/api/files/C%282026%296687_4/090166e53433854d",
+        "https://ec.europa.eu/transparency/documents-register/api/files/C%282026%296687_15/090166e534337d81"
+      ],
+      "opening": "2026-10-29",
+      "openingDate": "2026-10-29",
+      "openingVerifiedAt": "2026-12-24T08:35:00+01:00",
+      "deadline": "2027-02-17",
+      "deadlineAt": "2027-02-17T17:00:00+01:00",
+      "deadlineTime": "17:00 Bruxelles",
+      "status": "aperto",
+      "sourceStatus": "aperto",
+      "submissionStatus": "open",
+      "fund": 39300000,
+      "maxGrant": null,
+      "foundationYear": null,
+      "annualRevenue": null,
+      "grantLabel": "Contributo UE indicativo per l'intero consorzio",
+      "aid": "Dotazione indicativa del topic 39,3 milioni €. Contributo UE atteso 6–8 milioni € per progetto, non un massimale né una quota spettante all'associazione; importi diversi possono essere proposti. RIA finanziata in lump sum, tasso di riferimento 100%.",
+      "territories": [
+        "unione europea",
+        "italia"
+      ],
+      "legalForms": [
+        "aps",
+        "odv",
+        "ets",
+        "associazione",
+        "ente non profit",
+        "università",
+        "ente di ricerca",
+        "ente pubblico"
+      ],
+      "sectors": [
+        "salute",
+        "disabilità",
+        "ricerca",
+        "inclusione sociale"
+      ],
+      "beneficiaries": [
+        "persone con disabilità",
+        "organizzazioni di pazienti",
+        "organizzazioni di persone con disabilità"
+      ],
+      "activities": [
+        "ricerca",
+        "co-progettazione",
+        "riabilitazione",
+        "sperimentazione",
+        "partenariato transnazionale"
+      ],
+      "purposes": [
+        "vita indipendente",
+        "autonomia personale",
+        "inclusione sociale",
+        "qualità della vita"
+      ],
+      "keywords": [
+        "Horizon Europe",
+        "Health",
+        "disabilità",
+        "ricerca",
+        "consorzio europeo"
+      ],
+      "tags": [
+        "Unione europea",
+        "Ricerca",
+        "Disabilità",
+        "Vita indipendente",
+        "Partenariato"
+      ],
+      "eligibility": [
+        "Call aperta dal 29/10/2026 al 17/02/2027 ore 17:00 Bruxelles; Research and Innovation Action (RIA), procedura a fase unica.",
+        "Enti giuridici italiani, anche associazioni non profit, possono partecipare nel rispetto delle condizioni Horizon. Nessun anno minimo di costituzione o soglia generale di entrate indicato; restano le verifiche di capacità e validazione.",
+        "La ricerca riguarda disabilità di lunga durata e vita indipendente lungo il corso della vita; prevede il coinvolgimento delle organizzazioni rappresentative. Un possibile ruolo di RB-0003 è partner per partecipazione dei pazienti, co-progettazione e impatto, da definire nel progetto.",
+        "La sede a Padova non esclude la partecipazione: occorre un consorzio internazionale, non basta l'operatività nazionale. Non risultano documentati consorzio, competenze di ricerca, PIC, budget e ruolo effettivo di RB-0003."
+      ],
+      "hardRequirements": [
+        {
+          "type": "document",
+          "label": "Consorzio di almeno tre beneficiari giuridicamente indipendenti in tre Paesi diversi: almeno uno in uno Stato membro UE e gli altri in Stati membri o Paesi associati. Una singola associazione non può candidare da sola la RIA."
+        },
+        {
+          "type": "document",
+          "label": "Proposta di ricerca e innovazione che affronti almeno tre aree dello scope, con contributo effettivo delle scienze sociali e umane e coinvolgimento delle persone con disabilità attraverso le organizzazioni rappresentative."
+        },
+        {
+          "type": "document",
+          "label": "PIC, validazione giuridica, capacità operativa e finanziaria proporzionata al ruolo, budget lump sum e accordo di consorzio; domanda completa tramite Funding & Tenders entro il 17/02/2027 ore 17:00 di Bruxelles."
+        },
+        {
+          "type": "document",
+          "label": "Se previste sperimentazioni cliniche, allegato specifico e adempimenti etici, protezione dati e autorizzazioni pertinenti. L'attività associativa ordinaria non equivale a un progetto di ricerca ammissibile."
+        }
+      ],
+      "hardKeyword": "consorzio internazionale di ricerca",
+      "applicantChecks": [
+        {
+          "label": "Consorzio internazionale conforme e ruolo finanziato di RB-0003, distinto dall'eventuale associated partner senza contributo.",
+          "status": "unknown"
+        },
+        {
+          "label": "PIC, validazione dell'ente, capacità operativa e finanziaria, personale e budget.",
+          "status": "unknown"
+        },
+        {
+          "label": "Progetto scientifico pertinente ad almeno tre aree dello scope, competenze SSH e partecipazione rappresentativa dei pazienti con disabilità.",
+          "status": "unknown"
+        }
+      ],
+      "eligibilityStatus": "da_verificare",
+      "tracking": {
+        "needsAnalysis": false,
+        "specificLegalFormConfirmed": true,
+        "officialSourceVerified": true,
+        "deadlineVerified": true,
+        "eligibilityVerified": true,
+        "verifiedAt": "2026-12-24",
+        "verificationNote": "Aggiunta opportunità UE mancante: apertura e scadenza confermate da HaDEA e programma ufficiale adottato; scope e condizioni verificati alle pp. 36–40 Health e negli Allegati generali. Pertinenza per RB-0003 condizionata a ruolo in consorzio di ricerca, non ammissione accertata. Nessun tag Nuova apertura: la call è aperta dal 29 ottobre.",
+        "verificationEvidence": [
+          {
+            "url": "https://hadea.ec.europa.eu/news/2027-horizon-europe-health-calls-are-open-proposals-2026-10-29_en",
+            "checkedAt": "2026-12-24",
+            "note": "HaDEA: call Health 2027 aperte il 29/10/2026, scadenza 17/02/2027 ore 17 Bruxelles; topic presente nell'elenco."
+          },
+          {
+            "url": "https://ec.europa.eu/transparency/documents-register/api/files/C%282026%296687_4/090166e53433854d",
+            "checkedAt": "2026-12-24",
+            "note": "Programma adottato, Health pp. 36–40: RIA, 39,3 milioni, contributo indicativo 6–8 milioni, lump sum, scope e partecipazione organizzazioni rappresentative."
+          },
+          {
+            "url": "https://ec.europa.eu/transparency/documents-register/api/files/C%282026%296687_15/090166e534337d81",
+            "checkedAt": "2026-12-24",
+            "note": "Allegati generali: enti giuridici, Paesi eleggibili, consorzio minimo, capacità e tasso RIA."
+          },
+          {
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-STAYHLTH-01",
+            "checkedAt": "2026-12-24",
+            "monitor": false,
+            "note": "URL ufficiale di candidatura; portale dinamico restituisce solo shell e non è contato come verifica indipendente dei contenuti. Apertura provata da HaDEA e programma ufficiale."
+          }
+        ],
+        "publicationReviewId": "review-20261224-HORIZON-HLTH-2027-01-STAYHLTH-01"
+      }
     }
   ],
-  "publishedAt": "2026-12-24T07:13:27+01:00"
+  "publishedAt": "2026-12-24T08:36:20+01:00"
 }
