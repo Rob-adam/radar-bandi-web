@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "catalogUpdatedAt": "2026-12-31T07:31:42+01:00",
+  "catalogUpdatedAt": "2026-12-31T20:57:40+01:00",
   "regionsEnabled": [
     "abruzzo",
     "basilicata",
@@ -1242,9 +1242,9 @@
       "source": "Regione Piemonte · Bandi",
       "sourceUrl": "https://bandi.regione.piemonte.it/pre-informazione-fondi-ue/interventi-la-prevenzione-della-produzione-dei-rifiuti-rivolta-soggetti",
       "contentHash": "715fba40c718584c922acaf983e491d318779ac9f74580bdf8fc3ab20586fdf3",
-      "version": 254,
+      "version": 256,
       "firstSeenAt": "2026-08-29T14:19:47+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -1354,7 +1354,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -6521,7 +6521,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -6530,9 +6530,9 @@
       "source": "Regione Trentino-Alto Adige · Bandi",
       "sourceUrl": "https://www.regione.taa.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti#main-content",
       "contentHash": "10d44ab959135d14dc5218c6b63af6ca841d064248199d45ed790d56d4ba69d5",
-      "version": 583,
+      "version": 585,
       "firstSeenAt": "2026-09-26T13:36:28+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -6626,7 +6626,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -6635,9 +6635,9 @@
       "source": "Regione Trentino-Alto Adige · Bandi",
       "sourceUrl": "https://www.regione.taa.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti#footer",
       "contentHash": "6dd4c74fd88d19d9fb52db1a98052285acd511b8fc04ec12ad3abecef19513c2",
-      "version": 583,
+      "version": 585,
       "firstSeenAt": "2026-09-26T13:36:28+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -6731,7 +6731,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -14014,9 +14014,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13179&fromPage=Elenco&high=",
       "contentHash": "4afe6a71f2d63e5aefb4d5ef15559b3976e5edef1f2935384cffa806a4721c48",
-      "version": 352,
+      "version": 354,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -14116,7 +14116,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -15061,7 +15061,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -15070,9 +15070,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=12238&fromPage=Elenco&high=",
       "contentHash": "51880c9b425c0c89285124f456bcc816eb4361cd8d185d52cb6bb83afb2de628",
-      "version": 354,
+      "version": 356,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15173,7 +15173,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -15182,9 +15182,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13135&fromPage=Elenco&high=",
       "contentHash": "0755f1c97bba96f4fc3891a227a7f710b77f43e600b37795f8304f7cbab2be74",
-      "version": 357,
+      "version": 359,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15285,7 +15285,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -15294,9 +15294,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13338&fromPage=Elenco&high=",
       "contentHash": "ab2cbb46be5d7005c12a06e85ffb72b44042636a40c8a6922555616a64445706",
-      "version": 355,
+      "version": 357,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15397,7 +15397,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -15492,7 +15492,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -15501,9 +15501,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13057&fromPage=Elenco&high=",
       "contentHash": "f11876169f3483ca5ef80e78e663b177c67aa77dbec05f1f2407a2e374300c20",
-      "version": 356,
+      "version": 358,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15602,7 +15602,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -15704,7 +15704,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -15713,9 +15713,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13333&fromPage=Elenco&high=",
       "contentHash": "8a3fe869c9d20e10c0975c3edf3c3139c21ffd279ae97112e0135fb0a4798648",
-      "version": 353,
+      "version": 355,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15816,7 +15816,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -15825,9 +15825,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13304&fromPage=Elenco&high=",
       "contentHash": "d99a451f6e4455aa2672f233c6d1a801857f4e362062f34e9530849702d6766c",
-      "version": 353,
+      "version": 355,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -15928,7 +15928,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -15937,9 +15937,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11598&fromPage=Elenco&high=",
       "contentHash": "4ccb9cf7d294542b97023ddae53c13507d116fb077a8e1ffc0dbf02c40412f9e",
-      "version": 354,
+      "version": 356,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -16039,7 +16039,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -16048,9 +16048,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11267&fromPage=Elenco&high=",
       "contentHash": "19f47f22a87629e7bad54e1dce8d7bde7c77ea84dba4741acdb8df63dd538ef5",
-      "version": 353,
+      "version": 355,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -16150,7 +16150,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -16159,9 +16159,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=10275&fromPage=Elenco&high=",
       "contentHash": "f67e32937d375edfa2740b583b63fb99a38183442c010480535b5b1101ecce42",
-      "version": 353,
+      "version": 355,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -16261,7 +16261,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -16270,9 +16270,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=11273&fromPage=Elenco&high=",
       "contentHash": "c3bc159ca23e542f718e15ba0f52b4f9b0ce2b2a8694da00186b1633321e6ddd",
-      "version": 353,
+      "version": 355,
       "firstSeenAt": "2026-10-22T11:55:49+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -16369,7 +16369,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -17241,10 +17241,10 @@
       "id": "REG-AUTO-ECED3B36F0A2",
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fc-imprese/",
-      "contentHash": "f13a3855a9192d1e3f31cf45bcfe7e8e3efd8eebf5e7302ba875a48c21d6810e",
-      "version": 391,
+      "contentHash": "a67a9ca96502fb97f90f356fe58155d672eddbb8e49b23228a72472ed4e0be58",
+      "version": 393,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -17278,7 +17278,7 @@
           "inizio",
           "importo",
           "scadenza",
-          "scade",
+          "scaduto",
           "oggi",
           "maggiori",
           "dettagli"
@@ -17311,7 +17311,7 @@
         "hardKeyword": null,
         "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fc-imprese/",
         "sourceStatus": "da-verificare",
-        "discoveryText": "Vai al contenuto Avviso Pubblico FC – Imprese Tipo: Avviso Pubblico Ente: Regione Basilicata Destinatari: IMPRESA Importo € 6.500.000,00 Scade oggi alle 18:00 Avviso Pubblico FC – Imprese Inizio presentazione istanze: 16/06/2025 09:00 Scadenza: 31/12/2026 18:00 Numero atto: D.G.R. n. 273 Data atto: 23/05/2025 Data di pubblicazione sul BUR: 01/06/2025 Numero di pubblicazione sul BUR: 29 Ente : Regione Basilicata IMPORTO TOTALE € 6.500.000,00 Ufficio : UFFICIO FORMAZIONE E QUALITA' DELLE POLITICHE FORMATIVE Direzione : DIREZIONE GENERALE PER LO SVILUPPO ECONOMICO, IL LAVORO E I SERVIZI ALLA COMUNITA' ALLEGATI Scarica tutti gli allegati Nome Allegato Tipo Azione 1748958840059_DGR n. 273-2025.pdf PDF Scarica 1748958840065_Avviso Pubblico.pdf PDF Scarica 1748958840072_Allegato A - Definizioni.pdf PDF Scarica 1748958840075_Allegato B - Settori Ammissibili.pdf PDF Scarica 1748958840077_Allegato E - Comunicazione Titolarita' Effettiva.doc DOC Scarica 1748958840080_Allegato G - Informativa Trattamento Dati .pdf PDF Scarica 1748958840084_Allegato G1 - Dichiarazione Presa Visione Informativa .doc DOC Scarica 1748958840086_Allegato H - Dichiarazione Ammontare Importo Aiuti.doc DOC Scarica 1748958840088_Allegato 3 - DI 30-06-2015.pdf PDF Scarica Istruzioni per candidarsi on-line PDF Scarica FAQ Domanda: In riferimento all’art. 3, comma 2, dell’Avviso Pubblico e alla sezione 7.4 del Formulario, si chiede se un’impresa beneficiaria possa incaricare come docente, mediante lettera di incarico professionale o contratto di prestazione d’opera, una persona fisica che si trovi in una delle due situazioni seguenti. Caso A. Società per azioni beneficiaria; la persona è socio fondatore e titolare di una partecipazione rilevante al capitale sociale, non legato all’impresa da rapporto di lavoro dipendente. Caso B. Società a responsabilità limitata beneficiaria, il cui capitale è interamente detenuto da una società holding; la persona è socio unico e amministratore unico della holding e amministratore unico della società beneficiaria, e quindi esercita su quest’ultima il controllo indiretto totale. In particolare si chiede: se tali incarichi siano ammissibili, a condizione che titolo di studio ed esperienza professionale e/o di docenza siano coerenti con i moduli (FAQ26000363 e FAQ25000345) e che l’incarico sia correttamente contrattualizzato; se la previsione dell’art. 3, comma 2, secondo cui tra l’impresa beneficiaria e l’Organismo delegato “o eventuali altri soggetti incaricati” non devono sussistere forme di controllo o di collegamento ai sensi dell’art. 2359 c.c., si applichi anche alle persone fisiche incaricate come docenti e, in caso affermativo, in quali termini, distinguendo il caso A (socio con partecipazione rilevante) dal caso B (controllo totale, anche indiretto, e amministrazione); se, in caso di risposta affermativa al punto 1, siano previste ulteriori condizioni o documentazione da allegare. Risposta: L’art. 3, comma 2, dell’Avviso Pubblico prevede espressamente che l’impresa beneficiaria possa realizzare le attività formative attraverso le proprie risorse didattiche e organizzative oppure individuando le stesse al di fuori della propria struttura organizzativa, mediante il conferimento di incarichi a persone fisiche. La disposizione non individua particolari limitazioni soggettive con riferimento alle persone fisiche incaricate dell’attività di docenza, né prevede un divieto generale di conferimento di incarichi a soggetti che rivestano, nell’ambito dell’impresa beneficiaria, la qualifica di socio o amministratore. Al riguardo, con la FAQ26000363, l’Amministrazione ha già chiarito che l’amministratore di una società beneficiaria può essere incaricato dello svolgimento di attività di docenza, purché in possesso di un titolo di studio coerente con il modulo formativo e di un’esperienza professionale e/o di docenza adeguata ai contenuti dell’intervento, e purché l’incarico sia formalizzato nel rispetto della normativa vigente. Con riferimento alla previsione dell’art. 3, comma 2, secondo cui tra l’impresa beneficiaria e l’Organismo delegato o eventuali altri soggetti incaricati non devono sussistere forme di controllo o collegamento ai sensi dell’art. 2359 del codice civile, tale disposizione è finalizzata a evitare situazioni di collegamento societario o di controllo tra l’impresa beneficiaria e i soggetti terzi ai quali vengono affidate attività progettuali o formative, suscettibili di compromettere l’effettiva autonomia dei rapporti e la corretta gestione delle risorse finanziate. Il richiamo all’art. 2359 del codice civile deve essere interpretato in relazione alla natura dei soggetti coinvolti e, in particolare, alle fattispecie di controllo e collegamento tra società disciplinate dalla disposizione medesima. Pertanto, il conferimento di un incarico professionale a una persona fisica non determina, di per sé, l’applicazione del divieto previsto dalla disposizione in esame per il solo fatto che il professionista sia socio o amministratore dell’impresa beneficiaria. Resta ferma la necessità di verificare che il rapporto professionale sia effettivo e che non ricorrano situazioni di interposizione fittizia, artificiosa esternalizzazione di attività o altre circostanze incompatibili con i principi di trasparenza, economicità e corretta gestione delle risorse pubbliche. Caso A – Società per azioni beneficiaria e docente socio fondatore della società La titolarità di una partecipazione al capitale sociale dell’impresa beneficiaria, anche se rilevante, non costituisce di per sé una causa ostativa al conferimento di un incarico professionale per lo svolgimento di attività di docenza. Ai fini della valutazione, assume rilievo l’eventuale sussistenza di ulteriori elementi che possano configurare una situazione di controllo o di influenza dominante, da verificare sulla base della concreta composizione societaria, dei diritti di voto esercitabili e degli eventuali accordi o vincoli che regolano i rapporti tra i soci. In ogni caso, la mera qualità di socio fondatore, in assenza di ulteriori circostanze rilevanti, non preclude il conferimento dell’incarico alla persona fisica. Caso B – Società beneficiaria interamente partecipata da una holding e docente socio unico e amministratore unico della holding, nonché amministratore unico della beneficiaria Anche in tale fattispecie occorre distinguere il rapporto di controllo societario esistente tra la holding e la società beneficiaria dal rapporto professionale che si instaura tra quest’ultima e la persona fisica incaricata della docenza. Il controllo totalitario esercitato dalla holding sulla società beneficiaria, nonché il controllo della holding da parte della persona fisica in qualità di socio unico, non determinano automaticamente l’inammissibilità dell’incarico professionale conferito direttamente alla persona fisica, non configurandosi, per ciò solo, una fattispecie di controllo o collegamento tra società ai sensi dell’art. 2359 del codice civile. La circostanza che il professionista rivesta anche la carica di amministratore unico della società beneficiaria richiede tuttavia particolare attenzione sotto il profilo della corretta formazione della volontà societaria e della gestione del rapporto contrattuale. A tal fine, dovrà essere dimostrato che il conferimento dell’incarico e la determinazione del relativo compenso siano avvenuti nel rispetto delle disposizioni civilistiche applicabili, con particolare riferimento alla disciplina del conflitto di interessi e del contratto con sé stesso di cui all’art. 1395 del codice civile, ove pertinente (da chiarire chi autorizza e sottoscrive il contratto per conto della società). Alla luce delle disposizioni dell’Avviso e dei chiarimenti amministrativi già forniti, si ritiene che il conferimento di incarichi di docenza a persone fisiche che rivestano anche la qualifica di socio e/o amministratore dell’impresa beneficiaria non sia, in linea generale, precluso. Le due fattispecie rappresentate possono pertanto essere considerate ammissibili, alle condizioni sopra indicate, fermo restando che la verifica definitiva dell’ammissibilità della spesa è subordinata all’accertamento dell’effettività della prestazione, della regolarità del conferimento dell’incarico e del rispetto di tutte le disposizioni dell’Avviso Pubblico. Numero di protocollazione: FAQ26000692 Domanda: A QUANTO AMMONTA LA DOTAZIONE RESIDUA DISPONIBILE AD OGGI PER LE GRANDI IMPRESE? Risposta: Ai sensi dell’Art.3 comma 2) dell’avviso pubblico l’ufficio RDA effettuare il monitoraggio delle istanze e delle risorse disponibili alla scadenza improrogabile del 31.12.2026. Sulla base degli esiti la Giunta Regionale prenderà gli opportuni provvedimenti. Numero di protocollazione: FAQ26000673 Domanda: Con riferimento all’articolo 1 dell’avviso, e in particolare ai punti a), b) e c) in cui si descrivono le tipologie di imprese che possono essere beneficiarie del finanziamento, si chiede se si tratta di categorie prioritarie o esclusive. Un’impresa che non rientra in nessuna di queste tre situazioni può quindi 0971candidare un progetto formativo? Risposta: Non si tratta di categorie prioritarie o esclusive e, pertanto, qualunque impresa che rientri nelle fattispecie dell’Avviso può presentare istanza di candidatura. Numero di protocollazione: FAQ26000632 Domanda: Con riferimento alla FAQ n. FAQ25000565, si chiede se sia possibile svolgere attività formative il sabato, considerato che l’azienda richiedente opera ordinariamente anche il sabato e che la formazione si svolgerebbe, dunque, durante l’effettivo orario lavorativo dei dipendenti. In caso di risposta negativa, si chiede di indicare lo specifico riferimento normativo o amministrativo che limita lo svolgimento della formazione ai soli giorni dal lunedì al venerdì negli orari di ufficio della Regione Basilicata, non essendo tale limitazione espressamente prevista dall’Avviso. Risposta: Si conferma il contenuto della FAQ25000565 e si precisa che eventuali deroghe, da richiedere in fase di attuazione delle attività formative, dovranno essere debitamente motivate e supportate da idonea documentazione e, in ogni caso, dovranno essere autorizzate dall’Ufficio RdA. Numero di protocollazione: FAQ26000631 Domanda: Siamo un’impresa beneficiaria singola e intendiamo presentare, nell’ambito dell’Avviso Pubblico “Formazione Continua 2024-2027 – Imprese”, un progetto formativo aziendale rivolto a lavoratori percettori di ammortizzatori sociali in costanza di rapporto di lavoro. Il progetto prevede attività formative della durata di 200 ore, destinate a due differenti gruppi di risorse umane aziendali: un gruppo composto da lavoratori addetti alla produzione, conduttori di macchine e impianti e addetti al processo produttivo; un gruppo composto da impiegati, responsabili di area e referenti tecnico-gestionali. In fase di compilazione dell’istanza, abbiamo impostato un progetto aziendale unico, articolato in due aule, ciascuna della durata di 200 ore, coerentemente con la previsione dell’Avviso che consente, per le imprese con lavoratori percettori di ammortizzatori sociali, percorsi formativi fino a 200 ore. Tuttavia, il sistema non consente di procedere e restituisce il seguente messaggio: “Per proseguire è necessario che Totale ore per aula = Totale Ore Modulo Formativo.” Il problema sembra derivare dal fatto che, inserendo nella sezione “Articolazione delle attività formative” moduli distinti per i due gruppi, il sistema somma le ore dei moduli di entrambe le aule, arrivando a un totale complessivo superiore alle 200 ore per aula. Si chiede pertanto di chiarire quale sia la modalità corretta di compilazione dell’istanza: dobbiamo presentare due progetti separati, ciascuno da 200 ore, uno per il gruppo produttivo e uno per il gruppo impiegatizio/tecnico-gestionale; oppure dobbiamo presentare un unico progetto aziendale con due aule, indicando però nella sezione “Articolazione delle attività formative” un sol",
+        "discoveryText": "Vai al contenuto Avviso Pubblico FC – Imprese Tipo: Avviso Pubblico Ente: Regione Basilicata Destinatari: IMPRESA Importo € 6.500.000,00 Scaduto oggi alle 18:00 Avviso Pubblico FC – Imprese Inizio presentazione istanze: 16/06/2025 09:00 Scadenza: 31/12/2026 18:00 Numero atto: D.G.R. n. 273 Data atto: 23/05/2025 Data di pubblicazione sul BUR: 01/06/2025 Numero di pubblicazione sul BUR: 29 Ente : Regione Basilicata IMPORTO TOTALE € 6.500.000,00 Ufficio : UFFICIO FORMAZIONE E QUALITA' DELLE POLITICHE FORMATIVE Direzione : DIREZIONE GENERALE PER LO SVILUPPO ECONOMICO, IL LAVORO E I SERVIZI ALLA COMUNITA' ALLEGATI Scarica tutti gli allegati Nome Allegato Tipo Azione 1748958840059_DGR n. 273-2025.pdf PDF Scarica 1748958840065_Avviso Pubblico.pdf PDF Scarica 1748958840072_Allegato A - Definizioni.pdf PDF Scarica 1748958840075_Allegato B - Settori Ammissibili.pdf PDF Scarica 1748958840077_Allegato E - Comunicazione Titolarita' Effettiva.doc DOC Scarica 1748958840080_Allegato G - Informativa Trattamento Dati .pdf PDF Scarica 1748958840084_Allegato G1 - Dichiarazione Presa Visione Informativa .doc DOC Scarica 1748958840086_Allegato H - Dichiarazione Ammontare Importo Aiuti.doc DOC Scarica 1748958840088_Allegato 3 - DI 30-06-2015.pdf PDF Scarica Istruzioni per candidarsi on-line PDF Scarica FAQ Domanda: In riferimento all’art. 3, comma 2, dell’Avviso Pubblico e alla sezione 7.4 del Formulario, si chiede se un’impresa beneficiaria possa incaricare come docente, mediante lettera di incarico professionale o contratto di prestazione d’opera, una persona fisica che si trovi in una delle due situazioni seguenti. Caso A. Società per azioni beneficiaria; la persona è socio fondatore e titolare di una partecipazione rilevante al capitale sociale, non legato all’impresa da rapporto di lavoro dipendente. Caso B. Società a responsabilità limitata beneficiaria, il cui capitale è interamente detenuto da una società holding; la persona è socio unico e amministratore unico della holding e amministratore unico della società beneficiaria, e quindi esercita su quest’ultima il controllo indiretto totale. In particolare si chiede: se tali incarichi siano ammissibili, a condizione che titolo di studio ed esperienza professionale e/o di docenza siano coerenti con i moduli (FAQ26000363 e FAQ25000345) e che l’incarico sia correttamente contrattualizzato; se la previsione dell’art. 3, comma 2, secondo cui tra l’impresa beneficiaria e l’Organismo delegato “o eventuali altri soggetti incaricati” non devono sussistere forme di controllo o di collegamento ai sensi dell’art. 2359 c.c., si applichi anche alle persone fisiche incaricate come docenti e, in caso affermativo, in quali termini, distinguendo il caso A (socio con partecipazione rilevante) dal caso B (controllo totale, anche indiretto, e amministrazione); se, in caso di risposta affermativa al punto 1, siano previste ulteriori condizioni o documentazione da allegare. Risposta: L’art. 3, comma 2, dell’Avviso Pubblico prevede espressamente che l’impresa beneficiaria possa realizzare le attività formative attraverso le proprie risorse didattiche e organizzative oppure individuando le stesse al di fuori della propria struttura organizzativa, mediante il conferimento di incarichi a persone fisiche. La disposizione non individua particolari limitazioni soggettive con riferimento alle persone fisiche incaricate dell’attività di docenza, né prevede un divieto generale di conferimento di incarichi a soggetti che rivestano, nell’ambito dell’impresa beneficiaria, la qualifica di socio o amministratore. Al riguardo, con la FAQ26000363, l’Amministrazione ha già chiarito che l’amministratore di una società beneficiaria può essere incaricato dello svolgimento di attività di docenza, purché in possesso di un titolo di studio coerente con il modulo formativo e di un’esperienza professionale e/o di docenza adeguata ai contenuti dell’intervento, e purché l’incarico sia formalizzato nel rispetto della normativa vigente. Con riferimento alla previsione dell’art. 3, comma 2, secondo cui tra l’impresa beneficiaria e l’Organismo delegato o eventuali altri soggetti incaricati non devono sussistere forme di controllo o collegamento ai sensi dell’art. 2359 del codice civile, tale disposizione è finalizzata a evitare situazioni di collegamento societario o di controllo tra l’impresa beneficiaria e i soggetti terzi ai quali vengono affidate attività progettuali o formative, suscettibili di compromettere l’effettiva autonomia dei rapporti e la corretta gestione delle risorse finanziate. Il richiamo all’art. 2359 del codice civile deve essere interpretato in relazione alla natura dei soggetti coinvolti e, in particolare, alle fattispecie di controllo e collegamento tra società disciplinate dalla disposizione medesima. Pertanto, il conferimento di un incarico professionale a una persona fisica non determina, di per sé, l’applicazione del divieto previsto dalla disposizione in esame per il solo fatto che il professionista sia socio o amministratore dell’impresa beneficiaria. Resta ferma la necessità di verificare che il rapporto professionale sia effettivo e che non ricorrano situazioni di interposizione fittizia, artificiosa esternalizzazione di attività o altre circostanze incompatibili con i principi di trasparenza, economicità e corretta gestione delle risorse pubbliche. Caso A – Società per azioni beneficiaria e docente socio fondatore della società La titolarità di una partecipazione al capitale sociale dell’impresa beneficiaria, anche se rilevante, non costituisce di per sé una causa ostativa al conferimento di un incarico professionale per lo svolgimento di attività di docenza. Ai fini della valutazione, assume rilievo l’eventuale sussistenza di ulteriori elementi che possano configurare una situazione di controllo o di influenza dominante, da verificare sulla base della concreta composizione societaria, dei diritti di voto esercitabili e degli eventuali accordi o vincoli che regolano i rapporti tra i soci. In ogni caso, la mera qualità di socio fondatore, in assenza di ulteriori circostanze rilevanti, non preclude il conferimento dell’incarico alla persona fisica. Caso B – Società beneficiaria interamente partecipata da una holding e docente socio unico e amministratore unico della holding, nonché amministratore unico della beneficiaria Anche in tale fattispecie occorre distinguere il rapporto di controllo societario esistente tra la holding e la società beneficiaria dal rapporto professionale che si instaura tra quest’ultima e la persona fisica incaricata della docenza. Il controllo totalitario esercitato dalla holding sulla società beneficiaria, nonché il controllo della holding da parte della persona fisica in qualità di socio unico, non determinano automaticamente l’inammissibilità dell’incarico professionale conferito direttamente alla persona fisica, non configurandosi, per ciò solo, una fattispecie di controllo o collegamento tra società ai sensi dell’art. 2359 del codice civile. La circostanza che il professionista rivesta anche la carica di amministratore unico della società beneficiaria richiede tuttavia particolare attenzione sotto il profilo della corretta formazione della volontà societaria e della gestione del rapporto contrattuale. A tal fine, dovrà essere dimostrato che il conferimento dell’incarico e la determinazione del relativo compenso siano avvenuti nel rispetto delle disposizioni civilistiche applicabili, con particolare riferimento alla disciplina del conflitto di interessi e del contratto con sé stesso di cui all’art. 1395 del codice civile, ove pertinente (da chiarire chi autorizza e sottoscrive il contratto per conto della società). Alla luce delle disposizioni dell’Avviso e dei chiarimenti amministrativi già forniti, si ritiene che il conferimento di incarichi di docenza a persone fisiche che rivestano anche la qualifica di socio e/o amministratore dell’impresa beneficiaria non sia, in linea generale, precluso. Le due fattispecie rappresentate possono pertanto essere considerate ammissibili, alle condizioni sopra indicate, fermo restando che la verifica definitiva dell’ammissibilità della spesa è subordinata all’accertamento dell’effettività della prestazione, della regolarità del conferimento dell’incarico e del rispetto di tutte le disposizioni dell’Avviso Pubblico. Numero di protocollazione: FAQ26000692 Domanda: A QUANTO AMMONTA LA DOTAZIONE RESIDUA DISPONIBILE AD OGGI PER LE GRANDI IMPRESE? Risposta: Ai sensi dell’Art.3 comma 2) dell’avviso pubblico l’ufficio RDA effettuare il monitoraggio delle istanze e delle risorse disponibili alla scadenza improrogabile del 31.12.2026. Sulla base degli esiti la Giunta Regionale prenderà gli opportuni provvedimenti. Numero di protocollazione: FAQ26000673 Domanda: Con riferimento all’articolo 1 dell’avviso, e in particolare ai punti a), b) e c) in cui si descrivono le tipologie di imprese che possono essere beneficiarie del finanziamento, si chiede se si tratta di categorie prioritarie o esclusive. Un’impresa che non rientra in nessuna di queste tre situazioni può quindi 0971candidare un progetto formativo? Risposta: Non si tratta di categorie prioritarie o esclusive e, pertanto, qualunque impresa che rientri nelle fattispecie dell’Avviso può presentare istanza di candidatura. Numero di protocollazione: FAQ26000632 Domanda: Con riferimento alla FAQ n. FAQ25000565, si chiede se sia possibile svolgere attività formative il sabato, considerato che l’azienda richiedente opera ordinariamente anche il sabato e che la formazione si svolgerebbe, dunque, durante l’effettivo orario lavorativo dei dipendenti. In caso di risposta negativa, si chiede di indicare lo specifico riferimento normativo o amministrativo che limita lo svolgimento della formazione ai soli giorni dal lunedì al venerdì negli orari di ufficio della Regione Basilicata, non essendo tale limitazione espressamente prevista dall’Avviso. Risposta: Si conferma il contenuto della FAQ25000565 e si precisa che eventuali deroghe, da richiedere in fase di attuazione delle attività formative, dovranno essere debitamente motivate e supportate da idonea documentazione e, in ogni caso, dovranno essere autorizzate dall’Ufficio RdA. Numero di protocollazione: FAQ26000631 Domanda: Siamo un’impresa beneficiaria singola e intendiamo presentare, nell’ambito dell’Avviso Pubblico “Formazione Continua 2024-2027 – Imprese”, un progetto formativo aziendale rivolto a lavoratori percettori di ammortizzatori sociali in costanza di rapporto di lavoro. Il progetto prevede attività formative della durata di 200 ore, destinate a due differenti gruppi di risorse umane aziendali: un gruppo composto da lavoratori addetti alla produzione, conduttori di macchine e impianti e addetti al processo produttivo; un gruppo composto da impiegati, responsabili di area e referenti tecnico-gestionali. In fase di compilazione dell’istanza, abbiamo impostato un progetto aziendale unico, articolato in due aule, ciascuna della durata di 200 ore, coerentemente con la previsione dell’Avviso che consente, per le imprese con lavoratori percettori di ammortizzatori sociali, percorsi formativi fino a 200 ore. Tuttavia, il sistema non consente di procedere e restituisce il seguente messaggio: “Per proseguire è necessario che Totale ore per aula = Totale Ore Modulo Formativo.” Il problema sembra derivare dal fatto che, inserendo nella sezione “Articolazione delle attività formative” moduli distinti per i due gruppi, il sistema somma le ore dei moduli di entrambe le aule, arrivando a un totale complessivo superiore alle 200 ore per aula. Si chiede pertanto di chiarire quale sia la modalità corretta di compilazione dell’istanza: dobbiamo presentare due progetti separati, ciascuno da 200 ore, uno per il gruppo produttivo e uno per il gruppo impiegatizio/tecnico-gestionale; oppure dobbiamo presentare un unico progetto aziendale con due aule, indicando però nella sezione “Articolazione delle attività formative” un s",
         "detailFetchOk": true,
         "sourceStale": false
       },
@@ -17339,7 +17339,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -17347,10 +17347,10 @@
       "id": "REG-AUTO-0ED70F7D483F",
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fc-voucher-professionisti/",
-      "contentHash": "26e69eaa7b6aa4d3b1c3f89f7fbd8e1a3ab864360830cdc3000768d307f8dcde",
-      "version": 393,
+      "contentHash": "a5a39a8eb2b90c3e33f5761257cc7a8ed898c8ac8b6c14bcc0dd92d2817e0660",
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -17385,7 +17385,7 @@
           "inizio",
           "importo",
           "scadenza",
-          "scade",
+          "scaduto",
           "oggi",
           "maggiori",
           "dettagli"
@@ -17418,7 +17418,7 @@
         "hardKeyword": null,
         "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fc-voucher-professionisti/",
         "sourceStatus": "da-verificare",
-        "discoveryText": "Vai al contenuto Avviso Pubblico FC – Voucher Professionisti Tipo: Avviso Pubblico Ente: Regione Basilicata Destinatari: CITTADINI Importo € 1.600.000,00 Scade oggi alle 18:00 Avviso Pubblico FC – Voucher Professionisti Inizio presentazione istanze: 22/05/2026 09:00 Scadenza: 31/12/2026 18:00 Numero atto: D.G.R. n. 212 Data atto: 29/04/2026 Data di pubblicazione sul BUR: 07/05/2026 Numero di pubblicazione sul BUR: 21 Ente : Regione Basilicata IMPORTO TOTALE € 1.600.000,00 Ufficio : UFFICIO FORMAZIONE E QUALITA' DELLE POLITICHE FORMATIVE Direzione : DIREZIONE GENERALE PER LO SVILUPPO ECONOMICO, IL LAVORO E I SERVIZI ALLA COMUNITA' ALLEGATI Scarica tutti gli allegati Nome Allegato Tipo Azione 1778154120051_DGR n. 212-2026.pdf PDF Scarica 1778154120055_Avviso Pubblico.pdf PDF Scarica 1778154120061_Allegato A - Contenuti Percorsi Formativi.pdf PDF Scarica 1778154120063_Allegato C - Informativa Trattamento Dati .pdf PDF Scarica 1778154120064_Allegato C1 - Dichiarazione Presa Visione Informativa.doc DOC Scarica 1778154120066_Allegato D - Comunicazione Titolarita' Effettiva.doc DOC Scarica 1778154120069_Allegato E - Definizioni.pdf PDF Scarica Istruzioni per candidarsi on-line PDF Scarica Determinazione Dirigenziale n. 15BE.2026/D.02660 del 20/10/2026. Concessione sostegni voucher Priorità \"Decarbonizzazione\". La data del provvedimento segna l'inizio dei 6 mesi di cui all'art. 4, comma 9, dell'Avviso Pubblico, per la realizzazione, conclusione e rendicontazione dei percorsi formativi PDF Scarica Determinazione Dirigenziale n. 15BE.2026/D.03602 del 17/12/2026. Concessione sostegni voucher Priorità \"STEP”. La data del provvedimento segna l’inizio dei 6 mesi di cui all’art. 4, comma 9, dell’Avviso Pubblico, per la realizzazione, conclusione e rendicontazione dei percorsi formativi. PDF Scarica FAQ Domanda: Con riferimento all’art. 4 comma 9 dell’Avviso, si chiede se la “conclusione” del percorso formativo, ai fini del termine perentorio di sei mesi dalla concessione, si intenda riferita alla data dell’ultima attività didattica ed eventuale esame finale, ovvero alla data di rilascio materiale dell’attestazione finale da parte dell’ente erogatore. Si chiede inoltre se, nel caso di percorso concluso, esame superato e fattura quietanzata entro il termine, ma con attestazione rilasciata dall’ente erogatore in data successiva per esigenze procedimentali interne non imputabili al beneficiario, sia ammessa la presentazione della domanda di rimborso entro il termine con successiva integrazione dell’attestazione ex art. 11 comma 2 lett. f), e se in tale ipotesi non ricorra la causa di decadenza di cui all’art. 14 comma 1 lett. a). Risposta: L’art. 4, comma 9, dell’Avviso prevede che “I percorsi formativi oggetto della richiesta di voucher formativo individuale non dovranno essere avviati prima della presentazione dell’istanza e dovranno concludersi, ivi incluso l’eventuale esame finale, improrogabilmente, entro 6 mesi dalla data di concessione del sostegno effettuata dall’Ufficio RdA, come disciplinato dall’art. 10, nei quali sono ricompresi n. 30 giorni per la rendicontazione.”. Inoltre, l’art. 11, comma 2 recita: “La domanda di rimborso a saldo dovrà essere prodotta in formato digitale, a pena di revoca del sostegno, nel rispetto dei tempi indicati dall’art. 4, comma 9, mediante la presentazione all’Ufficio RdA della seguente documentazione obbligatoria nella forma e nei contenuti”. Pertanto, la mancata presentazione di “copia dell’attestazione finale (attestato, certificato, ecc.) di frequenza del percorso formativo o di superamento esame finale, ove previsto, rilasciata dall’ente erogatore” (art. 11, comma 2, lett. c), indipendentemente dalle responsabilità, comporta la revoca del sostegno. L’art. 11, comma 2, lett. f) si riferisce a eventuale documentazione integrativa diversa da quanto già previsto dalle lettere a) – e). Numero di protocollazione: FAQ26000433 Domanda: In riferimento all’art. 11, comma 2, lettere d) ed e) e comma 5, dell’Avviso, in caso di delega all’incasso a un Organismo accreditato dalla Regione Basilicata ai sensi della D.G.R. n. 167/2023, è obbligatorio presentare, in fase di rendicontazione, la fattura quietanzata Risposta: No. E’ obbligatorio presentare la fattura, ma non quietanzata, in quanto, in caso di delega, l’Ufficio RdA liquiderà il voucher direttamente all’Organismo accreditato. Numero di protocollazione: FAQ26000336 Domanda: Si chiede un chiarimento in merito alla richiesta del certificato di iscrizione all’Ordine professionale. Considerato che gli Ordini professionali sono qualificati quali enti pubblici non economici, si rappresenta che l’art. 15 della Legge n. 183/2011, modificando il D.P.R. 445/2000, ha introdotto il divieto per le Pubbliche Amministrazioni di richiedere o accettare certificati da produrre ad altre Pubbliche Amministrazioni. Ai sensi dell’art. 40 del D.P.R. 445/2000, le certificazioni rilasciate dalla Pubblica Amministrazione sono infatti valide e utilizzabili esclusivamente nei rapporti tra privati. Pertanto, nei rapporti con la Pubblica Amministrazione, l’iscrizione all’Ordine professionale deve essere comprovata mediante dichiarazione sostitutiva di certificazione ai sensi degli artt. 46 e 47 del D.P.R. 445/2000, restando in capo all’Amministrazione procedente le eventuali verifiche presso l’Ordine competente. Si chiede pertanto di voler confermare tale modalità applicativa nell’ambito della procedura in oggetto. Risposta: Si rimanda alla FAQ26000315 Numero di protocollazione: FAQ26000321 Domanda: E’ possibile partecipare a master universitari? Risposta: Sì, nel rispetto di quanto previsto dall’art. 4, dell’Avviso Pubblico. Numero di protocollazione: FAQ26000316 Domanda: E’ possibile allegare autodichiarazioni in luogo dei documenti richiesti dall’art.7, co.7, lett.c) del Bando, risultando diversamente tale richiesta in contrasto con il DPR 445/2000, art.40, come peraltro sancito da diverse sentenze (es. Cons. Stato, Sez. V, 27 aprile 2023, n. 4287)? Risposta: Si. E’ possibile autocertificare il possesso dei requisiti richiesti dall’art. 7 comma 7 lettera c) dell’Avviso Pubblico. La presente annulla e sostituisce la FAQ26000314; Numero di protocollazione: FAQ26000315 Domanda: E’ possibile autocertificare l’iscrizione agli albi di ordini o collegi professionali? Risposta: Rettifica : Vedere FAQ26000315 Numero di protocollazione: FAQ26000314 Domanda: SI CHIEDE SE VI E’ POSSIBILITA’ DA PARTE DI UN LIBERO PROFESSIONISTA ISCRITTO COME STUDIO ASSOCIATO CON UNICA PARTITA E DURC REGOLARE A POTER PARTECIPARE ALL’AVVISO. Risposta: No. Come previsto dall’Art. 3, dell’Avviso, possono presentare domanda solo i professionisti in possesso di Partita Iva attiva intestata esclusivamente al richiedente. Non sono, pertanto, ammessi studi associati con una Partita IVA univoca. Numero di protocollazione: FAQ26000305 Domanda: Nell’Allegato D, relativo alla comunicazione del dato sulla titolarità effettiva per enti privati, come va compilata la sezione “in qualità di” Risposta: Va inserita la dicitura “Libero professionista” dopo le parole “in qualità di”. Numero di protocollazione: FAQ26000295 Domanda: Nel formulario di candidatura, al punto 3.1., è possibile selezionare tutte le opzioni sulla base dei contenuti del percorso Risposta: No. In primo luogo, è necessario scegliere tra “STEP” e “Decarbonizzazione”. Qualora il percorso preveda contenuti riconducibili ad entrambe le priorità, sarà cura del soggetto proponente indicare l’opzione riferita ai contenuti prevalenti previsti dall’attività formativa. In secondo luogo, in caso di selezione della priorità “STEP”, andrà scelto solo uno dei tre settori strategici (Tecnologie digitali, Tecnologie pulite, Biotecnologie). Numero di protocollazione: FAQ26000294 Domanda: L’art. 4, comma 5, lett. a), dell’Avviso prevede, per i settori STEP, che il percorso formativo evidenzi “il contributo ad almeno una delle dimensioni trasversali STEP tra innovazione tecnologica, rafforzamento delle catene del valore e riduzione delle dipendenze strategiche”. In quale sezione del formulario di candidatura andrà descritto detto contributo Risposta: Il contributo ad almeno una delle dimensioni trasversali STEP dovrà essere descritto nel riquadro 3.9 del formulario di candidatura. Numero di protocollazione: FAQ26000293 caricando Carica altri quesiti Inserisci quesito Facebook Linkedin Twitter WhatsApp Telegram Copia link ",
+        "discoveryText": "Vai al contenuto Avviso Pubblico FC – Voucher Professionisti Tipo: Avviso Pubblico Ente: Regione Basilicata Destinatari: CITTADINI Importo € 1.600.000,00 Scaduto oggi alle 18:00 Avviso Pubblico FC – Voucher Professionisti Inizio presentazione istanze: 22/05/2026 09:00 Scadenza: 31/12/2026 18:00 Numero atto: D.G.R. n. 212 Data atto: 29/04/2026 Data di pubblicazione sul BUR: 07/05/2026 Numero di pubblicazione sul BUR: 21 Ente : Regione Basilicata IMPORTO TOTALE € 1.600.000,00 Ufficio : UFFICIO FORMAZIONE E QUALITA' DELLE POLITICHE FORMATIVE Direzione : DIREZIONE GENERALE PER LO SVILUPPO ECONOMICO, IL LAVORO E I SERVIZI ALLA COMUNITA' ALLEGATI Scarica tutti gli allegati Nome Allegato Tipo Azione 1778154120051_DGR n. 212-2026.pdf PDF Scarica 1778154120055_Avviso Pubblico.pdf PDF Scarica 1778154120061_Allegato A - Contenuti Percorsi Formativi.pdf PDF Scarica 1778154120063_Allegato C - Informativa Trattamento Dati .pdf PDF Scarica 1778154120064_Allegato C1 - Dichiarazione Presa Visione Informativa.doc DOC Scarica 1778154120066_Allegato D - Comunicazione Titolarita' Effettiva.doc DOC Scarica 1778154120069_Allegato E - Definizioni.pdf PDF Scarica Istruzioni per candidarsi on-line PDF Scarica Determinazione Dirigenziale n. 15BE.2026/D.02660 del 20/10/2026. Concessione sostegni voucher Priorità \"Decarbonizzazione\". La data del provvedimento segna l'inizio dei 6 mesi di cui all'art. 4, comma 9, dell'Avviso Pubblico, per la realizzazione, conclusione e rendicontazione dei percorsi formativi PDF Scarica Determinazione Dirigenziale n. 15BE.2026/D.03602 del 17/12/2026. Concessione sostegni voucher Priorità \"STEP”. La data del provvedimento segna l’inizio dei 6 mesi di cui all’art. 4, comma 9, dell’Avviso Pubblico, per la realizzazione, conclusione e rendicontazione dei percorsi formativi. PDF Scarica FAQ Domanda: Con riferimento all’art. 4 comma 9 dell’Avviso, si chiede se la “conclusione” del percorso formativo, ai fini del termine perentorio di sei mesi dalla concessione, si intenda riferita alla data dell’ultima attività didattica ed eventuale esame finale, ovvero alla data di rilascio materiale dell’attestazione finale da parte dell’ente erogatore. Si chiede inoltre se, nel caso di percorso concluso, esame superato e fattura quietanzata entro il termine, ma con attestazione rilasciata dall’ente erogatore in data successiva per esigenze procedimentali interne non imputabili al beneficiario, sia ammessa la presentazione della domanda di rimborso entro il termine con successiva integrazione dell’attestazione ex art. 11 comma 2 lett. f), e se in tale ipotesi non ricorra la causa di decadenza di cui all’art. 14 comma 1 lett. a). Risposta: L’art. 4, comma 9, dell’Avviso prevede che “I percorsi formativi oggetto della richiesta di voucher formativo individuale non dovranno essere avviati prima della presentazione dell’istanza e dovranno concludersi, ivi incluso l’eventuale esame finale, improrogabilmente, entro 6 mesi dalla data di concessione del sostegno effettuata dall’Ufficio RdA, come disciplinato dall’art. 10, nei quali sono ricompresi n. 30 giorni per la rendicontazione.”. Inoltre, l’art. 11, comma 2 recita: “La domanda di rimborso a saldo dovrà essere prodotta in formato digitale, a pena di revoca del sostegno, nel rispetto dei tempi indicati dall’art. 4, comma 9, mediante la presentazione all’Ufficio RdA della seguente documentazione obbligatoria nella forma e nei contenuti”. Pertanto, la mancata presentazione di “copia dell’attestazione finale (attestato, certificato, ecc.) di frequenza del percorso formativo o di superamento esame finale, ove previsto, rilasciata dall’ente erogatore” (art. 11, comma 2, lett. c), indipendentemente dalle responsabilità, comporta la revoca del sostegno. L’art. 11, comma 2, lett. f) si riferisce a eventuale documentazione integrativa diversa da quanto già previsto dalle lettere a) – e). Numero di protocollazione: FAQ26000433 Domanda: In riferimento all’art. 11, comma 2, lettere d) ed e) e comma 5, dell’Avviso, in caso di delega all’incasso a un Organismo accreditato dalla Regione Basilicata ai sensi della D.G.R. n. 167/2023, è obbligatorio presentare, in fase di rendicontazione, la fattura quietanzata Risposta: No. E’ obbligatorio presentare la fattura, ma non quietanzata, in quanto, in caso di delega, l’Ufficio RdA liquiderà il voucher direttamente all’Organismo accreditato. Numero di protocollazione: FAQ26000336 Domanda: Si chiede un chiarimento in merito alla richiesta del certificato di iscrizione all’Ordine professionale. Considerato che gli Ordini professionali sono qualificati quali enti pubblici non economici, si rappresenta che l’art. 15 della Legge n. 183/2011, modificando il D.P.R. 445/2000, ha introdotto il divieto per le Pubbliche Amministrazioni di richiedere o accettare certificati da produrre ad altre Pubbliche Amministrazioni. Ai sensi dell’art. 40 del D.P.R. 445/2000, le certificazioni rilasciate dalla Pubblica Amministrazione sono infatti valide e utilizzabili esclusivamente nei rapporti tra privati. Pertanto, nei rapporti con la Pubblica Amministrazione, l’iscrizione all’Ordine professionale deve essere comprovata mediante dichiarazione sostitutiva di certificazione ai sensi degli artt. 46 e 47 del D.P.R. 445/2000, restando in capo all’Amministrazione procedente le eventuali verifiche presso l’Ordine competente. Si chiede pertanto di voler confermare tale modalità applicativa nell’ambito della procedura in oggetto. Risposta: Si rimanda alla FAQ26000315 Numero di protocollazione: FAQ26000321 Domanda: E’ possibile partecipare a master universitari? Risposta: Sì, nel rispetto di quanto previsto dall’art. 4, dell’Avviso Pubblico. Numero di protocollazione: FAQ26000316 Domanda: E’ possibile allegare autodichiarazioni in luogo dei documenti richiesti dall’art.7, co.7, lett.c) del Bando, risultando diversamente tale richiesta in contrasto con il DPR 445/2000, art.40, come peraltro sancito da diverse sentenze (es. Cons. Stato, Sez. V, 27 aprile 2023, n. 4287)? Risposta: Si. E’ possibile autocertificare il possesso dei requisiti richiesti dall’art. 7 comma 7 lettera c) dell’Avviso Pubblico. La presente annulla e sostituisce la FAQ26000314; Numero di protocollazione: FAQ26000315 Domanda: E’ possibile autocertificare l’iscrizione agli albi di ordini o collegi professionali? Risposta: Rettifica : Vedere FAQ26000315 Numero di protocollazione: FAQ26000314 Domanda: SI CHIEDE SE VI E’ POSSIBILITA’ DA PARTE DI UN LIBERO PROFESSIONISTA ISCRITTO COME STUDIO ASSOCIATO CON UNICA PARTITA E DURC REGOLARE A POTER PARTECIPARE ALL’AVVISO. Risposta: No. Come previsto dall’Art. 3, dell’Avviso, possono presentare domanda solo i professionisti in possesso di Partita Iva attiva intestata esclusivamente al richiedente. Non sono, pertanto, ammessi studi associati con una Partita IVA univoca. Numero di protocollazione: FAQ26000305 Domanda: Nell’Allegato D, relativo alla comunicazione del dato sulla titolarità effettiva per enti privati, come va compilata la sezione “in qualità di” Risposta: Va inserita la dicitura “Libero professionista” dopo le parole “in qualità di”. Numero di protocollazione: FAQ26000295 Domanda: Nel formulario di candidatura, al punto 3.1., è possibile selezionare tutte le opzioni sulla base dei contenuti del percorso Risposta: No. In primo luogo, è necessario scegliere tra “STEP” e “Decarbonizzazione”. Qualora il percorso preveda contenuti riconducibili ad entrambe le priorità, sarà cura del soggetto proponente indicare l’opzione riferita ai contenuti prevalenti previsti dall’attività formativa. In secondo luogo, in caso di selezione della priorità “STEP”, andrà scelto solo uno dei tre settori strategici (Tecnologie digitali, Tecnologie pulite, Biotecnologie). Numero di protocollazione: FAQ26000294 Domanda: L’art. 4, comma 5, lett. a), dell’Avviso prevede, per i settori STEP, che il percorso formativo evidenzi “il contributo ad almeno una delle dimensioni trasversali STEP tra innovazione tecnologica, rafforzamento delle catene del valore e riduzione delle dipendenze strategiche”. In quale sezione del formulario di candidatura andrà descritto detto contributo Risposta: Il contributo ad almeno una delle dimensioni trasversali STEP dovrà essere descritto nel riquadro 3.9 del formulario di candidatura. Numero di protocollazione: FAQ26000293 caricando Carica altri quesiti Facebook Linkedin Twitter WhatsApp Telegram Copia link ",
         "detailFetchOk": true,
         "sourceStale": false
       },
@@ -17446,7 +17446,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -17545,7 +17545,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -17647,7 +17647,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -17746,7 +17746,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -17846,7 +17846,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -17949,7 +17949,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18050,7 +18050,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18151,7 +18151,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18253,7 +18253,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18356,7 +18356,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18459,7 +18459,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18560,7 +18560,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18662,7 +18662,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18763,7 +18763,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18861,7 +18861,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -18959,7 +18959,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -19061,7 +19061,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -19159,7 +19159,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -19261,7 +19261,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -19270,9 +19270,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/lavori-di-riparazione-di-dispositivi-mobili-in-dotazione-al-corpo-della-polizialocale-di-matera/",
       "contentHash": "37a2ab3ca40bebbb5550d34720372f3f775c5ccc657b8f0cc89f959c95867e77",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19372,7 +19372,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -19472,7 +19472,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -19481,9 +19481,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-per-il-finanziamento-di-interventi-di-efficientamento-energetico-e-miglioramento-degli-impianti-di-illuminazione-pubblica/",
       "contentHash": "0c7584dc3b91a6fd92fc720ddbe12c0988dc6038ddce9bfdb813e40a0941ee9a",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19584,7 +19584,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -19593,9 +19593,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-contratti-di-sviluppo-a-valenza-regionale/",
       "contentHash": "2464924ffedcfbfc83bed224e89a9cf65d55fdbcf05f587248117b30e7fb94d5",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19691,7 +19691,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -19700,9 +19700,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-basilavoro-2-0-incentivi-alle-imprese-per-lassunzione-stabile-di-lavoratori-disoccupati-e-provenienti-da-crisi-industriali/",
       "contentHash": "eeb484481cfd8ff269a419ef850151a8f3a4547a0cc41c0b98fdb1f5c6bec7aa",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19803,7 +19803,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -19812,9 +19812,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-basilstep-tirocini-e-lavoro/",
       "contentHash": "272b8e07890212b289256b2dc375a63ce446e8fb5edc8b4d28ee281037b73289",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -19910,7 +19910,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -19919,9 +19919,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-pronti-per-lexport-misure-di-internazionalizzazione-per-le-imprese-lucane/",
       "contentHash": "dca4600c0989f892693066a1683252915a76f450245fcaa3db9931429188378b",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -20020,7 +20020,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -20122,7 +20122,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -20223,7 +20223,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -20323,7 +20323,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -20421,7 +20421,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -20522,7 +20522,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -20619,7 +20619,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -20717,7 +20717,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -20814,7 +20814,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -20916,7 +20916,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21017,7 +21017,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21119,7 +21119,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21221,7 +21221,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21318,7 +21318,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21418,7 +21418,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21520,7 +21520,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21616,7 +21616,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21718,7 +21718,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21817,7 +21817,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -21919,7 +21919,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22021,7 +22021,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22123,7 +22123,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22225,7 +22225,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22323,7 +22323,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22421,7 +22421,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22522,7 +22522,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22622,7 +22622,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22722,7 +22722,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22824,7 +22824,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -22923,7 +22923,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23025,7 +23025,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23127,7 +23127,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23229,7 +23229,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23331,7 +23331,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23433,7 +23433,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23535,7 +23535,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23634,7 +23634,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23736,7 +23736,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23836,7 +23836,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -23938,7 +23938,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24035,7 +24035,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24137,7 +24137,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24239,7 +24239,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24336,7 +24336,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24438,7 +24438,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24535,7 +24535,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24637,7 +24637,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24739,7 +24739,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24837,7 +24837,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -24938,7 +24938,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25040,7 +25040,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25141,7 +25141,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25241,7 +25241,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25341,7 +25341,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25437,7 +25437,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25539,7 +25539,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25636,7 +25636,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25738,7 +25738,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25837,7 +25837,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -25936,7 +25936,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -26033,7 +26033,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -26042,9 +26042,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-per-la-presentazione-delle-domande-di-accesso-al-fondo-microfinanza-fse-2021-2027/",
       "contentHash": "7a3528267adb0539817e467968a3c99d1f870de37f033084a9c30ef943606c8e",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26142,7 +26142,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -26240,7 +26240,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -26339,7 +26339,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -26348,9 +26348,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/struttura-residenziale-per-anziani-nel-comune-di-grottole/",
       "contentHash": "0f8f448ffd83a8d8e46eea5da4ea72dc6d752570b4ab1ba94ad949436940595f",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26444,7 +26444,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -26453,9 +26453,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/patto-territoriale-basilicata-nord-occidentale-adeguamento-e-messa-in-sicurezza-dellinfrastruttura-viaria-savoia-basentana-connessa-allarea-pip-sita-in-loc-seta/",
       "contentHash": "6c78359779069e8ee02cb5da799ac5873e8fab318c09fe34193a4af03d61583a",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26556,7 +26556,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -26565,9 +26565,9 @@
       "source": "Regione Liguria · Bandi",
       "sourceUrl": "https://www.regione.liguria.it/component/publiccompetitions/publiccompetition/2213:istruzione-tecnica-superiore-pogr-risorse-fse-2014-2020.html",
       "contentHash": "899f964d6910679c2a1f48a3e8755951da66d36f884d061056673f6e66e46243",
-      "version": 393,
+      "version": 395,
       "firstSeenAt": "2026-10-22T12:16:04+02:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -26665,7 +26665,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -26994,9 +26994,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13403&fromPage=Elenco&high=",
       "contentHash": "2544bef954d0a39aedf1d4eb5d4f8455506c2574bf9d3b5ac6c3520d8fc166ed",
-      "version": 310,
+      "version": 312,
       "firstSeenAt": "2026-10-26T14:18:12+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -27090,7 +27090,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -28318,9 +28318,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13430&fromPage=Elenco&high=",
       "contentHash": "24098d252fd0aa6892b04ebf42738774b781a4aa881ceecc6ea858e1f410d451",
-      "version": 239,
+      "version": 241,
       "firstSeenAt": "2026-11-06T20:36:59+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -28421,7 +28421,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -28430,9 +28430,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13429&fromPage=Elenco&high=",
       "contentHash": "b21246991eb4e9779e127f1fa888257bd3136a7ca2cb4dd9c0cb3483deb2a039",
-      "version": 239,
+      "version": 241,
       "firstSeenAt": "2026-11-06T20:36:59+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -28533,7 +28533,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -28747,7 +28747,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -31310,7 +31310,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -31649,9 +31649,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-fondo-regionale-per-la-transizione-verde-contributi-alle-mpmi-per-gli-investimenti-nella-transizione-energetica-ecologica/",
       "contentHash": "aa3be29cc2f86a870fcbbb383e976fb2d50cbc27b1c01068b3715ff9729fcf2d",
-      "version": 144,
+      "version": 146,
       "firstSeenAt": "2026-12-02T03:41:41+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31752,7 +31752,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -31761,9 +31761,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-progetto-regionale-retti-e-corretti-a-valere-sullazione-ama-es-del-ministero-della-giustizia/",
       "contentHash": "920ba1f093f270174c13858f531cb0fabdcf584c769ad25f9e73af5b37897b98",
-      "version": 144,
+      "version": 146,
       "firstSeenAt": "2026-12-02T03:41:41+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31864,7 +31864,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -31873,9 +31873,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/dgr-n-637-2023-patrocinio-oneroso-per-iniziative-di-interesse-pubblico-i-quadrimestre-2027/",
       "contentHash": "df7cf628a421074764fc1c1cc507f37b377277e2ef9dc858343ef1f2f734bf44",
-      "version": 144,
+      "version": 146,
       "firstSeenAt": "2026-12-02T03:41:41+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -31972,7 +31972,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -32072,7 +32072,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -32306,9 +32306,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13490&fromPage=Elenco&high=",
       "contentHash": "ec39387653ba8649afd12f585df062f73ece6e333fd00b1aa02611242b0512fd",
-      "version": 122,
+      "version": 124,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -32403,7 +32403,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -32505,7 +32505,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -32514,9 +32514,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13452&fromPage=Elenco&high=",
       "contentHash": "d087c9fd78c94071e2155afdc2d24c9403442e138aaa55a731c543c46ccd3006",
-      "version": 120,
+      "version": 122,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -32617,7 +32617,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -32626,9 +32626,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13470&fromPage=Elenco&high=",
       "contentHash": "329322839e3ef68250fa1ce0ccafcc9fa45fb3013ae6bbfb67b64cc8921514a9",
-      "version": 121,
+      "version": 123,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -32720,7 +32720,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -32831,9 +32831,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13491&fromPage=Elenco&high=",
       "contentHash": "49e7b4941a172b7fa119dc12c89ce9af0e858af84646bbe6ee471214b45839f1",
-      "version": 120,
+      "version": 122,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -32930,7 +32930,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -32939,9 +32939,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13492&fromPage=Elenco&high=",
       "contentHash": "58e4bec0f5c337f37ba4c782533f5266f2f8c8e7829cd125df538ada266d0d02",
-      "version": 119,
+      "version": 121,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33033,7 +33033,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -33042,9 +33042,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13493&fromPage=Elenco&high=",
       "contentHash": "e68bf34e83e3675fe5db86b0a6dfd99603d03ac8881012436c6b9f4cf4c7ef20",
-      "version": 118,
+      "version": 120,
       "firstSeenAt": "2026-12-03T08:31:09+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33138,7 +33138,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -33260,9 +33260,9 @@
       "source": "Fondazione Cariplo",
       "sourceUrl": "https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/",
       "contentHash": "249fc291094bfb45ffed4f899310881e75be86c2109d76925858e87502f97919",
-      "version": 134,
+      "version": 136,
       "firstSeenAt": "2026-12-04T21:56:05+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33356,7 +33356,7 @@
           "etsRelevant": true
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -33563,7 +33563,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -33665,7 +33665,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -33674,9 +33674,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/avviso-pubblico-oratori-di-comunita/",
       "contentHash": "d33065b099e1f046c8da9d4b956f439065aea5e320e08452dc36b3325f913baa",
-      "version": 104,
+      "version": 106,
       "firstSeenAt": "2026-12-14T15:15:48+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -33771,7 +33771,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -33973,7 +33973,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -34210,9 +34210,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13515&fromPage=Elenco&high=",
       "contentHash": "9770c06c720308fc16d824333331971b45c3f520f60b153d9da614026c8503a2",
-      "version": 83,
+      "version": 85,
       "firstSeenAt": "2026-12-16T22:09:11+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -34313,7 +34313,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -34322,9 +34322,9 @@
       "source": "Fondazione Cariplo",
       "sourceUrl": "https://www.fondazionecariplo.it/bando/nature-calling-2/",
       "contentHash": "5d11e2a10220c3f7b9c5592b11036a23cfc3c2ea9c3315578d66c7bd9478c668",
-      "version": 96,
+      "version": 98,
       "firstSeenAt": "2026-12-16T22:09:11+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -34429,7 +34429,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -34530,7 +34530,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -34539,9 +34539,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13536&fromPage=Elenco&high=",
       "contentHash": "a31b160eb3e6e92fb630639bec35bfbe453ebeca91cbebe43443677af0616be2",
-      "version": 54,
+      "version": 56,
       "firstSeenAt": "2026-12-22T01:42:28+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -34642,7 +34642,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -35105,9 +35105,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/regolamento-per-liscrizione-e-laggiornamento-allalbo-regionale-dello-spettacolo-criteri-e-modalita-anno-2027/",
       "contentHash": "862c2e28e768c448f6d35febf28639171b54b1a5a60a681d4e287cdbed55bb8e",
-      "version": 12,
+      "version": 14,
       "firstSeenAt": "2026-12-28T23:34:38+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -35207,7 +35207,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -35309,7 +35309,7 @@
           "etsRelevant": false
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": true
     },
@@ -35318,9 +35318,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/domanda-annuale-di-inserimento-nella-graduatoria-regionale-della-medicina-generale-anno-2028/",
       "contentHash": "23c092f0b27bf347a30da6fdfca669adad7674cdae2138c3be19dbd242a4ca94",
-      "version": 4,
+      "version": 6,
       "firstSeenAt": "2026-12-30T20:39:24+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -35418,7 +35418,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -35427,9 +35427,9 @@
       "source": "Regione Basilicata · Bandi",
       "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/domanda-annuale-di-inserimento-nella-graduatoria-regionale-di-pediatria-di-libera-scelta-anno-2028/",
       "contentHash": "557e391f86bf0699653d5bcc53ad5c99226a2ed5a238983b4853fa3d64d9fc83",
-      "version": 4,
+      "version": 6,
       "firstSeenAt": "2026-12-30T20:39:24+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -35528,7 +35528,7 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     },
@@ -35537,9 +35537,9 @@
       "source": "Regione Veneto · Bandi",
       "sourceUrl": "https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13547&fromPage=Elenco&high=",
       "contentHash": "116f676721ea6c85be61824ecb7a336fc781067453aaf69521430991cbd2daf8",
-      "version": 2,
+      "version": 4,
       "firstSeenAt": "2026-12-31T07:31:05+01:00",
-      "lastChangedAt": "2026-12-31T07:31:42+01:00",
+      "lastChangedAt": "2026-12-31T20:57:40+01:00",
       "present": true,
       "missingSince": null,
       "lastChangeFields": [
@@ -35640,12 +35640,12 @@
           "etsRelevant": null
         },
         "ruleVersion": 4,
-        "evaluatedAt": "2026-12-31T07:31:42+01:00"
+        "evaluatedAt": "2026-12-31T20:57:40+01:00"
       },
       "excludedForEts": false
     }
   },
-  "triageUpdatedAt": "2026-12-31T07:31:42+01:00",
+  "triageUpdatedAt": "2026-12-31T20:57:40+01:00",
   "triageSummary": {
     "rulesResolved": 3,
     "rulesExcludedForEts": 90,
