@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T20:58:45+01:00",
-  "attempted": 51,
-  "enriched": 45,
+  "generatedAt": "2027-01-02T07:29:15+01:00",
+  "attempted": 50,
+  "enriched": 44,
   "unchanged": 0,
   "failed": 6,
   "items": [
@@ -23,14 +23,6 @@
         "discoveryText"
       ],
       "url": "https://www.regione.taa.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti#footer"
-    },
-    {
-      "key": "url:https://portalebandi.regione.basilicata.it/avvisi-e-bandi/lavori-di-riparazione-di-dispositivi-mobili-in-dotazione-al-corpo-della-polizialocale-di-matera",
-      "ok": true,
-      "changed": [
-        "discoveryText"
-      ],
-      "url": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/lavori-di-riparazione-di-dispositivi-mobili-in-dotazione-al-corpo-della-polizialocale-di-matera/"
     },
     {
       "key": "url:https://bandi.regione.veneto.it/Public/Dettaglio?idAtto=13403&fromPage=Elenco&high=",

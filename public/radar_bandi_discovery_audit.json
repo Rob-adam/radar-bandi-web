@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "total": 138,
+  "total": 118,
   "counts": {
     "not_a_call": 3,
-    "not_a_grant": 81,
-    "documentary_review": 43,
     "not_a_new_grant": 5,
-    "source_unavailable": 6
+    "documentary_review": 42,
+    "source_unavailable": 6,
+    "not_a_grant": 62
   },
   "note": "Esiti di raccolta e triage, distinti dalla verifica documentale e dalla ammissibilità del cliente. Una lettura fallita non aggiorna la data dell’ultima lettura riuscita.",
   "items": [
@@ -17,8 +17,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-B502E34F2C01",
@@ -27,208 +27,8 @@
       "status": "not_a_call",
       "reason": "Collegamento di navigazione della pagina, non un avviso autonomo.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
-    },
-    {
-      "id": "REG-AUTO-EFE04F32E96F",
-      "title": "ACQUISTO DI UN ETILOMETRO SAFIR E RELATIVO MATERIALE DI CONSUMO",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/acquisto-di-un-etilometro-safir-e-relativo-materiale-di-consumo/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-55F3BB7379C6",
-      "title": "AFFIDAMENTO DIRETTO PER LA PARTECIPAZIONE AL CONVEGNO NAZIONALE DI RICCIONE ORGANIZZATO DA MAGGIOLI SPA",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/affidamento-diretto-per-la-partecipazione-al-convegno-nazionale-di-riccione-organizzato-da-maggioli-spa-2/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-C263FF80C21A",
-      "title": "Acquisto di n. 3 radio portatili per la Protezione Civile del Comune di Matera",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/acquisto-di-n-3-radio-portatili-per-la-protezione-civile-del-comune-di-matera/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-43963A092E97",
-      "title": "Acquisto di prontuari e abbonamento alla banca dati Iter",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/acquisto-di-prontuari-e-abbonamento-alla-banca-dati-iter/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-003FB6CED6FE",
-      "title": "Acquisto di un applicativo per il controllo degli accessi e l’azionamento dei pilomat posti a delimitazione delle aree pedonali della Città di Matera.",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/acquisto-di-un-applicativo-per-il-controllo-degli-accessi-e-lazionamento-dei-pilomat-posti-a-delimitazione-delle-aree-pedonali-della-citta-di-matera/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-D0E76013B7DD",
-      "title": "Adesione al piano di formazione per agenti di Polizia Locale",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/adesione-al-piano-di-formazione-per-agenti-di-polizia-locale/",
-      "status": "not_a_grant",
-      "reason": "Formazione o dotazione interna alla Polizia locale, non finanziamento di progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-9291B7E7BAB7",
-      "title": "CORSO DI AUTODIFESA RIVOLTO AL PERSONALE DELLA POLIZIA LOCALE",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/corso-di-autodifesa-rivolto-al-personale-della-polizia-locale/",
-      "status": "not_a_grant",
-      "reason": "Formazione o dotazione interna alla Polizia locale, non finanziamento di progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-B7A429FD604E",
-      "title": "CORSO DI FORMAZIONE SUI PRESIDI DIFENSIVI RIVOLTO AL PERSONALE DELLA POLIZIA LOCALE DEL COMUNE DI MATERA.",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/corso-di-formazione-sui-presidi-difensivi-rivolto-al-personale-della-polizia-locale-del-comune-di-matera/",
-      "status": "not_a_grant",
-      "reason": "Formazione o dotazione interna alla Polizia locale, non finanziamento di progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-9DDD0D31B6E3",
-      "title": "ESERCITAZIONI DI TIRO PER L’ANNO 2021 PRESSO POLIGONO ABILITATO PER GLI APPARTENENTI AL CORPO DI POLIZIA LOCALE",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/esercitazioni-di-tiro-per-lanno-2021-presso-poligono-abilitato-per-gli-appartenenti-al-corpo-di-polizia-locale/",
-      "status": "not_a_grant",
-      "reason": "Formazione o dotazione interna alla Polizia locale, non finanziamento di progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-1F2761680555",
-      "title": "Esercitazioni di tiro per l’anno 2021 presso poligono abilitato per gli appartenenti al Corpo di Polizia Locale del Comune di Matera.",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/esercitazioni-di-tiro-per-lanno-2021-presso-poligono-abilitato-per-gli-appartenenti-al-corpo-di-polizia-locale-del-comune-di-matera/",
-      "status": "not_a_grant",
-      "reason": "Formazione o dotazione interna alla Polizia locale, non finanziamento di progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-440EE54B1DD1",
-      "title": "FORNITURA DI CONTRASSEGNI INVALIDI E BLOCCHI VERBALI/PREAVVISI",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/fornitura-di-contrassegni-invalidi-e-blocchi-verbali-preavvisi/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-4DD18A56521F",
-      "title": "FORNITURA DI PRONTUARI E CODICE DELLA STRADA PER IL PERSONALE DELLA POLIZIA LOCALE",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/fornitura-di-prontuari-e-codice-della-strada-per-il-personale-della-polizia-locale/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-C2777BCE2D94",
-      "title": "FORNITURE DIVISE PER GLI APPARTENENTI AL CORPO DELLA POLIZIA LOCALE",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/forniture-divise-per-gli-appartenenti-al-corpo-della-polizia-locale/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-2CB3076C8C5A",
-      "title": "affidamento noleggio etilometro sostitutivo",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/affidamento-noleggio-etilometro-sostitutivo/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-A41FA93A132B",
-      "title": "affidamento noleggio etilometro sostitutivo",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/affidamento-noleggio-etilometro-sostitutivo-2/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-D292FEBBAE23",
-      "title": "affidamento servizio noleggio e installazione transenne antipanico e metalliche in occasione del G20.",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/affidamento-servizio-noleggio-e-installazione-transenne-antipanico-e-metalliche-in-occasione-del-g20/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-551DF5C9D7F0",
-      "title": "corso di formazione in materia di autotrasporto",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/corso-di-formazione-in-materia-di-autotrasporto/",
-      "status": "not_a_grant",
-      "reason": "Servizio, gara, elenco di fornitori o acquisto interno; non un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-35EFD5DB9D99",
-      "title": "fornitura di n. 2 switch e di n. 1 cavo ethernet per le esigenze del Comando di Polizia Locale di Matera",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/fornitura-di-n-2-switch-e-di-n-1-cavo-ethernet-per-le-esigenze-del-comando-di-polizia-locale-di-matera/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
-    },
-    {
-      "id": "REG-AUTO-87EC46A26993",
-      "title": "lavori di riparazione di dispositivi mobili in dotazione al Corpo della Polizia Locale di Matera",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/lavori-di-riparazione-di-dispositivi-mobili-in-dotazione-al-corpo-della-polizialocale-di-matera/",
-      "status": "documentary_review",
-      "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
-      "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
-    },
-    {
-      "id": "REG-AUTO-E22005E8DE9F",
-      "title": "sostituzione della serratura di un armadio blindato marca Conforti.",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/sostituzione-della-serratura-di-un-armadio-blindato-marca-conforti/",
-      "status": "not_a_grant",
-      "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
-      "detailFetchOk": null,
-      "detailFetchAttemptedAt": null,
-      "detailFetchedAt": null
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-E75D9BEE4FC8",
@@ -247,8 +47,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-4D19CF6A3B12",
@@ -257,8 +57,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "RLAV2026058030",
@@ -267,7 +67,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -277,8 +77,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-E3AD91C8BE0B",
@@ -287,8 +87,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-9AC76430822E",
@@ -297,8 +97,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-C98C29EDAA38",
@@ -317,8 +117,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-0E6C472F9B3A",
@@ -337,8 +137,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-25029F597710",
@@ -347,8 +147,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-A57A6BB12A7A",
@@ -357,8 +157,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-7204B31E538A",
@@ -367,8 +167,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-EEE38120D90C",
@@ -377,8 +177,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-77C619EEDA39",
@@ -387,8 +187,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-1389959563EE",
@@ -397,8 +197,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "RLP12026057023",
@@ -407,7 +207,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -427,8 +227,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-B9DFE2A9DE94",
@@ -437,8 +237,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-219CD0C441B9",
@@ -447,8 +247,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-8E01F58F2506",
@@ -457,8 +257,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-5E8EB6C3611F",
@@ -467,8 +267,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "RLG12026057833",
@@ -477,7 +277,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -487,8 +287,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-A4B95199CB9E",
@@ -507,8 +307,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-C559D4446BF8",
@@ -517,8 +317,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "RLW12025050944",
@@ -527,7 +327,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -537,8 +337,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-C0E39D4A4358",
@@ -547,8 +347,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-365CE1EF1564",
@@ -557,8 +357,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-A19C868D2855",
@@ -567,8 +367,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-48DE2F6731B6",
@@ -577,8 +377,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-5D9EB4C71740",
@@ -587,8 +387,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-52142866BD52",
@@ -597,8 +397,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-5F4C03DFBDDD",
@@ -607,8 +407,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-D37749662A16",
@@ -617,8 +417,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-DD3AA18AD8A1",
@@ -867,8 +667,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-812AFFD77B13",
@@ -941,9 +741,9 @@
       "detailFetchedAt": null
     },
     {
-      "id": "REG-AUTO-B8907C804CF0",
+      "id": "REG-AUTO-B65CDE12B00A",
       "title": "Affidamento della fornitura di etilometro e precursori realizzato nell’ambito delle azioni previste dal progetto #escomanonbevo finanziato dal Dipartimento Politiche Antidroga DPA della Presidenza del Consiglio dei Ministri",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/affidamento-della-fornitura-di-etilometro-e-precursori-realizzato-nellambito-delle-azioni-previste-dal-progetto-escomanonbevo-finanziato-dal-dipartimento-politiche-antidroga-dpa-della-presidenza-del/",
+      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/affidamento-della-fornitura-di-etilometro-e-precursori-realizzato-nellambito-delle-azionipreviste-dal-progetto-escomanonbevo-finanziato-dal-dipartimento-politiche-antidroga-dpa-della-presidenza-de/",
       "status": "not_a_grant",
       "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
       "detailFetchOk": null,
@@ -951,9 +751,9 @@
       "detailFetchedAt": null
     },
     {
-      "id": "REG-AUTO-B65CDE12B00A",
+      "id": "REG-AUTO-B8907C804CF0",
       "title": "Affidamento della fornitura di etilometro e precursori realizzato nell’ambito delle azioni previste dal progetto #escomanonbevo finanziato dal Dipartimento Politiche Antidroga DPA della Presidenza del Consiglio dei Ministri",
-      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/affidamento-della-fornitura-di-etilometro-e-precursori-realizzato-nellambito-delle-azionipreviste-dal-progetto-escomanonbevo-finanziato-dal-dipartimento-politiche-antidroga-dpa-della-presidenza-de/",
+      "sourceUrl": "https://portalebandi.regione.basilicata.it/avvisi-e-bandi/affidamento-della-fornitura-di-etilometro-e-precursori-realizzato-nellambito-delle-azioni-previste-dal-progetto-escomanonbevo-finanziato-dal-dipartimento-politiche-antidroga-dpa-della-presidenza-del/",
       "status": "not_a_grant",
       "reason": "Acquisto, fornitura o affidamento di servizio: non è un contributo per progetti ETS.",
       "detailFetchOk": null,
@@ -1237,8 +1037,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-8F97D7B298AC",
@@ -1247,8 +1047,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-7ACD582ED719",
@@ -1257,8 +1057,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-CCEC3CB25F4A",
@@ -1267,8 +1067,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-2DD9680DDFE9",
@@ -1277,8 +1077,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-BC435CA980FD",
@@ -1307,8 +1107,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-5CB7CC82AFC2",
@@ -1317,8 +1117,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-323C49FE70D2",
@@ -1337,7 +1137,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -1347,8 +1147,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "PIE-AUTO-E06D74EBFB0F",
@@ -1357,8 +1157,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "REG-AUTO-2DA7C42694E9",
@@ -1367,8 +1167,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     },
     {
       "id": "RLV12026058083",
@@ -1377,7 +1177,7 @@
       "status": "source_unavailable",
       "reason": "Ultima lettura della fonte non riuscita; conservare i dati precedenti senza certificarli.",
       "detailFetchOk": false,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
       "detailFetchedAt": "2026-12-19T06:19:33+01:00"
     },
     {
@@ -1387,8 +1187,8 @@
       "status": "documentary_review",
       "reason": "Verificare avviso e allegati: la sola pagina raccolta non prova destinatari e requisiti.",
       "detailFetchOk": true,
-      "detailFetchAttemptedAt": "2027-01-01T20:58:45+01:00",
-      "detailFetchedAt": "2027-01-01T20:58:45+01:00"
+      "detailFetchAttemptedAt": "2027-01-02T07:29:15+01:00",
+      "detailFetchedAt": "2027-01-02T07:29:15+01:00"
     }
   ]
 }
